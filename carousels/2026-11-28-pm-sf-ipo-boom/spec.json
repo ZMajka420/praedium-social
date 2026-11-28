@@ -1,0 +1,47 @@
+{
+ "source": "Mike Simonsen (Compass) via HousingWire, Nov. 27, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Market spotlight",
+   "headline": [
+    "San Francisco prices",
+    "jump *29%*"
+   ],
+   "fig": "$2.39M",
+   "fig_caption": "Median single-family price in October, up 29% YoY, the most since early 2018",
+   "sub": "A trillion-dollar IPO is landing on the hottest housing market in the country."
+  },
+  {
+   "type": "stat",
+   "kicker": "Bidding wars",
+   "big": "86%",
+   "label": "of San Francisco homes sold *above asking* in October",
+   "body": "Up from 77% a year earlier. That makes an SF home more than four times as likely to sell over list as the typical U.S. home."
+  },
+  {
+   "type": "points",
+   "kicker": "The national contrast",
+   "title": "SF *stands alone*",
+   "points": [
+    "Of 552 U.S. counties studied, SF was the *only one* with prices up more than 10%.",
+    "The typical county gained *just 1.9%*, and 149 counties saw prices fall.",
+    "SF had *fewer than 700* homes for sale at the end of November, about 20% below its 2010s norm."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The catalyst",
+   "big": "$1.5T",
+   "label": "Anthropic's valuation at its *Nov. 19* Nasdaq debut",
+   "body": "Employees can sell only 10% of their holdings at first, with more shares unlocking through 2027, so new buying power could keep arriving for months."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Local demand *beats the headline*",
+   "body": "National prices are barely moving, yet one liquidity event can reshape a single market. Know what drives demand in yours, from big employers to stock grants. And note SF prices have tracked the Nasdaq with a 9 to 12 month lag.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
