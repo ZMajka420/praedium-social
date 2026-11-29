@@ -255,22 +255,6 @@
  "backlog": [
   {
    "found": "2026-11-22",
-   "title": "Buyer sues Howard Hanna over a $395 transaction/admin fee she says took more than half her closing funds",
-   "sources": [
-    "Real Estate News, Nov 20 2026: https://www.realestatenews.com/2026/11/20/buyer-sues-howard-hanna-over-cash-grab-transaction-fee"
-   ],
-   "angle": "Brokerage fee disclosure risk; no legal advice, verify details"
-  },
-  {
-   "found": "2026-11-22",
-   "title": "'The housing cliff is here': mortgage lock volume down 51% YoY in October; MBA applications down 42%",
-   "sources": [
-    "HousingWire, Nov 19 2026: https://www.housingwire.com/articles/housing-cliff-mortgage-locks/"
-   ],
-   "angle": "Overlaps purchase-loan and pending-low posts; use only with fresh hook, verify figures"
-  },
-  {
-   "found": "2026-11-22",
    "title": "Builders squeezed: Lennar Q3 gross margin on home sales 15.8% (from 17.5%), CEO says almost 50% of visitors can't immediately qualify; D.R. Horton fiscal Q4 net orders -7%, cancellations 23% vs 20%",
    "sources": [
     "24/7 Wall St., Nov 21 2026: https://247wallst.com/investing/2026/11/21/u-s-home-sales-just-hit-their-lowest-level-in-25-years-is-the-housing-market-breaking/"
@@ -377,6 +361,23 @@
     "Real Estate News, Nov 27 2026: https://www.realestatenews.com/2026/11/27/mortgage-delinquencies-rise-as-financial-squeeze-hits-homeowners"
    ],
    "angle": "Pre-foreclosure listing opportunity and seller conversations; overlaps Nov 21 FHA foreclosures and Nov 22 insurance posts, use after Dec 6 or with fresh data"
+  },
+  {
+   "found": "2026-11-29",
+   "title": "Illinois REALTORS October 2026: statewide sales 10,797, down 8.3% from 11,775; inventory 25,008, up 0.4% from 24,904 (verified on illinoisrealtors.org/marketstats). City of Chicago 1,612 closings, down 11.7%, median $390,000 up 5.4%; metro sales 6,994, down 10.4%; IHS sees Nov-Jan sales 6.5% lower (Wisevoter/Hoodline only; verify against Illinois REALTORS PDFs). The Real Deal calls it a 15-year low for Chicago sales (not fetched; verify)",
+   "sources": [
+    "https://www.illinoisrealtors.org/blog/illinois-home-prices-and-inventory-higher-in-october-home-sales-see-year-over-year-decline/",
+    "https://therealdeal.com/chicago/2026/11/25/chicago-home-sales-hit-15-year-low-as-prices-keep-climbing/"
+   ],
+   "angle": "Strong Chicago angle: sales drop while prices keep rising; needs primary figures (illinoisrealtors.org pages could not be fetched this run)"
+  },
+  {
+   "found": "2026-11-29",
+   "title": "Agents were quick to adopt AI, now they need strategy: NAR 2025 Technology Survey says 46% of agents use AI-generated content; copywriting uptake more than double distribution/follow-up",
+   "sources": [
+    "Real Estate News column, Nov 28 2026: https://www.realestatenews.com/2026/11/28/agents-were-quick-to-adopt-ai-now-they-need-to-get-strategic"
+   ],
+   "angle": "Practical AI marketing tips (target ZIPs, one consistent claim, measure booked consults); overlaps Nov 16 AI post, use after mid-December"
   }
  ]
 }

@@ -1,0 +1,52 @@
+{
+ "source": "Homes.com 2027 Housing Market Outlook, Nov. 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "2027 outlook",
+   "headline": [
+    "Flat prices, fewer",
+    "*sales in 2027*"
+   ],
+   "fig": "+0.04%",
+   "fig_caption": "Forecast change in national home prices next year",
+   "sub": "Homes.com expects the rate-lock standoff between buyers and sellers to carry into 2027."
+  },
+  {
+   "type": "stat",
+   "kicker": "The sales outlook",
+   "big": "-5.6%",
+   "label": "forecast drop in *home sales* in 2027",
+   "body": "Sales are projected to fall in all 40 large markets Homes.com tracks. New listings are expected to slip 1.1%, while average inventory edges up just 0.5%."
+  },
+  {
+   "type": "points",
+   "kicker": "Across 40 big metros",
+   "title": "A split *price map*",
+   "points": [
+    "Prices fall in *24 markets*, rise in 16.",
+    "Strongest: *Minneapolis*, up 3.8%, the only Midwest metro named.",
+    "Weakest: *Atlanta*, down 2.7%, with sales off 8.4%.",
+    "Steepest sales drop: *Salt Lake City*, down 12.7%."
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "Rates and timing",
+   "title": "Relief, but *only a little*",
+   "points": [
+    "30-year rate: about *7.2% easing to 6.8%*.",
+    "On a $400,000 loan, that trims monthly principal and interest by only *about $90*.",
+    "Homes are expected to sell about *one day faster*.",
+    "Months of supply is forecast to dip by *0.7 months*."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Plan for a *grind year*",
+   "body": "Don't build your 2027 plan around a rate rescue. Fewer deals means every listing and buyer matters more, so tighten your follow-up, lean on past clients, and set pricing expectations with local data.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
