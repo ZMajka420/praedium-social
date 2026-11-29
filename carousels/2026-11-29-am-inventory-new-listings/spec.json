@@ -1,0 +1,41 @@
+{
+ "source": "Realtor.com weekly data via WRE News; Freddie Mac",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Housing market",
+   "headline": [
+    "More homes for sale,",
+    "*fewer new sellers*"
+   ],
+   "fig": "+9.4%",
+   "fig_caption": "Active listings, year over year, as of Nov. 21",
+   "sub": "Inventory posted its biggest annual gain since January, even as fresh listings kept shrinking."
+  },
+  {
+   "type": "stat",
+   "kicker": "The seller pullback",
+   "big": "8",
+   "label": "straight weeks of *fewer new listings* than a year earlier",
+   "body": "New listings fell 5% year over year in the week ended Nov. 21. Supply is growing because homes are lingering, not because more owners are listing."
+  },
+  {
+   "type": "points",
+   "kicker": "The weekly scorecard",
+   "title": "Buyers have *more time*",
+   "points": [
+    "Median asking price: *$400,000*, down 2.4% year over year.",
+    "The typical listing sat *68 days*, two days longer than last year.",
+    "Asking price per square foot slipped *1.3%*.",
+    "The 30-year fixed averaged *7.21%* on Nov. 25, vs. 6.23% a year earlier (Freddie Mac)."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Every seller *counts more*",
+   "body": "Buyers have more choice and less urgency, so price to this week's data and refresh stale listings early. With fewer owners listing, staying in touch with past clients and likely sellers matters more than ever.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
