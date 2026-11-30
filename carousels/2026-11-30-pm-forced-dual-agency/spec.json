@@ -1,0 +1,61 @@
+{
+ "source": "Inman, HousingWire and CalMatters reporting, Nov. 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Agency and ethics",
+   "headline": [
+    "New-build buyers",
+    "sue over *dual agency*"
+   ],
+   "fig": "730+",
+   "fig_caption": "Home sales the complaint says were covered, across more than two dozen developments",
+   "sub": "A proposed class action in Sonoma County, Calif., alleges buyers couldn't keep their own agent."
+  },
+  {
+   "type": "stat",
+   "kicker": "The allegation",
+   "big": "2.5%",
+   "label": "referral fee outside agents allegedly got to *step aside*",
+   "body": "Plaintiffs say W Real Estate, the builders' exclusive listing broker, made buyers use it as a dual agent. The firm denies requiring outside agents to withdraw."
+  },
+  {
+   "type": "bars",
+   "kicker": "Plaintiffs' numbers",
+   "title": "Average buyer credits at *one development*",
+   "bars": [
+    [
+     "Had own agent",
+     3252
+    ],
+    [
+     "No own agent",
+     554
+    ]
+   ],
+   "prefix": "$",
+   "highlight": [
+    "Had own agent"
+   ],
+   "note": "Per the plaintiffs' attorney, buyers with their own agent were also *4x as likely* to get credits. Allegations, not court findings."
+  },
+  {
+   "type": "points",
+   "kicker": "Where it stands",
+   "title": "Two sides, *one trial date*",
+   "points": [
+    "The brokerage says it *fairly represented* both builder and buyer in every sale.",
+    "It acknowledged buyers at covered homes could only offer with it as *dual agent*.",
+    "California allows dual agency only with *informed consent* from both sides.",
+    "A jury trial is set for *May 28, 2027*."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Consent has to be *real*",
+   "body": "Before you tour a new-home community, ask how the builder handles outside agents. Put representation terms in writing, and make sure every client knows exactly who works for them.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

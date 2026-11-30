@@ -104,7 +104,7 @@ def slide_html(s, i, n, source):
         unit = s.get("unit", "")
         hl = set(s.get("highlight", []))
         rows = "".join(
-            f'<div class="bar{" hl" if name in hl else ""}"><div class="n">{html.escape(name)}</div><div class="track"><div class="fill" style="width:{max(v/mx*100,3):.1f}%"></div></div><div class="v">{s.get("prefix","")}{v}{unit}</div></div>'
+            f'<div class="bar{" hl" if name in hl else ""}"><div class="n">{html.escape(name)}</div><div class="track"><div class="fill" style="width:{max(v/mx*100,3):.1f}%"></div></div><div class="v">{s.get("prefix","")}{v:,}{unit}</div></div>'
             for name, v in s["bars"])
         note = f'<div class="note">{accent(s["note"])}</div>' if s.get("note") else ""
         body = f'<div class="content">{k}<h2>{accent(s["title"])}</h2><div class="list">{rows}</div>{note}</div>'
