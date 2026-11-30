@@ -264,14 +264,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-11-22",
-   "title": "Builders squeezed: Lennar Q3 gross margin on home sales 15.8% (from 17.5%), CEO says almost 50% of visitors can't immediately qualify; D.R. Horton fiscal Q4 net orders -7%, cancellations 23% vs 20%",
-   "sources": [
-    "24/7 Wall St., Nov 21 2026: https://247wallst.com/investing/2026/11/21/u-s-home-sales-just-hit-their-lowest-level-in-25-years-is-the-housing-market-breaking/"
-   ],
-   "angle": "New-construction incentives as a buyer tool; verify against company filings; overlaps Nov 20 new-homes-cheaper post"
-  },
-  {
    "found": "2026-11-23",
    "title": "Lock-in effect likely to keep HELOCs and second-lien activity elevated through 2027 (figures not yet fetched; verify)",
    "sources": [
@@ -388,6 +380,14 @@
     "Real Estate News column, Nov 28 2026: https://www.realestatenews.com/2026/11/28/agents-were-quick-to-adopt-ai-now-they-need-to-get-strategic"
    ],
    "angle": "Practical AI marketing tips (target ZIPs, one consistent claim, measure booked consults); overlaps Nov 16 AI post, use after mid-December"
+  },
+  {
+   "found": "2026-11-30",
+   "title": "Proposed class action alleges W Real Estate (Sonoma County, CA) required new-home buyers to use it as dual agent, paying outside agents a 2.5% referral fee to step aside; plaintiffs' attorney estimates at least 1,000 buyers over a decade; complaint alleges at least 730 sales; jury trial set May 28, 2027 (verified on Inman)",
+   "sources": [
+    "Inman, Nov 30 2026: https://www.inman.com/2026/11/30/w-real-estate-lawsuit-forced-dual-agency/"
+   ],
+   "angle": "New-construction buyer representation and dual agency disclosure; strictly factual, allegations only, no legal advice"
   }
  ]
 }

@@ -1,0 +1,66 @@
+{
+ "source": "Inman analysis of Compass and Real REMAX Q3 2026 filings",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Brokerage industry",
+   "headline": [
+    "Franchise networks",
+    "are *shrinking*"
+   ],
+   "fig": "-5%",
+   "fig_caption": "REMAX U.S. franchise agents, Q3 2026 vs. a year earlier",
+   "sub": "Compass and Real REMAX just bought big franchise brands. Growing them is the hard part."
+  },
+  {
+   "type": "bars",
+   "kicker": "Q3 2026, year over year",
+   "title": "Lagging *the market*",
+   "bars": [
+    [
+     "REMAX agents",
+     5
+    ],
+    [
+     "Compass sides",
+     3.6
+    ],
+    [
+     "Home sales",
+     1.8
+    ]
+   ],
+   "prefix": "-",
+   "unit": "%",
+   "highlight": [
+    "Compass sides"
+   ],
+   "note": "REMAX U.S. franchise agents fell to 46,611. Transaction sides at Compass's franchise brands fell *twice as fast* as existing-home sales."
+  },
+  {
+   "type": "stat",
+   "kicker": "Why they want them anyway",
+   "big": "67%",
+   "label": "Compass's *franchise margin* in Q3",
+   "body": "Compass turned $122 million of Q3 franchise revenue into $82 million of segment adjusted EBITDA. Its company-owned brokerages ran at 49%."
+  },
+  {
+   "type": "points",
+   "kicker": "What changes next",
+   "title": "New tech for *franchisees*",
+   "points": [
+    "Compass begins onboarding franchisees to its platform in *early 2027*.",
+    "Nearly *80%* of Compass franchisees surveyed say they're ready.",
+    "REMAX broker-owners get Real's *reZEN* platform as early as Q1.",
+    "REMAX's *Motto Mortgage* is being wound down."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Expect a *new pitch*",
+   "body": "The big networks are betting on tech to win back agents. If you're at a franchise, learn what the new platform does for your pipeline. If you're independent, expect more recruiting calls.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
