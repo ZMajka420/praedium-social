@@ -1,0 +1,61 @@
+{
+ "source": "REMAX 2026 Global Housing Report, Dec. 1, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Consumer research",
+   "headline": [
+    "The market is",
+    "*wearing buyers out*"
+   ],
+   "fig": "51%",
+   "fig_caption": "of consumers describe the housing market in negative terms",
+   "sub": "REMAX surveyed 6,300 consumers in 14 countries. Most still want an agent in their corner."
+  },
+  {
+   "type": "stat",
+   "kicker": "Agents still matter",
+   "big": "73%",
+   "label": "call an agent *very important or essential* to their housing decisions",
+   "body": "Meanwhile, 23% of people planning to buy in the next year aren't confident they'll actually get there."
+  },
+  {
+   "type": "bars",
+   "kicker": "Where agents earn it",
+   "title": "Where consumers expect agents to *add value*",
+   "bars": [
+    [
+     "Negotiating price and terms",
+     42
+    ],
+    [
+     "Finding the right property",
+     38
+    ],
+    [
+     "Explaining the buying process",
+     33
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Negotiating price and terms"
+   ],
+   "note": "Negotiation ranked first among the areas REMAX asked about."
+  },
+  {
+   "type": "stat",
+   "kicker": "The pricing gap",
+   "big": "42%",
+   "label": "say it's *harder to know* what their home is worth",
+   "body": "REMAX says sellers remain anchored to 2021–2022 peak prices, while 42% of first-time buyers say they can afford less than a few years ago."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Close the *expectation gap*",
+   "body": "Buyers are stressed and sellers are anchored to peak-era prices. Agents who bring clear pricing data and sharp negotiation to every deal will stand out.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

@@ -274,22 +274,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-11-25",
-   "title": "MLSs push to consolidate Compass antitrust cases, citing 'unnecessary costs' (details not yet fetched; verify)",
-   "sources": [
-    "Real Estate News, Nov 24 2026: https://www.realestatenews.com/2026/11/24/mlss-slam-unnecessary-costs-in-bid-to-merge-compass-cases"
-   ],
-   "angle": "Update to Compass vs. MLSs saga; strictly factual, no legal advice"
-  },
-  {
-   "found": "2026-11-26",
-   "title": "Pennsylvania AG settlement with Conquest shows where mortgage joint ventures can run into RESPA trouble (details not yet fetched; verify)",
-   "sources": [
-    "HousingWire, Nov 25 2026: https://www.housingwire.com/articles/pa-ag-respa-settlement-conquest/"
-   ],
-   "angle": "Affiliated business / JV compliance for brokerages; strictly factual, no legal advice"
-  },
-  {
    "found": "2026-11-26",
    "title": "How agents handle proof of funds and disclosures (best practices; details not yet fetched; verify)",
    "sources": [
@@ -399,6 +383,22 @@
     "https://www.housingwire.com/articles/who-buys-new-homes/"
    ],
    "angle": "New-construction buyer pool; pairs with Nov 25 new home sales post"
+  },
+  {
+   "found": "2026-12-01",
+   "title": "HousingWire Mortgage Rates Center Dec 1: 30-yr conforming 7.51% (down 2 bps WoW), FHA 7.16% (down 14 bps), jumbo 7.55%; CME FedWatch shows 93% of traders expect a 25-bp hike at the Fed's final 2026 meeting (would be second hike this year, to 4%-4.25%)",
+   "sources": [
+    "https://www.housingwire.com/articles/mortgage-rates-lower-fed-hike/"
+   ],
+   "angle": "Rate watch ahead of a Fed hike; overlaps recent rate posts, so wait for the decision"
+  },
+  {
+   "found": "2026-12-01",
+   "title": "Commission lawsuit tracker as of Nov 30: settlements upheld total more than $1B; Gibson/Umpa brokerage settlements ~$110.6M bring class total to ~$1.02B; ~$711M sitting in settlement accounts with no payout timeline; Gibson class-cert oral argument Jan 13, 2027",
+   "sources": [
+    "https://www.inman.com/2026/12/01/sitzer-burnett-gibson-moehrl-burton-lawsuits/"
+   ],
+   "angle": "Where the big commission cases stand; good explainer for agents"
   }
  ]
 }
