@@ -264,22 +264,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-11-23",
-   "title": "Lock-in effect likely to keep HELOCs and second-lien activity elevated through 2027 (figures not yet fetched; verify)",
-   "sources": [
-    "HousingWire, Nov 20 2026: https://www.housingwire.com/articles/lock-in-effect-second-liens/"
-   ],
-   "angle": "Rate-locked clients tapping equity instead of moving; pair with ICE/Nomura second-lien data"
-  },
-  {
-   "found": "2026-11-25",
-   "title": "Buyer demand hit a 3-year low in Q3 as rates jumped (figures not yet fetched; verify)",
-   "sources": [
-    "Real Estate News, Nov 24 2026: https://www.realestatenews.com/2026/11/24/buyer-demand-hit-3-year-low-in-q3-as-rates-jumped"
-   ],
-   "angle": "Overlaps Nov 24 PM engaged-shoppers post; use only with a fresh hook or metro data"
-  },
-  {
    "found": "2026-11-25",
    "title": "MLSs push to consolidate Compass antitrust cases, citing 'unnecessary costs' (details not yet fetched; verify)",
    "sources": [
@@ -388,6 +372,23 @@
     "https://www.scotsmanguide.com/news/zillow-chief-economist-projects-annual-decline-in-home-sales/"
    ],
    "angle": "Forecast/outlook; overlaps Nov 29 PM Homes.com 2027 outlook, use with Zillow's own figures"
+  },
+  {
+   "found": "2026-12-01",
+   "title": "NAR links capital gains exclusion limits to 638,000 missing listings (HousingWire, Nov 30 2026; article not fetched; verify). NAR-commissioned 2025 studies: 34% of owners (29M) could exceed the $250K exclusion and 10% (8M) the $500K; 56% projected over $250K by 2030 (verified on nar.realtor this run)",
+   "sources": [
+    "https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
+    "https://www.nar.realtor/taxes/capital-gains/the-capital-gains-cliff-is-coming-how-reform-can-unlock-housing-supply"
+   ],
+   "angle": "Seller lock-in and listing supply; strictly factual, no tax advice or advocacy, tell agents to refer clients to tax pros"
+  },
+  {
+   "found": "2026-12-01",
+   "title": "Builders face a smaller pool of ready buyers (HousingWire, Nov 30 2026; not fetched; verify)",
+   "sources": [
+    "https://www.housingwire.com/articles/who-buys-new-homes/"
+   ],
+   "angle": "New-construction buyer pool; pairs with Nov 25 new home sales post"
   }
  ]
 }
