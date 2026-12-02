@@ -1,0 +1,73 @@
+{
+ "source": "MBA weekly survey (week ending Nov. 27) via HousingWire",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Mortgage demand",
+   "headline": [
+    "Rates dipped.",
+    "*Buyers didn't bite*"
+   ],
+   "fig": "-16%",
+   "fig_caption": "Purchase applications vs. the same week a year ago",
+   "sub": "MBA's Thanksgiving-week survey shows lower rates weren't enough to pull borrowers back."
+  },
+  {
+   "type": "points",
+   "kicker": "The week in numbers",
+   "title": "Where demand *stands now*",
+   "points": [
+    "Total applications fell 3.6% during the Thanksgiving week ending Nov. 27.",
+    "Purchase applications rose 2% on a seasonally adjusted basis.",
+    "The average 30-year contract rate fell 10 basis points to 7.28%.",
+    "Xactus says its mortgage-intent index hit its lowest reading of the year."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Refis go quiet",
+   "big": "-55%",
+   "label": "refinance applications vs. *a year ago*",
+   "body": "Refis dropped 13% in a single week, and their share of all applications slipped to 37.7% from 40.1%."
+  },
+  {
+   "type": "bars",
+   "kicker": "Rates by loan type",
+   "title": "This week's *contract rates*",
+   "bars": [
+    [
+     "30-yr fixed",
+     7.28
+    ],
+    [
+     "Jumbo",
+     7.28
+    ],
+    [
+     "FHA",
+     7.02
+    ],
+    [
+     "15-yr fixed",
+     6.65
+    ],
+    [
+     "5/1 ARM",
+     6.29
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "5/1 ARM"
+   ],
+   "note": "The 5/1 ARM sits nearly a full point below the 30-year fixed. ARMs held steady at *11.5% of applications*."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Rate relief *isn't enough*",
+   "body": "Buyers respond to a monthly payment they can live with, not a headline rate. Loop in a trusted lender early, and stay in touch with sidelined buyers so you're the first call when they're ready.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

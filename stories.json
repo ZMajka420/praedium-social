@@ -284,23 +284,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-11-26",
-   "title": "Logan Mohtashami: 10-year yield near 4.82%; a 4.85%-or-lower 10-year points to sub-7% mortgage rates for the holidays; rates peaked at 7.61% in early October; MBA applications rose 6.1% even as 30-yr hit 7.38% (week ending Nov 20)",
-   "sources": [
-    "HousingWire, Nov 25 2026: https://www.housingwire.com/articles/10-year-yield-482-holiday-rates/",
-    "HousingWire, Nov 25 2026: https://www.housingwire.com/articles/mortgage-applications-rise-61/"
-   ],
-   "angle": "Rate watch; overlaps recent rate posts, use only if rates break below 7%"
-  },
-  {
-   "found": "2026-11-26",
-   "title": "CoStar photographers say quotas rose; some want to unionize with IBEW (figures not yet fetched; verify)",
-   "sources": [
-    "HousingWire, Nov 25 2026: https://www.housingwire.com/articles/costar-photographers-ibew-union/"
-   ],
-   "angle": "Listing photo/media vendors; Homes.com"
-  },
-  {
    "found": "2026-11-27",
    "title": "S&P Cotality Case-Shiller September 2026: national index +2.1% YoY; Chicago leads for a sixth straight month at +6.9%. FHFA HPI flat in September, +2.5% YoY, record 444.4 (figures from search snippets; verify). Also Redfin Home Price Index Oct 2026 (Nov 24): national +0.14% MoM, +3.5% YoY; Chicago +1.1% MoM and +9.5% YoY, third-largest gains of top 50 metros (verified Nov 28)",
    "sources": [
@@ -409,6 +392,25 @@
     "https://www.housingwire.com/articles/pricing-discipline-listing-visibility/"
    ],
    "angle": "Practical pricing tactics for stale listings; pairs with Nov 28 stale listings post"
+  },
+  {
+   "found": "2026-12-02",
+   "title": "Cotality US Home Price Insights Dec 2026 (Oct data, published Dec 1): national +1.7% YoY, -0.3% MoM; Illinois tops states again at +7.0% (Rhode Island 6.2%, Connecticut 5.3%, New Jersey 5.2%, Ohio 5.1%); 21 of top 100 metros forecast to decline by Oct 2027, up from 19; forecast page inconsistent (0.7% vs 0.9%)",
+   "sources": [
+    "https://www.cotality.com/insights/articles/us-home-price-insights-december-2026",
+    "https://themortgagereports.com/138016/home-prices-october-2026-cotality"
+   ],
+   "angle": "Illinois price leadership; near-identical to Nov 7 AM post, use only with a fresh angle (e.g., the metros-at-risk list)"
+  },
+  {
+   "found": "2026-12-02",
+   "title": "Congress passes BAAJA permitting reform (House 249-176 on Dec 1; Senate 62-33 on Nov 19); narrows federal NEPA/historic reviews for HUD/FHA/USDA-backed housing, speeds Clean Water Act wetland permits; NAHB, NMHC, NAA, YIMBY Action back it; signing expected",
+   "sources": [
+    "https://www.housingwire.com/articles/house-votes-to-pass-baaja/",
+    "https://www.nahb.org/news-and-economics/press-releases/2026/12/nahb-commends-congress-landmark-permitting-reform",
+    "https://www.rismedia.com/2026/11/23/permitting-reform-bill-passes-senate-as-industry-awaits-house-decision/"
+   ],
+   "angle": "Housing supply policy explainer once signed; strictly factual, no political commentary; needs harder housing numbers"
   }
  ]
 }
