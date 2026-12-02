@@ -275,14 +275,6 @@
  "backlog": [
   {
    "found": "2026-11-26",
-   "title": "How agents handle proof of funds and disclosures (best practices; details not yet fetched; verify)",
-   "sources": [
-    "HousingWire, Nov 25 2026: https://www.housingwire.com/articles/proof-funds-disclosure-best-practices/"
-   ],
-   "angle": "Practical deal-protection checklist; pairs with deal-cancellation trend"
-  },
-  {
-   "found": "2026-11-26",
    "title": "Logan Mohtashami: 10-year yield near 4.82%; a 4.85%-or-lower 10-year points to sub-7% mortgage rates for the holidays; rates peaked at 7.61% in early October; MBA applications rose 6.1% even as 30-yr hit 7.38% (week ending Nov 20)",
    "sources": [
     "HousingWire, Nov 25 2026: https://www.housingwire.com/articles/10-year-yield-482-holiday-rates/",
@@ -399,6 +391,14 @@
     "https://www.inman.com/2026/12/01/sitzer-burnett-gibson-moehrl-burton-lawsuits/"
    ],
    "angle": "Where the big commission cases stand; good explainer for agents"
+  },
+  {
+   "found": "2026-12-02",
+   "title": "Why small price cuts fail and round numbers work better (HousingWire agent column, Dec 1 2026; not fetched; verify)",
+   "sources": [
+    "https://www.housingwire.com/articles/pricing-discipline-listing-visibility/"
+   ],
+   "angle": "Practical pricing tactics for stale listings; pairs with Nov 28 stale listings post"
   }
  ]
 }

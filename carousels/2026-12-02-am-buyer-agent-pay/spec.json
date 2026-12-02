@@ -1,0 +1,76 @@
+{
+ "source": "FastExpert agent survey, Oct. 2026, via Real Estate News",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Commissions",
+   "headline": [
+    "Sellers still pay",
+    "*the buyer's agent*"
+   ],
+   "fig": "86.4%",
+   "fig_caption": "of agents say sellers usually foot this bill",
+   "sub": "Two years after the NAR settlement, a survey of 682 agents finds the old norm mostly intact."
+  },
+  {
+   "type": "stat",
+   "kicker": "The average deal",
+   "big": "5.84%",
+   "label": "average total commission: *3.01%* listing side, *2.84%* buyer side",
+   "body": "On a $400,000 home, that works out to roughly $23,380 across both agents."
+  },
+  {
+   "type": "bars",
+   "kicker": "State by state",
+   "title": "Average total commission, *Illinois vs. the field*",
+   "bars": [
+    [
+     "Ohio",
+     6.57
+    ],
+    [
+     "Missouri",
+     6.45
+    ],
+    [
+     "Michigan",
+     6.28
+    ],
+    [
+     "U.S. average",
+     5.84
+    ],
+    [
+     "Illinois",
+     5.46
+    ],
+    [
+     "California",
+     5.32
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Illinois"
+   ],
+   "note": "Illinois agents report *2.75% listing* and *2.71% buyer side*, below the national averages."
+  },
+  {
+   "type": "points",
+   "kicker": "Since the settlement",
+   "title": "Pay holds, *talks are open*",
+   "points": [
+    "*58.5%* say their pay has stayed about the same",
+    "*18.4%* say it went down, while *15.8%* say it went up",
+    "*91.5%* would or might negotiate their rate"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Expect the *fee conversation*",
+   "body": "Seller-paid buyer compensation is still the norm, but it is a choice now, not a rule. Be ready to explain your value and your rate clearly at every listing and buyer consult.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
