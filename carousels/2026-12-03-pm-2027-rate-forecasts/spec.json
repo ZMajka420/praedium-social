@@ -1,0 +1,69 @@
+{
+ "source": "Zillow, Redfin, Realtor.com and Homes.com 2027 forecasts via Real Estate News and RISMedia",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "2027 outlook",
+   "headline": [
+    "No rate rescue",
+    "*coming in 2027*"
+   ],
+   "fig": "7.1%",
+   "fig_caption": "Redfin's forecast for the average 30-year rate in 2027, the highest annual average since 2000",
+   "sub": "The big forecasters have made their 2027 calls, and high borrowing costs are the common theme."
+  },
+  {
+   "type": "bars",
+   "kicker": "2027 average 30-year rate",
+   "title": "What the *forecasters* expect",
+   "bars": [
+    [
+     "Fannie Mae",
+     7.5
+    ],
+    [
+     "Redfin",
+     7.1
+    ],
+    [
+     "Realtor.com",
+     6.9
+    ],
+    [
+     "Goldman Sachs",
+     6.4
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Redfin"
+   ],
+   "note": "Fannie Mae's figure is approximate. Redfin puts the 2026 average at *6.6%*, so its call is a step up, not relief."
+  },
+  {
+   "type": "points",
+   "kicker": "Existing-home sales in 2027",
+   "title": "Sales calls *all over the map*",
+   "points": [
+    "*Redfin:* up 1.5%, to about 4.02 million.",
+    "*Realtor.com:* down 2.9%, to 3.89 million.",
+    "*Zillow:* down 5.4%, to 3.5 million, lowest since 2011.",
+    "*Homes.com:* down 5.6%, slower in all 40 metros."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The payment squeeze",
+   "big": "+$215",
+   "label": "more a month for a typical buyer in Feb. 2027 than a year earlier, Zillow's *peak gap*",
+   "body": "Zillow sees home values up just 1.3% next year, below expected wage growth. October 2027 is the first month payments are forecast to fall below 2026 levels."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Don't wait for *cheap money*",
+   "body": "The consensus: rates stay above 7% well into 2027. Help buyers budget for today's payment, show sellers what local buyers can actually afford, and build your pipeline for a steady, not booming, year.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

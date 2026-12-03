@@ -337,14 +337,6 @@
    "angle": "Practical AI marketing tips (target ZIPs, one consistent claim, measure booked consults); overlaps Nov 16 AI post, use after mid-December"
   },
   {
-   "found": "2026-11-30",
-   "title": "Zillow chief economist Mischa Fisher: Zillow forecast sees full-year 2026 home sales declining slightly and home values rising only modestly in nominal terms (no percentages in coverage); sales may not have bottomed; MBA says typical new mortgage payment applied for in October almost 10% higher YoY (Scotsman Guide, Nov 30; verify against Zillow's own commentary)",
-   "sources": [
-    "https://www.scotsmanguide.com/news/zillow-chief-economist-projects-annual-decline-in-home-sales/"
-   ],
-   "angle": "Forecast/outlook; overlaps Nov 29 PM Homes.com 2027 outlook, use with Zillow's own figures"
-  },
-  {
    "found": "2026-12-01",
    "title": "NAR links capital gains exclusion limits to 638,000 missing listings (HousingWire, Nov 30 2026; article not fetched; verify). NAR-commissioned 2025 studies: 34% of owners (29M) could exceed the $250K exclusion and 10% (8M) the $500K; 56% projected over $250K by 2030 (verified on nar.realtor this run)",
    "sources": [
@@ -419,6 +411,14 @@
     "https://wrenews.com/october-2026-residential-construction-spending-remodeling-rebound/"
    ],
    "angle": "Owners renovating instead of moving; pairs with lock-in theme"
+  },
+  {
+   "found": "2026-12-03",
+   "title": "Clever Real Estate commission survey (434 agents, Aug 2026) via HousingWire Dec 2 2026: average total commission 5.46% (listing 2.76%, buyer 2.70%), down from 5.70% in Feb 2026; ~$20,000 on a ~$366K median home; Virginia highest 6.00%, New York lowest 4.62%; Midwest 5.61%; Illinois grouped ~4.90-5.03% (no exact figure); monthly buyer-side 2.60% (May) to 2.79% (Oct)",
+   "sources": [
+    "https://www.housingwire.com/articles/average-real-estate-commission-2026-clever-survey/"
+   ],
+   "angle": "Commission benchmarks by state; overlaps Dec 2 AM buyer-agent pay post, use after mid-December; note Clever is a low-fee brokerage"
   }
  ]
 }
