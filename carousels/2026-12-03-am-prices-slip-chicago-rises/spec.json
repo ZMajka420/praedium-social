@@ -1,0 +1,74 @@
+{
+ "source": "Redfin weekly housing report, 4 weeks ending Nov. 29, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Housing market",
+   "headline": [
+    "Prices slip, but",
+    "*Chicago keeps rising*"
+   ],
+   "fig": "-0.7%",
+   "fig_caption": "U.S. median sale price vs. a year ago, four weeks ending Nov. 29",
+   "sub": "Buyers hold the leverage nationally, while a handful of metros, Chicago included, still post solid gains."
+  },
+  {
+   "type": "bars",
+   "kicker": "Top 50 metros by price growth",
+   "title": "Where prices *still climb*",
+   "bars": [
+    [
+     "San Francisco",
+     11.9
+    ],
+    [
+     "Montgomery Co., PA",
+     8.2
+    ],
+    [
+     "Chicago",
+     7.2
+    ],
+    [
+     "Warren, MI",
+     6.2
+    ],
+    [
+     "Milwaukee",
+     6.1
+    ]
+   ],
+   "prefix": "+",
+   "unit": "%",
+   "highlight": [
+    "Chicago"
+   ],
+   "note": "Median sale price, year over year. At the other end, Austin fell *7.3%* and San Jose *5.3%*."
+  },
+  {
+   "type": "stat",
+   "kicker": "The demand gap",
+   "big": "-14.7%",
+   "label": "pending sales vs. a year ago, just above Redfin's *record low*",
+   "body": "New listings fell 6.5% to their lowest level since August 2023, yet active listings rose 2.3% as homes linger. Supply now sits at 5.4 months, up from 4.1."
+  },
+  {
+   "type": "points",
+   "kicker": "The weekly scorecard",
+   "title": "Buyers have *the edge*",
+   "points": [
+    "*18.6%* of listings had a price cut, up from 17.2%.",
+    "Just *21.5%* sold over asking, down from 22.4%.",
+    "The typical home sold for *98.0%* of its list price.",
+    "Sellers outnumber buyers by *more than 500,000* nationwide."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Sell *the local story*",
+   "body": "A small national dip can hide a 7% local gain, or a 7% local drop. Bring metro-level numbers to every listing appointment and buyer consult, and price to what your market is doing this month.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

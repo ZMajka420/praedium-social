@@ -285,24 +285,6 @@
  "backlog": [
   {
    "found": "2026-11-27",
-   "title": "S&P Cotality Case-Shiller September 2026: national index +2.1% YoY; Chicago leads for a sixth straight month at +6.9%. FHFA HPI flat in September, +2.5% YoY, record 444.4 (figures from search snippets; verify). Also Redfin Home Price Index Oct 2026 (Nov 24): national +0.14% MoM, +3.5% YoY; Chicago +1.1% MoM and +9.5% YoY, third-largest gains of top 50 metros (verified Nov 28)",
-   "sources": [
-    "https://calculatedrisk.substack.com/p/case-shiller-national-house-price-3e2",
-    "https://www.fhfa.gov/reports/house-price-index",
-    "https://www.redfin.com/news/home-price-index-october-2026/"
-   ],
-   "angle": "Chicago price leadership; overlaps Nov 24 AM Chicago Case-Shiller post, use after Dec 8 or with a fresh hook"
-  },
-  {
-   "found": "2026-11-27",
-   "title": "Freddie Mac 30-yr dips to 7.21% the week of Thanksgiving (Nov 25 release; verify figures and 15-yr)",
-   "sources": [
-    "https://www.manilatimes.net/2026/11/26/tmt-newswire/globenewswire/mortgage-rates-dip-to-721/2478243"
-   ],
-   "angle": "Rate watch; overlaps recent rate posts, use only if rates break below 7%"
-  },
-  {
-   "found": "2026-11-27",
    "title": "Chase launches Cyber Monday rate sale for purchase and refi loans (details not yet fetched; verify)",
    "sources": [
     "HousingWire, Nov 27 2026: https://www.housingwire.com/articles/chase-rate-sale-cyber-monday/"
@@ -411,6 +393,22 @@
     "https://www.rismedia.com/2026/11/23/permitting-reform-bill-passes-senate-as-industry-awaits-house-decision/"
    ],
    "angle": "Housing supply policy explainer once signed; strictly factual, no political commentary; needs harder housing numbers"
+  },
+  {
+   "found": "2026-12-03",
+   "title": "'Mapping the Missing Middle' (UChicago and Yale researchers, AI building mapping) via Chicago Sun-Times/WBEZ Dec 2 2026: more than 1 in 3 Chicago buildings are middle housing; duplexes ~36%, townhouses 21%, larger multiunit 17%; more than 40% sits in single-family-zoned areas; concentrated 3-4 miles from downtown; city's Missing Middle Initiative sells vacant lots for $1, first project (seven two-flats) done in October",
+   "sources": [
+    "https://chicago.suntimes.com/real-estate/2026/12/02/chicago-missing-middle-housing-disappearing"
+   ],
+   "angle": "Chicago 2-flat/zoning explainer for agents (nonconforming use, rebuild limits); no neighborhood names or demographics"
+  },
+  {
+   "found": "2026-12-03",
+   "title": "Census construction spending Oct 2026 (Dec 1): private residential $864.9B SAAR, +3.1% MoM, driven by remodeling (+9.5% MoM per NAHB); single-family -1.2%; residential -6.2% YoY, remodeling -10.3% YoY",
+   "sources": [
+    "https://wrenews.com/october-2026-residential-construction-spending-remodeling-rebound/"
+   ],
+   "angle": "Owners renovating instead of moving; pairs with lock-in theme"
   }
  ]
 }
