@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-11-27",
-   "title": "Chase launches Cyber Monday rate sale for purchase and refi loans (details not yet fetched; verify)",
-   "sources": [
-    "HousingWire, Nov 27 2026: https://www.housingwire.com/articles/chase-rate-sale-cyber-monday/"
-   ],
-   "angle": "Lender promos as a buyer talking point; strictly factual, no rate advice"
-  },
-  {
    "found": "2026-11-28",
    "title": "Open Real Estate: AGNT, HomeServices, Keller Williams and REMAX launched a national shared listing-data initiative (Oct 26); Nov 27 HousingWire column debates neutral governance and its 'participant view option'",
    "sources": [
@@ -419,6 +411,14 @@
     "https://www.housingwire.com/articles/average-real-estate-commission-2026-clever-survey/"
    ],
    "angle": "Commission benchmarks by state; overlaps Dec 2 AM buyer-agent pay post, use after mid-December; note Clever is a low-fee brokerage"
+  },
+  {
+   "found": "2026-12-04",
+   "title": "EffectiveAgents analysis (1,291 closed sales, Jan 2024-Nov 2026), Dec 3 2026: average commission 2.70% per side in 2026, unchanged for a third year (2.71% pre-Aug 2024 rules); 3% most common rate at 40% of 2026 sales (34% in 2024); 2.5% on 25%; homes under $300K avg 2.82%, $1M+ avg 2.48%; median per-side commission $10,286 on $388,000 median price (2024: $9,755 on $361,500). No state/metro data; sample is referral-network agents only",
+   "sources": [
+    "https://menafn.com/1112063304/Real-Estate-Commissions-Held-At-27-Per-Side-In-2026-Unchanged-For-A-Third-Year-Analysis-Finds"
+   ],
+   "angle": "Commissions held steady despite settlement; pairs with Clever survey item. Note Dec 2 'buyer agent pay' post overlap; wait until after Dec 16"
   }
  ]
 }

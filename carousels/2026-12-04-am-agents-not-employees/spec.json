@@ -1,0 +1,51 @@
+{
+ "source": "HousingWire; U.S. House Clerk Roll Call 339; 26 U.S.C. 3508",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Washington",
+   "headline": [
+    "The House votes:",
+    "*agents aren't staff*"
+   ],
+   "fig": "237",
+   "fig_caption": "House votes for H.R. 3495 on Dec. 3, 2026, *against 180*",
+   "sub": "A bill that keeps qualified agents out of the federal wage law's definition of \"employee\" now heads to the Senate."
+  },
+  {
+   "type": "stat",
+   "kicker": "Why it matters",
+   "big": "89%",
+   "label": "of NAR members are classified as *independent contractors*",
+   "body": "The bill would add that status to the Fair Labor Standards Act, the federal law behind minimum wage and overtime rules. Agents have had a similar carve-out for federal taxes since 1982."
+  },
+  {
+   "type": "points",
+   "kicker": "Who would qualify",
+   "title": "Three tests, *all required*",
+   "points": [
+    "Holds an active *real estate license*.",
+    "Earns nearly all pay from *sales or other output*, not hours worked.",
+    "Works under a *written contract* saying they won't be treated as an employee for federal tax purposes."
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "Where it stands",
+   "title": "What *happens next*",
+   "points": [
+    "Passed the House *237–180* on Dec. 3, with votes from both parties.",
+    "Next stop: the *Senate*, where NAR is pushing for quick action.",
+    "The White House says the President's advisers would recommend *signing* it.",
+    "The bill also covers *direct sellers*, not just agents."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Know *your agreement*",
+   "body": "Nothing changes until the Senate passes the bill and it's signed. In the meantime, it's worth confirming your independent contractor agreement with your broker is current and in writing.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
