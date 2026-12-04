@@ -1,0 +1,53 @@
+{
+ "source": "\"Mapping the Missing Middle\" (UChicago, Yale) via WBEZ/Chicago Sun-Times",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Chicago housing",
+   "headline": [
+    "Chicago's two-flats",
+    "are *under threat*"
+   ],
+   "fig": "1 in 3",
+   "fig_caption": "More than this share of Chicago buildings are \"missing middle\" housing",
+   "sub": "A new AI mapping study shows how much of the city sits between single-family homes and high-rises."
+  },
+  {
+   "type": "bars",
+   "kicker": "What the middle is made of",
+   "title": "Chicago's middle housing, *by type*",
+   "bars": [
+    ["Duplexes", 36],
+    ["Townhouses", 21],
+    ["Larger multiunit", 17]
+   ],
+   "unit": "%",
+   "highlight": ["Duplexes"],
+   "note": "Approximate share of mapped middle housing. It is concentrated about *3 to 4 miles* from downtown."
+  },
+  {
+   "type": "stat",
+   "kicker": "The zoning problem",
+   "big": "40%+",
+   "label": "of it sits in *single-family zones*",
+   "body": "If one of those buildings is torn down or converted to a single-family home, zoning rarely lets it come back as multiunit housing."
+  },
+  {
+   "type": "points",
+   "kicker": "What the city is doing",
+   "title": "Efforts to *keep the middle*",
+   "points": [
+    "The city sells vacant lots on the South and West sides for *$1* to build middle housing.",
+    "Its first project wrapped in October: *seven two-flats* with capped sale prices.",
+    "A Northwest Side ordinance adds demolition surcharges, but it *sunsets in 2029*."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Check *the zoning first*",
+   "body": "Two-flats are a gateway for first-time buyers who want rental income. Before a client plans a deconversion, teardown or rebuild, confirm what the lot's zoning allows with the city or a zoning pro.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

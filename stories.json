@@ -390,14 +390,6 @@
   },
   {
    "found": "2026-12-03",
-   "title": "'Mapping the Missing Middle' (UChicago and Yale researchers, AI building mapping) via Chicago Sun-Times/WBEZ Dec 2 2026: more than 1 in 3 Chicago buildings are middle housing; duplexes ~36%, townhouses 21%, larger multiunit 17%; more than 40% sits in single-family-zoned areas; concentrated 3-4 miles from downtown; city's Missing Middle Initiative sells vacant lots for $1, first project (seven two-flats) done in October",
-   "sources": [
-    "https://chicago.suntimes.com/real-estate/2026/12/02/chicago-missing-middle-housing-disappearing"
-   ],
-   "angle": "Chicago 2-flat/zoning explainer for agents (nonconforming use, rebuild limits); no neighborhood names or demographics"
-  },
-  {
-   "found": "2026-12-03",
    "title": "Census construction spending Oct 2026 (Dec 1): private residential $864.9B SAAR, +3.1% MoM, driven by remodeling (+9.5% MoM per NAHB); single-family -1.2%; residential -6.2% YoY, remodeling -10.3% YoY",
    "sources": [
     "https://wrenews.com/october-2026-residential-construction-spending-remodeling-rebound/"
@@ -419,6 +411,14 @@
     "https://menafn.com/1112063304/Real-Estate-Commissions-Held-At-27-Per-Side-In-2026-Unchanged-For-A-Third-Year-Analysis-Finds"
    ],
    "angle": "Commissions held steady despite settlement; pairs with Clever survey item. Note Dec 2 'buyer agent pay' post overlap; wait until after Dec 16"
+  },
+  {
+   "found": "2026-12-04",
+   "title": "Rates stuck ahead of Fed meeting (Real Estate News, Dec 3 2026): Freddie Mac 30-yr 7.21%, unchanged (6.19% a year ago); MND daily 7.44% on Dec 3; CME FedWatch 91.5% odds of a 25-bp hike, 8.5% for 50 bp; MBA week ending Nov 27: total apps -3.6%, refis -13%, purchase +2% SA, unadjusted purchase -16% YoY",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/03/seasonal-downshift-continues-as-would-be-homebuyers-take-a-pass"
+   ],
+   "angle": "Use after the Fed decision next week with fresh numbers; overlaps recent rate posts"
   }
  ]
 }
