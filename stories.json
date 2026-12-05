@@ -294,16 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-11-28",
-   "title": "Open Real Estate: AGNT, HomeServices, Keller Williams and REMAX launched a national shared listing-data initiative (Oct 26); Nov 27 HousingWire column debates neutral governance and its 'participant view option'",
-   "sources": [
-    "https://www.housingwire.com/articles/open-real-estate-data-initiative/",
-    "https://www.housingwire.com/articles/open-real-estate-national-mls/",
-    "https://www.inman.com/2026/11/03/open-real-estate-who-controls-the-feed-and-who-gets-paid/"
-   ],
-   "angle": "Listing-access explainer; pairs with NY private-listings law; strictly factual, fetch launch details first"
-  },
-  {
    "found": "2026-11-29",
    "title": "Mortgage delinquencies rise as costs squeeze owners: ATTOM logged just over 40,000 foreclosure filings in August, up 13% YoY (July 2009 peak: 361,000+); Blomquist says insurance premiums up 39% and property taxes up 31% since 2022; delinquent owners with equity increasingly sell before foreclosure",
    "sources": [
@@ -419,6 +409,15 @@
     "https://www.realestatenews.com/2026/12/03/seasonal-downshift-continues-as-would-be-homebuyers-take-a-pass"
    ],
    "angle": "Use after the Fed decision next week with fresh numbers; overlaps recent rate posts"
+  },
+  {
+   "found": "2026-12-05",
+   "title": "Realtor.com 2027 forecast (Dec 2): national prices +1.2%; 11 of 100 largest metros projected to decline, led by Austin -5.2%, Seattle -4.6%, Dallas -3.2%, Houston -2.4%, San Antonio -1.5%, Cape Coral and Tampa -1.3%, San Jose and Colorado Springs -1.2%, Boise -0.9%, Portland -0.1%. Note: same report as Dec 3 PM post, so wait until after Dec 17 and use the metro angle; check Chicago's forecast.",
+   "sources": [
+    "https://www.foxbusiness.com/economy/home-prices-expected-fall-11-major-markets-next-year",
+    "https://www.prnewswire.com/news-releases/realtorcom-2027-housing-forecast-market-balance-will-tilt-toward-buyers-but-affordability-expected-to-lag-302954559.html"
+   ],
+   "angle": "Where prices are forecast to fall in 2027"
   }
  ]
 }

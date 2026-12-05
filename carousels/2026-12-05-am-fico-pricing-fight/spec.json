@@ -1,0 +1,52 @@
+{
+ "source": "HousingWire, RISMedia and NMP, Dec. 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Mortgage costs",
+   "headline": [
+    "A credit score fight",
+    "*lands on closings*"
+   ],
+   "fig": "Jan. 1",
+   "fig_caption": "When FICO's new mortgage score pricing is set to take effect",
+   "sub": "Lenders want it pushed to April. FICO has until Dec. 9 to answer."
+  },
+  {
+   "type": "stat",
+   "kicker": "The new pricing",
+   "big": "$60",
+   "label": "in FICO charges alone on a tri-merge report for *two borrowers*",
+   "body": "FICO's Preferred Program bundles Classic FICO and FICO 10T at $10 per borrower, per bureau. Bureau data and provider fees come on top."
+  },
+  {
+   "type": "points",
+   "kicker": "Why lenders object",
+   "title": "The case *for a delay*",
+   "points": [
+    "Many lenders haven't seen *final per-file costs* yet.",
+    "Many don't know if their provider will offer FICO's *subscription option*.",
+    "A rushed switch could mean *billing errors* and higher closing costs.",
+    "FHFA Director Pulte warned it could slow Fannie and Freddie's *FICO 10T* adoption."
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "Dates to watch",
+   "title": "The *timeline*",
+   "points": [
+    "*Dec. 9:* lenders want FICO's answer on a pause.",
+    "*Jan. 1, 2027:* new pricing starts. FICO says it plans to proceed.",
+    "*Apr. 1, 2027:* the start date lenders want instead.",
+    "*Sept. 2028:* Classic FICO retires under the FHFA road map."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Ask lenders *before January*",
+   "body": "For deals closing in early 2027, check with your lender partners now on credit report fees and timelines, so buyers aren't surprised at closing.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
