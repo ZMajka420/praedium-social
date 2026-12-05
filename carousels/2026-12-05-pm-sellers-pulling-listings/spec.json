@@ -1,0 +1,41 @@
+{
+ "source": "HouseCanary Market Pulse, November 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Housing market",
+   "headline": [
+    "Sellers are pulling",
+    "*their listings*"
+   ],
+   "fig": "+33.2%",
+   "fig_caption": "Single-family listing removals, November 2026 vs. a year earlier",
+   "sub": "Fresh supply and new contracts both fell sharply as buyers and sellers stepped back in November."
+  },
+  {
+   "type": "stat",
+   "kicker": "The supply side",
+   "big": "-25.2%",
+   "label": "net new listings vs. *a year ago*",
+   "body": "That's single-family homes. New listing volume fell 10.4% as removals jumped, and condo net new listings fell 34.9%."
+  },
+  {
+   "type": "points",
+   "kicker": "The single-family scorecard",
+   "title": "Demand *cooled too*",
+   "points": [
+    "*207,040* contracts, down 19.7% year over year.",
+    "*6.37 months* of supply, up from 5.85 in October.",
+    "Median days on market hit *57*, versus 56 a year ago.",
+    "Median closed price: *$421,855*, up 2.0%."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Delisted is *not done*",
+   "body": "A pulled listing is usually a seller who still has a reason to move. Stay in touch over the winter, revisit pricing and prep, and be the first call when they relist in spring.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

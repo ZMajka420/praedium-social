@@ -295,14 +295,6 @@
  "backlog": [
   {
    "found": "2026-11-29",
-   "title": "Mortgage delinquencies rise as costs squeeze owners: ATTOM logged just over 40,000 foreclosure filings in August, up 13% YoY (July 2009 peak: 361,000+); Blomquist says insurance premiums up 39% and property taxes up 31% since 2022; delinquent owners with equity increasingly sell before foreclosure",
-   "sources": [
-    "Real Estate News, Nov 27 2026: https://www.realestatenews.com/2026/11/27/mortgage-delinquencies-rise-as-financial-squeeze-hits-homeowners"
-   ],
-   "angle": "Pre-foreclosure listing opportunity and seller conversations; overlaps Nov 21 FHA foreclosures and Nov 22 insurance posts, use after Dec 6 or with fresh data"
-  },
-  {
-   "found": "2026-11-29",
    "title": "Illinois REALTORS October 2026: statewide sales 10,797, down 8.3% from 11,775; inventory 25,008, up 0.4% from 24,904 (verified on illinoisrealtors.org/marketstats). City of Chicago 1,612 closings, down 11.7%, median $390,000 up 5.4%; metro sales 6,994, down 10.4%; IHS sees Nov-Jan sales 6.5% lower (Wisevoter/Hoodline only; verify against Illinois REALTORS PDFs). The Real Deal calls it a 15-year low for Chicago sales (not fetched; verify)",
    "sources": [
     "https://www.illinoisrealtors.org/blog/illinois-home-prices-and-inventory-higher-in-october-home-sales-see-year-over-year-decline/",
@@ -418,6 +410,14 @@
     "https://www.prnewswire.com/news-releases/realtorcom-2027-housing-forecast-market-balance-will-tilt-toward-buyers-but-affordability-expected-to-lag-302954559.html"
    ],
    "angle": "Where prices are forecast to fall in 2027"
+  },
+  {
+   "found": "2026-12-05",
+   "title": "Fed hike still in play despite weak jobs (Real Estate News, Dec 4 2026): economy lost 6,000 jobs in Nov vs. +86,000 forecast; Oct revised to +144,000 from +165,000; unemployment 4.0% (4.1% Oct); FedWatch 94.6% odds of 25-bp hike at Dec 8-9 meeting; MND 30-yr 7.37% Dec 4 (7.44% prior day)",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
+   ],
+   "angle": "Fed meeting preview / post-decision rates explainer"
   }
  ]
 }
