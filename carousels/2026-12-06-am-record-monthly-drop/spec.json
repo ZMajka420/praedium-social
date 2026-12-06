@@ -1,0 +1,77 @@
+{
+ "source": "AEI Housing Center, Dec. 2026 (Oct. data)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Home prices",
+   "headline": [
+    "Prices post a",
+    "*record monthly drop*"
+   ],
+   "fig": "-1.1%",
+   "fig_caption": "Home price change from September to October 2026, the weakest month in AEI data going back to 2012",
+   "sub": "Annual gains have cooled to 1.1%, and supply is the highest in more than a decade."
+  },
+  {
+   "type": "stat",
+   "kicker": "Supply builds",
+   "big": "5.3",
+   "label": "months of supply in October, the most since *February 2015*",
+   "body": "Up from 5.0 in September and 3.6 in October 2019. It is still a sellers' market by AEI's measure (under 7 months) in 50 of the 58 largest metros."
+  },
+  {
+   "type": "bars",
+   "kicker": "Where prices still climb",
+   "title": "Biggest *annual gains*",
+   "bars": [
+    [
+     "San Francisco",
+     6.3
+    ],
+    [
+     "Memphis",
+     6.2
+    ],
+    [
+     "St. Louis",
+     4.4
+    ],
+    [
+     "Kansas City",
+     4.1
+    ],
+    [
+     "Milwaukee",
+     4.0
+    ]
+   ],
+   "prefix": "+",
+   "unit": "%",
+   "highlight": [
+    "St. Louis",
+    "Kansas City",
+    "Milwaukee"
+   ],
+   "note": "Three of the top five are *Midwest metros*. Milwaukee also has the tightest supply of the 58 largest metros, at 2.6 months."
+  },
+  {
+   "type": "points",
+   "kicker": "Where prices are falling",
+   "title": "26 of 58 big metros are *down from a year ago*",
+   "points": [
+    "San Antonio: *-5.0%*, the steepest drop",
+    "Seattle: *-4.7%*",
+    "Salt Lake City: *-2.7%*",
+    "Las Vegas: *-2.6%*",
+    "Riverside-San Bernardino: *-2.6%*"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Momentum has *shifted*",
+   "body": "A record one-month dip and rising supply give buyers more room to negotiate heading into winter. Use the latest local sales, not last spring's comps, when you price listings and set seller expectations.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
