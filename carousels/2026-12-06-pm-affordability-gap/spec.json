@@ -1,0 +1,90 @@
+{
+ "source": "NAR data via Zoocasa and Real Estate News",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Affordability",
+   "headline": [
+    "Affordable on paper,",
+    "*tight in real life*"
+   ],
+   "fig": "$3,172",
+   "fig_caption": "Typical total monthly cost to own in August 2026, including taxes, insurance and PMI, up 3.5% in a year",
+   "sub": "NAR's index has read affordable for a full year. Buyers' budgets tell a different story."
+  },
+  {
+   "type": "stat",
+   "kicker": "The headline gauge",
+   "big": "24.8%",
+   "label": "of income goes to the typical mortgage payment, per NAR's *October index*",
+   "body": "NAR's Housing Affordability Index has held above 100 for a year, so a median-income family qualifies on paper. In 2023 and 2024 it never topped 97.9. It counts only principal and interest, with no other debt."
+  },
+  {
+   "type": "bars",
+   "kicker": "What the index leaves out",
+   "title": "Costs are *outrunning pay*",
+   "bars": [
+    [
+     "Insurance",
+     4.8
+    ],
+    [
+     "Loan payment",
+     3.6
+    ],
+    [
+     "All-in cost",
+     3.5
+    ],
+    [
+     "Property taxes",
+     2.9
+    ],
+    [
+     "Income",
+     2.4
+    ]
+   ],
+   "prefix": "+",
+   "unit": "%",
+   "highlight": [
+    "Income"
+   ],
+   "note": "Change from Aug. 2025 to Aug. 2026. Taxes, insurance and PMI add *$822 a month* on top of the typical loan payment."
+  },
+  {
+   "type": "bars",
+   "kicker": "Where it pencils out",
+   "title": "Affordability index *by region*",
+   "bars": [
+    [
+     "Midwest",
+     129.7
+    ],
+    [
+     "South",
+     112.7
+    ],
+    [
+     "Northeast",
+     95.1
+    ],
+    [
+     "West",
+     77.9
+    ]
+   ],
+   "highlight": [
+    "Midwest"
+   ],
+   "note": "NAR, September 2026. Above 100 means a median-income family qualifies. For first-time buyers, the index sits at just *68.9*."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Sell the *full monthly number*",
+   "body": "Headline gauges skip taxes, insurance and the debt buyers already carry. Walk clients through the all-in monthly cost early, so their price range matches what they can really live with.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
