@@ -1,0 +1,42 @@
+{
+ "source": "HousingWire, Dec. 7, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Brokerage strategy",
+   "headline": [
+    "Brokers trim the",
+    "*tech clutter*"
+   ],
+   "fig": "130→3",
+   "fig_caption": "Tech vendors at HomeServices of America after its consolidation push",
+   "sub": "Heading into 2027, brokerage leaders are cutting tools and leaning back into fundamentals."
+  },
+  {
+   "type": "stat",
+   "kicker": "The sprawl problem",
+   "big": "400",
+   "label": "processes for the same task, spread across *40 different platforms*",
+   "body": "That is what HomeServices found before folding its operations into one system it calls OnePoint. Chris Kelly also cautioned that conditions that used to feel normal may not return until 2029."
+  },
+  {
+   "type": "points",
+   "kicker": "Resetting for 2027",
+   "title": "What leaders say *they're changing*",
+   "points": [
+    "Human Element: *5 great tools* over 25 barely used.",
+    "REMAX Victory: dropping *canned drip campaigns* for personal outreach.",
+    "Howard Hanna: *first-year production minimums* for new agents.",
+    "ENRG Realty: training *built around each agent*, not one-size-fits-all.",
+    "First Team: done *waiting for lower rates*."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Fewer tools, *better habits*",
+   "body": "Brokers are betting on steady outreach to past clients, daily calls and a well-kept CRM. Audit what you pay for, keep only what you use weekly, and put the time saved into real conversations.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

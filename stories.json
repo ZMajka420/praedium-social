@@ -295,23 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-01",
-   "title": "NAR links capital gains exclusion limits to 638,000 missing listings (HousingWire, Nov 30 2026; article not fetched; verify). NAR-commissioned 2025 studies: 34% of owners (29M) could exceed the $250K exclusion and 10% (8M) the $500K; 56% projected over $250K by 2030 (verified on nar.realtor this run)",
-   "sources": [
-    "https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
-    "https://www.nar.realtor/taxes/capital-gains/the-capital-gains-cliff-is-coming-how-reform-can-unlock-housing-supply"
-   ],
-   "angle": "Seller lock-in and listing supply; strictly factual, no tax advice or advocacy, tell agents to refer clients to tax pros"
-  },
-  {
-   "found": "2026-12-01",
-   "title": "Builders face a smaller pool of ready buyers (HousingWire, Nov 30 2026; not fetched; verify)",
-   "sources": [
-    "https://www.housingwire.com/articles/who-buys-new-homes/"
-   ],
-   "angle": "New-construction buyer pool; pairs with Nov 25 new home sales post"
-  },
-  {
-   "found": "2026-12-01",
    "title": "HousingWire Mortgage Rates Center Dec 1: 30-yr conforming 7.51% (down 2 bps WoW), FHA 7.16% (down 14 bps), jumbo 7.55%; CME FedWatch shows 93% of traders expect a 25-bp hike at the Fed's final 2026 meeting (would be second hike this year, to 4%-4.25%)",
    "sources": [
     "https://www.housingwire.com/articles/mortgage-rates-lower-fed-hike/"
@@ -417,6 +400,22 @@
     "https://finviz.com/news/429638/redfins-2027-predictions-no-rate-relief-but-flat-home-prices-and-leverage-for-buyers"
    ],
    "angle": "2027 outlook; overlaps Nov 29 and Dec 3 forecast posts, use after mid-December"
+  },
+  {
+   "found": "2026-12-07",
+   "title": "Zillow temporarily disabled about 300,000 accounts after detecting 'unusual activity' (password-reset emails Dec 5-6); says no evidence personal info was compromised; separate ransomware claim by group 'n0n' called unrelated (Real Estate News, Dec 7 2026)",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/07/300k-zillow-users-encounter-disruptions-over-the-weekend"
+   ],
+   "angle": "Account security / phishing hygiene for agents; pairs with Nov 23 seller impersonation post"
+  },
+  {
+   "found": "2026-12-07",
+   "title": "The Ten: a 2026 timeline of the listing wars (Real Estate News, Dec 5 2026): 18 federal suits pending; MRED (Chicago) first MLS to partner with Compass (Apr 24); Zillow sued Compass and MRED (May 12), injunction vs. MRED denied (Sept); WA, CT, NY passed private-listing laws, Illinois proposed one",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/05/the-ten-listing-wars-get-uglier-as-pre-marketing-raises-the-stakes"
+   ],
+   "angle": "Year-in-review of pre-marketing fights with a Chicago/MRED angle; overlaps Compass posts, use late December"
   }
  ]
 }
