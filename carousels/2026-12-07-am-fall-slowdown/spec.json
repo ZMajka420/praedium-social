@@ -1,0 +1,75 @@
+{
+ "source": "Realtor.com November 2026 Housing Report",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Housing market",
+   "headline": [
+    "Buyers step back",
+    "*as rates climb*"
+   ],
+   "fig": "-13.5%",
+   "fig_caption": "Pending listings vs. a year ago, the steepest drop since Sept. 2023",
+   "sub": "The early-2026 rebound has faded into a fall slowdown, per Realtor.com's latest monthly report."
+  },
+  {
+   "type": "stat",
+   "kicker": "What changed",
+   "big": "-12.6%",
+   "label": "buyer purchasing power from *February to mid-November*",
+   "body": "Mortgage rates rose from 5.98% in late February to 7.28% in mid-November. At the February low, about half of mortgages were near market rates; now it's closer to a third, so more owners feel locked in again."
+  },
+  {
+   "type": "points",
+   "kicker": "The November scorecard",
+   "title": "Supply up, *deals down*",
+   "points": [
+    "Active listings rose *8.2%* to 1,161,659.",
+    "New listings fell *8.0%* to 304,348.",
+    "Median list price fell *3.0%* to $402,500.",
+    "*19.0%* of listings had a price cut, up 1 point.",
+    "Homes sat a median *67 days*, 3 more than last year."
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "Bucking the trend",
+   "title": "Biggest list price gains *among top 50 metros*",
+   "bars": [
+    [
+     "Virginia Beach",
+     5.0
+    ],
+    [
+     "Detroit",
+     4.9
+    ],
+    [
+     "Chicago",
+     4.2
+    ],
+    [
+     "San Jose",
+     3.4
+    ],
+    [
+     "Providence",
+     2.2
+    ]
+   ],
+   "prefix": "+",
+   "unit": "%",
+   "highlight": [
+    "Chicago"
+   ],
+   "note": "Year-over-year change, Nov. 2026. Chicago is also one of the few big metros where active listings fell (*-0.8%*), and just 15.9% of its listings had a price cut."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Price it right, *from day one*",
+   "body": "With more homes on the market, fewer buyers signing and nearly 1 in 5 listings cutting price, pricing is the whole game. Show sellers the local numbers, because markets like Chicago are moving very differently from the national picture.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

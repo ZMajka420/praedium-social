@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-11-29",
-   "title": "Agents were quick to adopt AI, now they need strategy: NAR 2025 Technology Survey says 46% of agents use AI-generated content; copywriting uptake more than double distribution/follow-up",
-   "sources": [
-    "Real Estate News column, Nov 28 2026: https://www.realestatenews.com/2026/11/28/agents-were-quick-to-adopt-ai-now-they-need-to-get-strategic"
-   ],
-   "angle": "Practical AI marketing tips (target ZIPs, one consistent claim, measure booked consults); overlaps Nov 16 AI post, use after mid-December"
-  },
-  {
    "found": "2026-12-01",
    "title": "NAR links capital gains exclusion limits to 638,000 missing listings (HousingWire, Nov 30 2026; article not fetched; verify). NAR-commissioned 2025 studies: 34% of owners (29M) could exceed the $250K exclusion and 10% (8M) the $500K; 56% projected over $250K by 2030 (verified on nar.realtor this run)",
    "sources": [
@@ -417,6 +409,14 @@
     "https://www.realestatenews.com/2026/12/03/compass-disputes-efficiency-argument-in-bid-to-sever-mls-cases"
    ],
    "angle": "Listing-wars legal update; pairs with Nov 12 Compass-sues-15-MLSs post"
+  },
+  {
+   "found": "2026-12-07",
+   "title": "Redfin 2027 predictions: no rate relief but flat home prices and leverage for buyers (Redfin, early Dec 2026; not fetched; verify)",
+   "sources": [
+    "https://finviz.com/news/429638/redfins-2027-predictions-no-rate-relief-but-flat-home-prices-and-leverage-for-buyers"
+   ],
+   "angle": "2027 outlook; overlaps Nov 29 and Dec 3 forecast posts, use after mid-December"
   }
  ]
 }
