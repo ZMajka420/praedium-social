@@ -294,22 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-01",
-   "title": "HousingWire Mortgage Rates Center Dec 1: 30-yr conforming 7.51% (down 2 bps WoW), FHA 7.16% (down 14 bps), jumbo 7.55%; CME FedWatch shows 93% of traders expect a 25-bp hike at the Fed's final 2026 meeting (would be second hike this year, to 4%-4.25%)",
-   "sources": [
-    "https://www.housingwire.com/articles/mortgage-rates-lower-fed-hike/"
-   ],
-   "angle": "Rate watch ahead of a Fed hike; overlaps recent rate posts, so wait for the decision"
-  },
-  {
-   "found": "2026-12-01",
-   "title": "Commission lawsuit tracker as of Nov 30: settlements upheld total more than $1B; Gibson/Umpa brokerage settlements ~$110.6M bring class total to ~$1.02B; ~$711M sitting in settlement accounts with no payout timeline; Gibson class-cert oral argument Jan 13, 2027",
-   "sources": [
-    "https://www.inman.com/2026/12/01/sitzer-burnett-gibson-moehrl-burton-lawsuits/"
-   ],
-   "angle": "Where the big commission cases stand; good explainer for agents"
-  },
-  {
    "found": "2026-12-02",
    "title": "Why small price cuts fail and round numbers work better (HousingWire agent column, Dec 1 2026; not fetched; verify)",
    "sources": [
@@ -416,6 +400,22 @@
     "https://www.realestatenews.com/2026/12/05/the-ten-listing-wars-get-uglier-as-pre-marketing-raises-the-stakes"
    ],
    "angle": "Year-in-review of pre-marketing fights with a Chicago/MRED angle; overlaps Compass posts, use late December"
+  },
+  {
+   "found": "2026-12-08",
+   "title": "HouseCanary Market Pulse Nov 2026 (single-family, updated Dec 3): contracts 207,040 (-19.7% YoY); net new listings 157,396 (-25.2%); new listing volume -10.4%, removals +33.2%; inventory +13.5% YoY; months of supply 6.37 (5.85 in Oct); median DOM 57; median list $438,425 (-0.2%), median closed $421,855 (+2.0%); sale-to-list 96.9%; condos: contracts -26.2%, months of supply 8.28. No Illinois data.",
+   "sources": [
+    "https://www.housecanary.com/blog/market-pulse-2026-november"
+   ],
+   "angle": "Contracts and listings both crater; overlaps Dec 5 PM sellers-pulling-listings and Dec 7 AM fall slowdown posts, use after mid-December"
+  },
+  {
+   "found": "2026-12-08",
+   "title": "States plan 2027 push to expand co-living and roll back roommate caps (HousingWire, Dec 7 2026): PA HB 2109 passed House, stalled in Senate; CT SB 339 passed Senate, no House vote; RI ROOM Act stalled; Illinois among possible 2027 states; 32 states have no law protecting unrelated roommates (Pacific Legal Foundation)",
+   "sources": [
+    "https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/"
+   ],
+   "angle": "Housing policy explainer with a possible Illinois angle; strictly factual, no political commentary"
   }
  ]
 }

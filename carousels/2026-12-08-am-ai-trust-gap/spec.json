@@ -1,0 +1,63 @@
+{
+ "source": "2027 Swanepoel Trends Report via Real Estate News",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Consumer trends 2027",
+   "headline": [
+    "Buyers use AI,",
+    "*but want people*"
+   ],
+   "fig": "55%",
+   "fig_caption": "of US buyers would rather work with a person to get a mortgage, up from 46% a year earlier",
+   "sub": "AI is now part of the home search. Trust in it is a different story."
+  },
+  {
+   "type": "points",
+   "kicker": "AI is already in the search",
+   "title": "Buyers are *already using AI*",
+   "points": [
+    "NerdWallet: about *half of likely buyers* have used or plan to use AI tools.",
+    "Bank of America: *1 in 5 buyers* has used AI to research housing.",
+    "Veterans United: *53%* of 400 would-be buyers are comfortable buying with no direct human role.",
+    "Same survey: *68%* would at least somewhat trust mortgage info from AI."
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "The trust swing",
+   "title": "More buyers *want a human*",
+   "bars": [
+    [
+     "Legal, now",
+     66
+    ],
+    [
+     "Legal, then",
+     54
+    ],
+    [
+     "Mortgage, now",
+     55
+    ],
+    [
+     "Mortgage, then",
+     46
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Legal, now",
+    "Mortgage, now"
+   ],
+   "note": "Share preferring a person, now vs. the prior year. Cotality found that preference has risen for every major task, and in a June 2026 Gallup poll, *40%* said AI does more harm than good."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Be the human *they trust*",
+   "body": "Buyers will show up having done homework with AI, and your first inquiry may even come from their AI assistant. Let tech handle research and follow-up, then own the high-stakes moments: pricing, negotiation and checking every document.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
