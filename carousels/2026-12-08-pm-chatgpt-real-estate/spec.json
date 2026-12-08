@@ -1,0 +1,44 @@
+{
+ "source": "OpenAI, ChatGPT for Real Estate page, Dec. 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AI and proptech",
+   "headline": [
+    "ChatGPT gets a",
+    "*real estate plugin*"
+   ],
+   "sub": "OpenAI's new Real Estate Agent plugin connects ChatGPT to the CRMs, e-sign and staging tools agents already use."
+  },
+  {
+   "type": "points",
+   "kicker": "What it does",
+   "title": "Five jobs it *takes on*",
+   "points": [
+    "*Listings:* MLS-style copy, flyers and social posts from seller notes and photos.",
+    "*Buyer sites:* a private page per buyer with wish list, favorites and tour requests.",
+    "*Deals:* checklists that flag missing paperwork, deadlines and who still has to sign.",
+    "*Reports:* weekly neighborhood updates from new listings, sales and days on market.",
+    "*Follow-ups:* finds leads waiting in your CRM and drafts the reply."
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "How it plugs in",
+   "title": "Built on the *tools you use*",
+   "points": [
+    "Launch partners include *CRMs*, *e-signature*, *virtual staging*, Zillow, Canva and Calendly.",
+    "Admins choose which apps are turned on, and agents connect their own accounts with the access they already have.",
+    "Business data is *not used to train* OpenAI's models by default.",
+    "OpenAI says users should *review every output* before using it."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "AI drafts. *You sign off.*",
+   "body": "Listing copy and follow-ups are about to get faster for everyone, so speed alone won't set you apart. Your pricing advice, negotiation and a careful read of everything AI writes in your name will. You're still accountable for every word.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
