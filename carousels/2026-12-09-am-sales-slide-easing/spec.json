@@ -1,0 +1,72 @@
+{
+ "source": "Zillow November 2026 Market Report",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Housing market",
+   "headline": [
+    "The sales slide",
+    "may be *easing*"
+   ],
+   "fig": "-15.6%",
+   "fig_caption": "Newly pending listings vs. a year ago (October: -16.8%)",
+   "sub": "Zillow's November report says the worst pace of the decline is likely behind us."
+  },
+  {
+   "type": "stat",
+   "kicker": "The 2027 outlook",
+   "big": "-5.3%",
+   "label": "projected change in existing-home sales in *2027*",
+   "body": "If rates stay on their current path, Zillow says that would be the lowest annual total since 2011. Its most likely scenario keeps rates above 7% until September."
+  },
+  {
+   "type": "points",
+   "kicker": "The November scorecard",
+   "title": "Better month, *tougher year*",
+   "points": [
+    "Typical home value: *$361,117*, up 0.3% YoY.",
+    "Typical payment: *$1,959*, up $197 from a year ago.",
+    "Payments take *33.9%* of median income.",
+    "Days to go pending: *38*, up 5 from last year.",
+    "Price cuts: *22.1%* of listings (26.5% in Oct.)"
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "The Chicago angle",
+   "title": "Chicago keeps *outpacing the nation*",
+   "bars": [
+    [
+     "Chicago rents",
+     4.9
+    ],
+    [
+     "Chicago values",
+     4.4
+    ],
+    [
+     "U.S. rents",
+     3.1
+    ],
+    [
+     "U.S. values",
+     0.3
+    ]
+   ],
+   "prefix": "+",
+   "unit": "%",
+   "highlight": [
+    "Chicago rents",
+    "Chicago values"
+   ],
+   "note": "Year-over-year change, Nov. 2026. Chicago metro inventory rose *5.5%*, and sales are tracking 1.5% above last year."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Slower, *not stalled*",
+   "body": "Sales are still falling, just more gently. In what could be the slowest year since 2011, the agents who win will be the ones who stay close to past clients and know their local numbers cold.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
