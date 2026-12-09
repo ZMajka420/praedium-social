@@ -1,0 +1,70 @@
+{
+ "source": "Federal Reserve via RISMedia and The Mortgage Reports",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Fed decision",
+   "headline": [
+    "The Fed hikes,",
+    "*more may follow*"
+   ],
+   "fig": "4.25%",
+   "fig_caption": "Top of the new fed funds range of 4% to 4.25%, set by a *unanimous 12-0 vote*",
+   "sub": "The quarter-point hike is the Fed's second of 2026, and its outlook now points to two more in 2027."
+  },
+  {
+   "type": "bars",
+   "kicker": "The Fed's own projections",
+   "title": "The rate path *moved higher*",
+   "bars": [
+    [
+     "2027, new",
+     4.6
+    ],
+    [
+     "2027, Sept.",
+     4.1
+    ],
+    [
+     "2028, new",
+     4.1
+    ],
+    [
+     "2028, Sept.",
+     3.9
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "2027, new",
+    "2028, new"
+   ],
+   "note": "Median projected fed funds rate at year-end, December vs. September. The long-run estimate rose to *3.4%* from 3.2%."
+  },
+  {
+   "type": "stat",
+   "kicker": "What about mortgages?",
+   "big": "7.21%",
+   "label": "Freddie Mac's 30-year fixed average as of *Dec. 3*",
+   "body": "The hike was widely expected, so MBA's chief economist says mortgage rates are unlikely to move much on the news. MBA expects 30-year rates to stay above 7% through 2027."
+  },
+  {
+   "type": "points",
+   "kicker": "What changes for clients",
+   "title": "Who feels it, *who doesn't*",
+   "points": [
+    "Fixed-rate loans: the rate is *set at closing* and doesn't move with the Fed.",
+    "ARMs and HELOCs *can adjust* as the Fed raises short-term rates.",
+    "Fed's 2026 growth view: *2.9%*, up from 2.3%.",
+    "Fed's 2027 core inflation view: *2.7%*, up from 2.5%."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Plan for *higher for longer*",
+   "body": "Don't build your 2027 business around a rate drop. Help buyers compare lender quotes, understand rate locks, and see how any adjustable debt they carry could change.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
