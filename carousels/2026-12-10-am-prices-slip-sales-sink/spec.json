@@ -1,0 +1,49 @@
+{
+ "source": "NAR Existing-Home Sales report, November 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Home sales",
+   "headline": ["Sales sink, and", "*prices slip too*"],
+   "fig": "3.49M",
+   "fig_caption": "Annualized pace of existing-home sales in November, *down 14.7%* from a year ago",
+   "sub": "The slowest pace since July 2010, and the national median price has now dipped two months running."
+  },
+  {
+   "type": "stat",
+   "kicker": "The price check",
+   "big": "-0.1%",
+   "label": "change in the national median price, now *$409,400*",
+   "body": "October was revised to a 0.2% annual decline, so this is the second straight dip. Single-family prices fell 0.2%, while condos rose 0.5%."
+  },
+  {
+   "type": "bars",
+   "kicker": "Every region fell",
+   "title": "Sales drop, *by region*",
+   "bars": [["West", 21.3], ["South", 15.0], ["Midwest", 11.3], ["Northeast", 10.0]],
+   "prefix": "-",
+   "unit": "%",
+   "highlight": ["Midwest"],
+   "note": "Year-over-year change in sales pace. The *Midwest median still rose 0.3%* to $318,200, while the South and West each fell 1.2%."
+  },
+  {
+   "type": "points",
+   "kicker": "The November scorecard",
+   "title": "Buyers get *more room*",
+   "points": [
+    "Months' supply: *5.2*, up from 4.2 a year ago.",
+    "Median days on market: *39*, up from 36.",
+    "First-time buyers: *31%* of sales.",
+    "Cash buyers: *30%*, up from 27%.",
+    "30-year rate averaged *7.20%* (7.33% in Oct.)"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Price for *today's buyer*",
+   "body": "With homes sitting longer, sellers need list prices grounded in fresh comps. NAR's chief economist says rates may be near their peak, so it's a good time to reconnect with buyers who paused this fall.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

@@ -295,15 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-02",
-   "title": "Cotality US Home Price Insights Dec 2026 (Oct data, published Dec 1): national +1.7% YoY, -0.3% MoM; Illinois tops states again at +7.0% (Rhode Island 6.2%, Connecticut 5.3%, New Jersey 5.2%, Ohio 5.1%); 21 of top 100 metros forecast to decline by Oct 2027, up from 19; forecast page inconsistent (0.7% vs 0.9%)",
-   "sources": [
-    "https://www.cotality.com/insights/articles/us-home-price-insights-december-2026",
-    "https://themortgagereports.com/138016/home-prices-october-2026-cotality"
-   ],
-   "angle": "Illinois price leadership; near-identical to Nov 7 AM post, use only with a fresh angle (e.g., the metros-at-risk list)"
-  },
-  {
-   "found": "2026-12-02",
    "title": "Congress passes BAAJA permitting reform (House 249-176 on Dec 1; Senate 62-33 on Nov 19); narrows federal NEPA/historic reviews for HUD/FHA/USDA-backed housing, speeds Clean Water Act wetland permits; NAHB, NMHC, NAA, YIMBY Action back it; signing expected",
    "sources": [
     "https://www.housingwire.com/articles/house-votes-to-pass-baaja/",
@@ -416,6 +407,14 @@
     "https://www.realestatenews.com/2026/12/08/recolorado-exploring-acquisition-of-elevatemls"
    ],
    "angle": "MLS consolidation continues; what bigger MLS footprints mean for agents' data access and fees"
+  },
+  {
+   "found": "2026-12-10",
+   "title": "LPT Aperture Holdings (20,000+ agents; LPT Realty + Aperture Global; No. 11 brokerage by 2025 volume) joins Zillow Preview pre-marketing program; listings show on Zillow, Trulia, Realtor.com and RealScout; rolls out 4-phase seller marketing plan: First Look (Preview), 24-Hour Listing Launch, MLS Syndication, Beyond the MLS (Zillow Showcase). Compass has its own 3-phase plan (Real Estate News, Dec 9 2026)",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/09/lpt-joins-zillow-preview-unveils-4-phase-marketing-plan"
+   ],
+   "angle": "Pre-marketing goes mainstream; overlaps Nov 14 Zillow Preview/RealScout post, so use after Dec 16 or pair with listing-wars update"
   }
  ]
 }
