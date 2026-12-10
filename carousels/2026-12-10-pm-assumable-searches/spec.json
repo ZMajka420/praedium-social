@@ -1,0 +1,72 @@
+{
+ "source": "Zillow Zeitgeist 2026; RetroRate; Freddie Mac",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Zillow search trends",
+   "headline": [
+    "Buyers searched",
+    "for *a way in*"
+   ],
+   "fig": "Top 5",
+   "fig_caption": "Where *\"assumable\"* landed in Zillow's 2026 national searches, up from outside the top 40",
+   "sub": "With rates above 7%, shoppers hunted for cheaper loans they could take over from sellers."
+  },
+  {
+   "type": "points",
+   "kicker": "What shoppers typed in 2026",
+   "title": "Practical, *not fancy*",
+   "points": [
+    "*Pool* was still No. 1 nationally.",
+    "*Assumable* jumped into the top 5, and made the top 25 in all 50 states.",
+    "*ADU* hit the top 12; *guesthouse*, the top 20.",
+    "*Lease purchase* climbed hundreds of spots.",
+    "In Illinois, *lease to own* ranked No. 6, the highest of any state."
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "Why assumable is hot",
+   "title": "Older loans, *lower rates*",
+   "bars": [
+    [
+     "Texas",
+     4.82
+    ],
+    [
+     "Florida",
+     4.84
+    ],
+    [
+     "Mississippi",
+     4.87
+    ],
+    [
+     "30-yr today",
+     7.23
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Texas",
+    "Florida",
+    "Mississippi"
+   ],
+   "note": "Average rate on FHA and VA assumable loans by state, per RetroRate, vs. Freddie Mac's 30-year average on Dec. 10. Texas alone has about *1.1 million* of these loans."
+  },
+  {
+   "type": "stat",
+   "kicker": "The missed opportunity",
+   "big": "92%",
+   "label": "of assumable listings in a RetroRate audit *never mentioned the loan* in public remarks",
+   "body": "Keyword searches only find these homes if the listing agent says so, and many agents don't know their seller's loan can be assumed."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Ask about *the loan*",
+   "body": "Ask sellers early what kind of mortgage they have. If a lender confirms it's assumable, say so in the listing remarks. Buyers are searching for it.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
