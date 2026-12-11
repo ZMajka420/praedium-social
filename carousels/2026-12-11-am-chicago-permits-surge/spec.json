@@ -1,0 +1,92 @@
+{
+ "source": "Chicago Dept. of Buildings data via Axios Chicago, Dec. 7, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Chicago housing",
+   "headline": [
+    "Chicago is building",
+    "*more homes again*"
+   ],
+   "fig": "+28%",
+   "fig_caption": "Net new housing units permitted in Chicago, Jan. to Sept. 2026 vs. 2025",
+   "sub": "The city cleared 3,685 net new units in the first nine months of the year."
+  },
+  {
+   "type": "bars",
+   "kicker": "Two years of growth",
+   "title": "Net new units permitted, *Jan. to Sept.*",
+   "bars": [
+    [
+     "2024",
+     1345
+    ],
+    [
+     "2025",
+     2871
+    ],
+    [
+     "2026",
+     3685
+    ]
+   ],
+   "highlight": [
+    "2026"
+   ],
+   "note": "Renovation and alteration permits added a net *1,200+ units* on their own, up 36% from a year earlier."
+  },
+  {
+   "type": "bars",
+   "kicker": "Where it's planned, Jan. to Sept.",
+   "title": "Top areas for *new units*",
+   "bars": [
+    [
+     "Near North Side",
+     745
+    ],
+    [
+     "Near West Side",
+     553
+    ],
+    [
+     "Lake View",
+     250
+    ],
+    [
+     "Logan Square",
+     202
+    ],
+    [
+     "E. Garfield Park",
+     168
+    ],
+    [
+     "Lincoln Square",
+     156
+    ]
+   ],
+   "highlight": [
+    "Logan Square",
+    "Lincoln Square"
+   ],
+   "note": "Logan Square jumped from *52* units a year earlier, and Lincoln Square from *31*."
+  },
+  {
+   "type": "points",
+   "kicker": "The bigger picture",
+   "title": "Why it matters *right now*",
+   "points": [
+    "Per Case-Shiller, Chicago led major U.S. markets in price growth for a *sixth straight month* in September, up 6.9%.",
+    "Per Realtor.com, Chicago listings fell *5.3%* in September while national inventory rose 5.4%.",
+    "Per the Census, Cook, DuPage, Will and Lake counties all permitted *fewer units* through October than in 2025."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Supply is coming, *slowly*",
+   "body": "Permits are not finished homes, and some projects never get built. But knowing where units are planned helps you brief buyers on new-construction options and sellers on the competition ahead.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
