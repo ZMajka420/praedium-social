@@ -1,0 +1,78 @@
+{
+ "source": "Redfin buyers vs. sellers report, Nov. 2026 (Dec. 9 release)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Market balance",
+   "headline": [
+    "Prices now fall",
+    "*where buyers rule*"
+   ],
+   "fig": "-0.8%",
+   "fig_caption": "Average annual price change in buyer's markets, November",
+   "sub": "42 of the 50 most populous metros are buyer's markets, the most since 2013."
+  },
+  {
+   "type": "stat",
+   "kicker": "The price split",
+   "big": "+4.4%",
+   "label": "average price growth in the *3 seller's markets*",
+   "body": "That's year over year. Buyer's markets averaged a 0.8% drop, deeper than February's 0.1% dip, and the U.S. median sale price fell 0.9%."
+  },
+  {
+   "type": "bars",
+   "kicker": "Where the gap is widest",
+   "title": "The seller surplus, *by metro*",
+   "bars": [
+    [
+     "Miami",
+     186.1
+    ],
+    [
+     "Nashville",
+     178.5
+    ],
+    [
+     "San Antonio",
+     156.5
+    ],
+    [
+     "Las Vegas",
+     144.6
+    ],
+    [
+     "Houston",
+     133.2
+    ],
+    [
+     "U.S. overall",
+     72.6
+    ]
+   ],
+   "prefix": "+",
+   "unit": "%",
+   "highlight": [
+    "U.S. overall"
+   ],
+   "note": "Chicago is one of just *4 balanced* big metros, alongside Boston, Milwaukee and San Francisco."
+  },
+  {
+   "type": "points",
+   "kicker": "The scoreboard",
+   "title": "What changed *in a year*",
+   "points": [
+    "*72.6% more sellers than buyers,* up from 46.4% a year earlier.",
+    "*About 132,000 fewer buyers* and 42,000 more sellers than last November.",
+    "*Austin prices fell 9.8%,* with Houston and San Antonio down 3.9% each.",
+    "*Montgomery County, Pa.* topped seller's markets with prices up 8.5%."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Know which side *you're on*",
+   "body": "The national number hides a sharp local split. Where sellers pile up, pricing to the competition matters most. In balanced markets like Chicago, prepared listings still hold their ground.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
