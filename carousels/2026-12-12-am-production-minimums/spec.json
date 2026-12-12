@@ -1,0 +1,41 @@
+{
+ "source": "HousingWire, Dec. 11, 2026; NAR 2026 Member Profile",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Brokerage",
+   "headline": [
+    "Brokerages raise",
+    "*the agent bar*"
+   ],
+   "fig": "+30%",
+   "fig_caption": "Compass's increase to its minimum production bar for incoming agents",
+   "sub": "Howard Hanna and others are adding production minimums as sales slow."
+  },
+  {
+   "type": "stat",
+   "kicker": "The new floor",
+   "big": "12",
+   "label": "home sales a year to stay at *Pemberton Real Estate*",
+   "body": "The broker-owner enforces it fairly strictly, with room for life events. For context, the typical Realtor closed 9 transaction sides in 2025, per NAR."
+  },
+  {
+   "type": "points",
+   "kicker": "Who's doing what",
+   "title": "Minimums are *spreading*",
+   "points": [
+    "*Howard Hanna:* new hires must meet a first-year minimum, with coaching to get there.",
+    "*Compass:* raised its entry bar 30% in October; new agents join through teams.",
+    "*Not everyone agrees:* Lamacchia Realty dropped minimums and now does periodic roster cleanups.",
+    "*The backdrop:* economists forecast fewer than 3.7 million existing-home sales in 2027."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Prove it *with numbers*",
+   "body": "With fewer deals to go around, brokers are choosing who stays. Track every lead, follow-up and closing so your production speaks for itself.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

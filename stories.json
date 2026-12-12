@@ -294,25 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-02",
-   "title": "BAAJA permitting reform signed into law Dec 3, 2026 (House 249-176 Dec 1; Senate Nov 19): enforceable federal permitting deadlines, many HUD/USDA-backed housing projects skip historic reviews, streamlined CDBG/HOME and Clean Water Act reviews; NAA/NMHC cite regulation at 40.6% of multifamily development costs",
-   "sources": [
-    "https://www.multifamilydive.com/news/baaja-permitting-bill-pass-house-trump/876168/",
-    "https://www.housingwire.com/articles/house-votes-to-pass-baaja/",
-    "https://www.nahb.org/news-and-economics/press-releases/2026/12/nahb-commends-congress-landmark-permitting-reform",
-    "https://www.rismedia.com/2026/11/23/permitting-reform-bill-passes-senate-as-industry-awaits-house-decision/"
-   ],
-   "angle": "Housing supply policy explainer once signed; strictly factual, no political commentary; needs harder housing numbers"
-  },
-  {
-   "found": "2026-12-03",
-   "title": "Census construction spending Oct 2026 (Dec 1): private residential $864.9B SAAR, +3.1% MoM, driven by remodeling (+9.5% MoM per NAHB); single-family -1.2%; residential -6.2% YoY, remodeling -10.3% YoY",
-   "sources": [
-    "https://wrenews.com/october-2026-residential-construction-spending-remodeling-rebound/"
-   ],
-   "angle": "Owners renovating instead of moving; pairs with lock-in theme"
-  },
-  {
    "found": "2026-12-03",
    "title": "Clever Real Estate commission survey (434 agents, Aug 2026) via HousingWire Dec 2 2026: average total commission 5.46% (listing 2.76%, buyer 2.70%), down from 5.70% in Feb 2026; ~$20,000 on a ~$366K median home; Virginia highest 6.00%, New York lowest 4.62%; Midwest 5.61%; Illinois grouped ~4.90-5.03% (no exact figure); monthly buyer-side 2.60% (May) to 2.79% (Oct)",
    "sources": [
@@ -416,6 +397,22 @@
     "https://www.realestatenews.com/2026/12/09/lpt-joins-zillow-preview-unveils-4-phase-marketing-plan"
    ],
    "angle": "Pre-marketing goes mainstream; overlaps Nov 14 Zillow Preview/RealScout post, so use after Dec 16 or pair with listing-wars update"
+  },
+  {
+   "found": "2026-12-12",
+   "title": "Harvard JCHS (Daniel McCue) via Real Estate News Dec 11 2026: 2.3M renter households priced out of buying; income needed for median-priced home up >$15,000 to $108,894 (Feb-Oct); FHA buyers need $134,308 (up >$19,000), more than double median renter income; median existing price $398,000 (Feb) to $416,700 (Oct); 20% down cash up >$3,700",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/11/over-2m-buyers-priced-out-by-high-mortgage-rates-home-prices"
+   ],
+   "angle": "Affordability math for first-time buyer conversations; rate cuts alone won't fix it"
+  },
+  {
+   "found": "2026-12-12",
+   "title": "Realtor.com November 2026 housing report (Dec 7): pending listings -13.5% YoY, steepest since Sept 2023; active listings 1,161,659 (+8.2%); new listings -8.0%; median list price $402,500 (-3.0%, 13th straight annual decline); 19.0% with price cuts; 67 days on market. Chicago: active -0.8%, list price $371,925 (+4.2%), price cuts 15.9%",
+   "sources": [
+    "https://finviz.com/news/430464/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report"
+   ],
+   "angle": "Chicago bucks national slowdown; overlaps Dec 3/10/11 price posts, so use after mid-Dec"
   }
  ]
 }
