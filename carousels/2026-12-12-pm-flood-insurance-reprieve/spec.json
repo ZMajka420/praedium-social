@@ -1,0 +1,63 @@
+{
+ "source": "Inman, The Mortgage Reports and NAR, Dec. 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Insurance",
+   "headline": [
+    "Flood insurance",
+    "gets *a 3-month pass*"
+   ],
+   "fig": "41,300",
+   "fig_caption": "Home sales a month that depend on federal flood coverage, per NAR",
+   "sub": "Congress extended the National Flood Insurance Program to March 19, 2027. It was signed Dec. 12."
+  },
+  {
+   "type": "stat",
+   "kicker": "Kicking the can",
+   "big": "36",
+   "label": "short-term extensions since the last multiyear deal expired in *2017*",
+   "body": "The program went dark for six weeks in fall 2025 and for two days in February 2026. In past lapses, NAR says up to 40,000 sales a month stalled or fell through."
+  },
+  {
+   "type": "bars",
+   "kicker": "Monthly closings at stake",
+   "title": "Sales riding *on NFIP*",
+   "bars": [
+    [
+     "Florida",
+     14870
+    ],
+    [
+     "Texas",
+     3590
+    ],
+    [
+     "California",
+     1680
+    ]
+   ],
+   "highlight": [
+    "Florida"
+   ],
+   "note": "Nationwide, NAR puts it at about *1,360 sales a day*. State figures are from NAR's March 2025 analysis."
+  },
+  {
+   "type": "points",
+   "kicker": "If it lapses again",
+   "title": "A lapse, *explained*",
+   "points": [
+    "*Stops:* no new NFIP policies and no renewals can be written.",
+    "*Continues:* existing policies stay in force through their term, plus a 30-day grace period.",
+    "*Strained:* the program's Treasury borrowing power drops from about $30.4 billion to $1 billion."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Circle *March 19*",
+   "body": "Flag every listing and buyer in a flood zone now. Bind new coverage early, have clients pay renewals the day the bill arrives, and ask whether the seller's policy can transfer to the buyer.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

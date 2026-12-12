@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-03",
-   "title": "Clever Real Estate commission survey (434 agents, Aug 2026) via HousingWire Dec 2 2026: average total commission 5.46% (listing 2.76%, buyer 2.70%), down from 5.70% in Feb 2026; ~$20,000 on a ~$366K median home; Virginia highest 6.00%, New York lowest 4.62%; Midwest 5.61%; Illinois grouped ~4.90-5.03% (no exact figure); monthly buyer-side 2.60% (May) to 2.79% (Oct)",
-   "sources": [
-    "https://www.housingwire.com/articles/average-real-estate-commission-2026-clever-survey/"
-   ],
-   "angle": "Commission benchmarks by state; overlaps Dec 2 AM buyer-agent pay post, use after mid-December; note Clever is a low-fee brokerage"
-  },
-  {
    "found": "2026-12-04",
    "title": "EffectiveAgents analysis (1,291 closed sales, Jan 2024-Nov 2026), Dec 3 2026: average commission 2.70% per side in 2026, unchanged for a third year (2.71% pre-Aug 2024 rules); 3% most common rate at 40% of 2026 sales (34% in 2024); 2.5% on 25%; homes under $300K avg 2.82%, $1M+ avg 2.48%; median per-side commission $10,286 on $388,000 median price (2024: $9,755 on $361,500). No state/metro data; sample is referral-network agents only",
    "sources": [
@@ -413,6 +405,14 @@
     "https://finviz.com/news/430464/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report"
    ],
    "angle": "Chicago bucks national slowdown; overlaps Dec 3/10/11 price posts, so use after mid-Dec"
+  },
+  {
+   "found": "2026-12-12",
+   "title": "BatchData Q3 2026 Investor Pulse via HousingWire Dec 11 2026: investors made 32.6% of US home purchases (6th straight quarter above 30%) but bought ~326,000 homes, down from ~362,000 a year earlier (3rd straight YoY decline); share rises because traditional buyers pulled back; 1,000+ property investors bought 6,727 and sold 7,797 (5th straight quarter of net selling); small investors (1-5 props) ~90% of investor-owned SFR; investors own 18.3% of SF/townhome stock. No Illinois data.",
+   "sources": [
+    "https://housingwire.com/articles/investors-home-purchases-q3-2026"
+   ],
+   "angle": "Investor share is high because regular buyers vanished, and Wall Street landlords are net sellers"
   }
  ]
 }
