@@ -295,14 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-04",
-   "title": "EffectiveAgents analysis (1,291 closed sales, Jan 2024-Nov 2026), Dec 3 2026: average commission 2.70% per side in 2026, unchanged for a third year (2.71% pre-Aug 2024 rules); 3% most common rate at 40% of 2026 sales (34% in 2024); 2.5% on 25%; homes under $300K avg 2.82%, $1M+ avg 2.48%; median per-side commission $10,286 on $388,000 median price (2024: $9,755 on $361,500). No state/metro data; sample is referral-network agents only",
-   "sources": [
-    "https://menafn.com/1112063304/Real-Estate-Commissions-Held-At-27-Per-Side-In-2026-Unchanged-For-A-Third-Year-Analysis-Finds"
-   ],
-   "angle": "Commissions held steady despite settlement; pairs with Clever survey item. Note Dec 2 'buyer agent pay' post overlap; wait until after Dec 16"
-  },
-  {
-   "found": "2026-12-04",
    "title": "Rates stuck ahead of Fed meeting (Real Estate News, Dec 3 2026): Freddie Mac 30-yr 7.21%, unchanged (6.19% a year ago); MND daily 7.44% on Dec 3; CME FedWatch 91.5% odds of a 25-bp hike, 8.5% for 50 bp; MBA week ending Nov 27: total apps -3.6%, refis -13%, purchase +2% SA, unadjusted purchase -16% YoY",
    "sources": [
     "https://www.realestatenews.com/2026/12/03/seasonal-downshift-continues-as-would-be-homebuyers-take-a-pass"
@@ -413,6 +405,14 @@
     "https://housingwire.com/articles/investors-home-purchases-q3-2026"
    ],
    "angle": "Investor share is high because regular buyers vanished, and Wall Street landlords are net sellers"
+  },
+  {
+   "found": "2026-12-13",
+   "title": "ATTOM Q3 2026 Home Flipping Report (Dec 10 2026): 76,988 flips (Q2 86,013; Q3 2025 75,065); flip rate 6.5% of sales (6.7% Q2, 6.8% yr ago); typical gross ROI 15.8% (21.7% Q2, 25% yr ago); gross profit $44,589 (Q2 $60,371; yr ago $65,000); median purchase $282,500, resale $327,089; 151 days to flip (162); FHA buyers 9.2% of flips. Highest large-metro ROI Pittsburgh 72.8%, Buffalo 72.4%, Baltimore 66.6%; lowest Salt Lake City 1.8%, Boston 3.2%. No Illinois data.",
+   "sources": [
+    "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
+   ],
+   "angle": "Flipper profits squeezed: investor-client conversations, pricing flips realistically"
   }
  ]
 }

@@ -1,0 +1,73 @@
+{
+ "source": "NAR 2025 Form 990 via Real Estate News, Dec. 11, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Inside NAR",
+   "headline": [
+    "Where your dues",
+    "*went in 2025*"
+   ],
+   "fig": "$299.6M",
+   "fig_caption": "Member dues, over 80% of NAR's 2025 revenue",
+   "sub": "NAR's newly released 2025 tax filing shows a leaner year: less money in, even less money out."
+  },
+  {
+   "type": "stat",
+   "kicker": "The bottom line",
+   "big": "$324.9M",
+   "label": "spent in 2025, down *$25.2M*",
+   "body": "That's from $350.1M in 2024. Revenue slipped to $345.2M from $360.8M, leaving about $20.3M in the black. Net assets climbed to $421.2M."
+  },
+  {
+   "type": "bars",
+   "kicker": "Biggest line items",
+   "title": "2025 spending, *$ millions*",
+   "bars": [
+    [
+     "Staff pay",
+     78.2
+    ],
+    [
+     "Settlement",
+     52.25
+    ],
+    [
+     "Technology",
+     27.3
+    ],
+    [
+     "Public policy",
+     21.9
+    ],
+    [
+     "Advertising",
+     18.6
+    ]
+   ],
+   "prefix": "$",
+   "unit": "",
+   "highlight": [
+    "Technology"
+   ],
+   "note": "Tech spending nearly doubled from $13.9M. Public policy fell from $48.3M and advertising from $37.4M."
+  },
+  {
+   "type": "points",
+   "kicker": "Also in the filing",
+   "title": "Other lines *worth a look*",
+   "points": [
+    "*Legal:* a $52.25M litigation settlement, the same amount NAR agreed to pay in the Tuccori buyer case. NAR didn't confirm the link.",
+    "*Investments:* income fell to $14.6M from $34M a year earlier.",
+    "*Leadership:* CEO Nykia Wright earned $2.65M in total pay, up 4%, including a $700,000 bonus."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Know what *your dues buy*",
+   "body": "Dues fund most of NAR's budget, and that budget is shifting: less on ads and public policy, more on technology. Know what your national, state and local memberships deliver for what you pay.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
