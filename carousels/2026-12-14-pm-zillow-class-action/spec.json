@@ -1,0 +1,51 @@
+{
+ "source": "Real Estate News, Dec. 14, 2026; RISMedia",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Portals on trial",
+   "headline": [
+    "Agents file a new",
+    "*Zillow class action*"
+   ],
+   "fig": "20",
+   "fig_caption": "Plaintiffs: 19 agents or brokers plus one real estate company",
+   "sub": "Filed Dec. 11 in federal court in Washington state, it builds on the Dupuis case and reaches further back."
+  },
+  {
+   "type": "points",
+   "kicker": "The complaint",
+   "title": "What agents *are alleging*",
+   "points": [
+    "*Fees:* Preferred agents hand over 35% to 40% of their commission on closed deals.",
+    "*Tying:* Premier Agent and Preferred come bundled with a required Follow Up Boss subscription.",
+    "*Steering:* agents who miss pre-approval targets for Zillow Home Loans risk losing their spot.",
+    "*Your name:* automated Follow Up Boss emails, sent as if from the agent, point clients to Zillow's lender."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The reach",
+   "big": "14",
+   "label": "states represented, *including Illinois*",
+   "body": "Claims reach back to 2020, two years further than Dupuis, the agent suit filed in January."
+  },
+  {
+   "type": "points",
+   "kicker": "Where things stand",
+   "title": "Three cases, *one target*",
+   "points": [
+    "*Dupuis:* allowed to proceed in September. It puts Zillow's market share at 61% to 64%.",
+    "*Taylor:* a consumer steering suit, dismissed in July and refiled narrower in August. A ruling is pending.",
+    "*Zillow:* calls the claims flawed, says buyers pick their own agent and lender, and vows to fight."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Allegations, *not findings*",
+   "body": "Nothing has been decided and program terms haven't changed. If you pay for Zillow leads, know your referral fee, your pre-approval targets and every message that goes out under your name.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

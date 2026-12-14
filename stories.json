@@ -294,23 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-04",
-   "title": "Rates stuck ahead of Fed meeting (Real Estate News, Dec 3 2026): Freddie Mac 30-yr 7.21%, unchanged (6.19% a year ago); MND daily 7.44% on Dec 3; CME FedWatch 91.5% odds of a 25-bp hike, 8.5% for 50 bp; MBA week ending Nov 27: total apps -3.6%, refis -13%, purchase +2% SA, unadjusted purchase -16% YoY",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/03/seasonal-downshift-continues-as-would-be-homebuyers-take-a-pass"
-   ],
-   "angle": "Use after the Fed decision next week with fresh numbers; overlaps recent rate posts"
-  },
-  {
-   "found": "2026-12-05",
-   "title": "Realtor.com 2027 forecast (Dec 2): national prices +1.2%; 11 of 100 largest metros projected to decline, led by Austin -5.2%, Seattle -4.6%, Dallas -3.2%, Houston -2.4%, San Antonio -1.5%, Cape Coral and Tampa -1.3%, San Jose and Colorado Springs -1.2%, Boise -0.9%, Portland -0.1%. Note: same report as Dec 3 PM post, so wait until after Dec 17 and use the metro angle; check Chicago's forecast.",
-   "sources": [
-    "https://www.foxbusiness.com/economy/home-prices-expected-fall-11-major-markets-next-year",
-    "https://www.prnewswire.com/news-releases/realtorcom-2027-housing-forecast-market-balance-will-tilt-toward-buyers-but-affordability-expected-to-lag-302954559.html"
-   ],
-   "angle": "Where prices are forecast to fall in 2027"
-  },
-  {
    "found": "2026-12-05",
    "title": "Fed hike still in play despite weak jobs (Real Estate News, Dec 4 2026): economy lost 6,000 jobs in Nov vs. +86,000 forecast; Oct revised to +144,000 from +165,000; unemployment 4.0% (4.1% Oct); FedWatch 94.6% odds of 25-bp hike at Dec 8-9 meeting; MND 30-yr 7.37% Dec 4 (7.44% prior day)",
    "sources": [
@@ -413,6 +396,22 @@
     "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
    ],
    "angle": "Flipper profits squeezed: investor-client conversations, pricing flips realistically"
+  },
+  {
+   "found": "2026-12-14",
+   "title": "Homeowners insurance costs create hurdles for agents (Inman, Dec 14 2026; not fetched; verify figures)",
+   "sources": [
+    "https://www.inman.com/2026/12/14/homeowners-insurance-costs-real-estate-agents/"
+   ],
+   "angle": "Insurance costs as a deal-killer; pairs with Nov 22 insurance premiums post, so use after Dec 20"
+  },
+  {
+   "found": "2026-12-14",
+   "title": "Anthropic and OpenAI invest $200M in Bay Area housing (Real Estate News, Dec 11 2026; not fetched; verify)",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/11/anthropic-openai-invest-200m-in-bay-area-housing"
+   ],
+   "angle": "Tech employers funding housing supply; note Anthropic is the maker of the AI that drafts these posts, so frame neutrally or skip"
   }
  ]
 }
