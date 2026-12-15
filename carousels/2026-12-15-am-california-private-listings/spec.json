@@ -1,0 +1,51 @@
+{
+ "source": "California DRE; Inman; Real Estate News; HousingWire",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Listing rules",
+   "headline": [
+    "California warns on",
+    "*private listings*"
+   ],
+   "fig": "410K",
+   "fig_caption": "Approximate number of licensees the California regulator oversees",
+   "sub": "Steering sellers into limited marketing that doesn't serve them can cost agents a license, the state says."
+  },
+  {
+   "type": "points",
+   "kicker": "The Dec. 14 advisory",
+   "title": "Be ready to *show your work*",
+   "points": [
+    "*Not a ban:* private listings are still allowed, but the agent has to justify them.",
+    "*Proof:* have evidence that limited marketing serves the client's best interest.",
+    "*Disclosure:* clients need full information on their options, with no pressure or steering.",
+    "*Scrutiny:* staff have been told to look closely at licensees who restrict marketing."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The price question",
+   "big": "0.87%",
+   "label": "less for private listings than *standard MLS listings* in 2025",
+   "body": "Coming-soon listings went the other way, at 1.16% more. Both are medians from a regulators' group (ARELLO) study that compared sale prices with estimated values."
+  },
+  {
+   "type": "points",
+   "kicker": "Beyond California",
+   "title": "States are *writing laws*",
+   "points": [
+    "*Passed:* New York, Connecticut and Wisconsin require broad marketing unless the seller opts out.",
+    "*Illinois:* a House bill introduced in February would require public marketing within one calendar day, unless the seller signs an opt-out.",
+    "*California:* no comparable law. This advisory leans on the fiduciary duty agents already owe."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Document *the why*",
+   "body": "Wherever you work, the habit travels well. Walk sellers through every marketing option, explain the trade-offs, and keep a written record of what they chose and why.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
