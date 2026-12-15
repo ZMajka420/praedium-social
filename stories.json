@@ -295,14 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-07",
-   "title": "Redfin 2027 predictions: no rate relief but flat home prices and leverage for buyers (Redfin, early Dec 2026; not fetched; verify)",
-   "sources": [
-    "https://finviz.com/news/429638/redfins-2027-predictions-no-rate-relief-but-flat-home-prices-and-leverage-for-buyers"
-   ],
-   "angle": "2027 outlook; overlaps Nov 29 and Dec 3 forecast posts, use after mid-December"
-  },
-  {
-   "found": "2026-12-07",
    "title": "Zillow temporarily disabled about 300,000 accounts after detecting 'unusual activity' (password-reset emails Dec 5-6); says no evidence personal info was compromised; separate ransomware claim by group 'n0n' called unrelated (Real Estate News, Dec 7 2026)",
    "sources": [
     "https://www.realestatenews.com/2026/12/07/300k-zillow-users-encounter-disruptions-over-the-weekend"
@@ -412,6 +404,14 @@
     "https://www.realestatenews.com/2026/12/14/why-retention-beats-recruitment-in-a-down-market-new-data"
    ],
    "angle": "Agent movement; overlaps Nov 26 PM agents-staying-put post, so use late December"
+  },
+  {
+   "found": "2026-12-15",
+   "title": "Wall Street splits on portals vs. brokerages (Inman opinion, Dec 15 2026): Morgan Stanley on Dec 1 cut Zillow to underweight (target $26 from $32) and raised Compass to overweight (target $13 from $12); Piper Sandler cut Zillow to neutral Dec 11 (target $33 from $39). Secondhand figures; verify",
+   "sources": [
+    "https://inman.com/2026/12/15/what-wall-streets-zillow-downgrade-compass-upgrade-means-for-you"
+   ],
+   "angle": "Listing fragmentation and who controls distribution; no investment advice, overlaps Dec 14 Zillow post, so use late December"
   }
  ]
 }

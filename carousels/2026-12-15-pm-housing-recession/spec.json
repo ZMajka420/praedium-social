@@ -1,0 +1,51 @@
+{
+ "source": "NAR, Dec. 9, 2026; Inman, Dec. 15, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Housing market",
+   "headline": ["A housing recession?", "*It's not 2008*"],
+   "fig": "3%",
+   "fig_caption": "Share of November sales that were distressed. In the Great Recession, it topped one-third.",
+   "sub": "The phrase went viral this week, and clients may ask about it. Here's what the numbers support."
+  },
+  {
+   "type": "points",
+   "kicker": "What's real",
+   "title": "The slowdown is *serious*",
+   "points": [
+    "*Sales:* existing homes sold at a 3.49M annual pace in November, the slowest since July 2010.",
+    "*Contracts:* October pending sales ran 16.7% below a year earlier.",
+    "*Builders:* the NAHB sentiment index sits at 25, its lowest reading since April 2012.",
+    "*Balance:* Redfin estimates 72.6% more sellers than buyers, the widest gap since at least 2013."
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "What's different",
+   "title": "Far fewer homes *are for sale*",
+   "bars": [["2008 era", 4.0], ["Nov. 2026", 1.5]],
+   "unit": "M",
+   "highlight": ["Nov. 2026"],
+   "note": "Approximate figures cited by NAR chief economist Lawrence Yun, comparing the Great Recession peak with today. Supply is still up *4.2%* from a year ago."
+  },
+  {
+   "type": "points",
+   "kicker": "Prices and time",
+   "title": "Flat prices, *slower sales*",
+   "points": [
+    "*National median:* $409,400 in November, down 0.1% from a year earlier.",
+    "*Midwest median:* $318,200, up 0.3%, even as the region's sales fell 11.3%.",
+    "*Time to sell:* homes took a median of 39 days in November, up from 36 a year ago.",
+    "*Cost of waiting:* Yun puts the average discount near 9% at 60 days listed and 13% at 120."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Bring *context*, not spin",
+   "body": "No agency officially declares a housing recession, so skip the label debate. Agree that sales are slow, show how supply compares with 2008, then walk sellers through what a longer listing can cost.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
