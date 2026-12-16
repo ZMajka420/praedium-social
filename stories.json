@@ -294,22 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-07",
-   "title": "Zillow temporarily disabled about 300,000 accounts after detecting 'unusual activity' (password-reset emails Dec 5-6); says no evidence personal info was compromised; separate ransomware claim by group 'n0n' called unrelated (Real Estate News, Dec 7 2026)",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/07/300k-zillow-users-encounter-disruptions-over-the-weekend"
-   ],
-   "angle": "Account security / phishing hygiene for agents; pairs with Nov 23 seller impersonation post"
-  },
-  {
-   "found": "2026-12-07",
-   "title": "The Ten: a 2026 timeline of the listing wars (Real Estate News, Dec 5 2026): 18 federal suits pending; MRED (Chicago) first MLS to partner with Compass (Apr 24); Zillow sued Compass and MRED (May 12), injunction vs. MRED denied (Sept); WA, CT, NY passed private-listing laws, Illinois proposed one",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/05/the-ten-listing-wars-get-uglier-as-pre-marketing-raises-the-stakes"
-   ],
-   "angle": "Year-in-review of pre-marketing fights with a Chicago/MRED angle; overlaps Compass posts, use late December"
-  },
-  {
    "found": "2026-12-08",
    "title": "HouseCanary Market Pulse Nov 2026 (single-family, updated Dec 3): contracts 207,040 (-19.7% YoY); net new listings 157,396 (-25.2%); new listing volume -10.4%, removals +33.2%; inventory +13.5% YoY; months of supply 6.37 (5.85 in Oct); median DOM 57; median list $438,425 (-0.2%), median closed $421,855 (+2.0%); sale-to-list 96.9%; condos: contracts -26.2%, months of supply 8.28. No Illinois data.",
    "sources": [
@@ -412,6 +396,22 @@
     "https://inman.com/2026/12/15/what-wall-streets-zillow-downgrade-compass-upgrade-means-for-you"
    ],
    "angle": "Listing fragmentation and who controls distribution; no investment advice, overlaps Dec 14 Zillow post, so use late December"
+  },
+  {
+   "found": "2026-12-16",
+   "title": "Fathom Holdings (Fathom Realty parent) removed from Nasdaq; trading suspended Dec 7 2026 after Nov 17 equity notice (deficit $1.78M at end of Sept vs. $2.5M minimum) and Nov 30 notice (shares at $0.10 or below for 10 straight trading days). Agreed Dec 9 to sell its mortgage origination business, close expected by Dec 30; Bed Bath & Beyond earlier dropped a $53M bid (Real Estate News, Dec 15 2026)",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
+   ],
+   "angle": "What agents should ask about their brokerage's financial health; keep neutral and factual, no investment advice, re-verify hearing status"
+  },
+  {
+   "found": "2026-12-16",
+   "title": "J.C. Gonzalez, founder of Chicago's Cloud Gate Realty (about 50 agents), joins eXp as APEX Group (Dec 9 2026); Churchill Properties (about 120 agents, $300M annual volume) joins Coldwell Banker Realty (HousingWire roundup, Dec 14 2026)",
+   "sources": [
+    "https://housingwire.com/articles/real-estate-industry-roundup"
+   ],
+   "angle": "Indie brokerages folding into big brands, with a Chicago example"
   }
  ]
 }

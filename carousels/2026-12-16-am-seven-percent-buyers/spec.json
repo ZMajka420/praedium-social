@@ -1,0 +1,45 @@
+{
+ "source": "Clever Real Estate survey, Dec. 2026; Forbes Advisor",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "2027 outlook",
+   "headline": ["Few buyers are", "*OK with 7% rates*"],
+   "fig": "15%",
+   "fig_caption": "of 2027 buyers would feel comfortable with a mortgage rate of 7% or higher",
+   "sub": "Meanwhile, about 65% of agents don't expect rates to drop below 7% next year."
+  },
+  {
+   "type": "bars",
+   "kicker": "The rate ceiling",
+   "title": "Most buyers want a rate *under 6%*",
+   "bars": [["Under 7%", 85], ["Under 6.5%", 73], ["Under 6%", 60], ["Under 5.5%", 45], ["Under 5%", 30]],
+   "unit": "%",
+   "highlight": ["Under 6%"],
+   "note": "Share of buyers whose comfort limit falls below each rate. The average 30-year fixed was *7.11%* on Dec. 16, per Forbes Advisor."
+  },
+  {
+   "type": "stat",
+   "kicker": "The seller side",
+   "big": "83%",
+   "label": "of 2027 sellers expect to get *list price or more*",
+   "body": "Only 17% expect to sell below asking, while 29% of buyers expect to pay less than the list price."
+  },
+  {
+   "type": "bars",
+   "kicker": "If the price isn't there",
+   "title": "More sellers would delist *than cut their price*",
+   "bars": [["Delist, try later", 40], ["Lower the price", 35], ["Improvements", 30], ["Concessions", 26], ["Switch agents", 23]],
+   "unit": "%",
+   "highlight": ["Delist, try later"],
+   "note": "What sellers say they'd do if they can't get the price they want. They could pick more than one answer."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Have the rate talk *early*",
+   "body": "Ask every buyer for their rate ceiling and their monthly payment limit in the first meeting. With sellers, agree up front on what happens if offers come in low, before the listing goes live.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
