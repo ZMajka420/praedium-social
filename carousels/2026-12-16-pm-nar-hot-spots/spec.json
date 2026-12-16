@@ -1,0 +1,49 @@
+{
+ "source": "NAR 2027 Housing Hot Spots, Dec. 16, 2026; RISMedia",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "2027 outlook",
+   "headline": ["NAR names its 2027", "*housing hot spots*"],
+   "fig": "10",
+   "fig_caption": "metros picked from 200 that NAR scored on 10 housing and economic factors",
+   "sub": "The national call for 2027 is flat. These are the markets NAR sees as better positioned."
+  },
+  {
+   "type": "points",
+   "kicker": "The list, by region",
+   "title": "Midwest, South *lead*",
+   "points": [
+    "*Midwest:* Minneapolis-St. Paul, Cincinnati, Kansas City, Omaha",
+    "*South:* Greensboro, Mobile, Palm Bay, Raleigh",
+    "*Northeast:* Scranton-Wilkes-Barre",
+    "*West:* Phoenix"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Why the Midwest stands out",
+   "big": "83.9%",
+   "label": "of Minneapolis listings are a match for *local incomes*",
+   "body": "The U.S. average is 71.6%. Across the region, 22 of the 41 Midwest metros NAR studied beat that national mark."
+  },
+  {
+   "type": "points",
+   "kicker": "What sets them apart",
+   "title": "Strong on *fundamentals*",
+   "points": [
+    "*All 10* beat the nation on at least six of 10 factors, as did 80 other metros.",
+    "*Greensboro* is the only pick to win on all 10.",
+    "*Mobile* incomes grew 15%, vs. 9.1% nationally.",
+    "*Nationally,* NAR expects flat sales, flat prices and a 6.8% average mortgage rate."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Run the test *on your market*",
+   "body": "You don't need to be on the list to use it. Check how many local listings fit local incomes, then follow jobs, paychecks and permits. That tells clients more than a national headline.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

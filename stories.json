@@ -294,22 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-08",
-   "title": "HouseCanary Market Pulse Nov 2026 (single-family, updated Dec 3): contracts 207,040 (-19.7% YoY); net new listings 157,396 (-25.2%); new listing volume -10.4%, removals +33.2%; inventory +13.5% YoY; months of supply 6.37 (5.85 in Oct); median DOM 57; median list $438,425 (-0.2%), median closed $421,855 (+2.0%); sale-to-list 96.9%; condos: contracts -26.2%, months of supply 8.28. No Illinois data.",
-   "sources": [
-    "https://www.housecanary.com/blog/market-pulse-2026-november"
-   ],
-   "angle": "Contracts and listings both crater; overlaps Dec 5 PM sellers-pulling-listings and Dec 7 AM fall slowdown posts, use after mid-December"
-  },
-  {
-   "found": "2026-12-08",
-   "title": "States plan 2027 push to expand co-living and roll back roommate caps (HousingWire, Dec 7 2026): PA HB 2109 passed House, stalled in Senate; CT SB 339 passed Senate, no House vote; RI ROOM Act stalled; Illinois among possible 2027 states; 32 states have no law protecting unrelated roommates (Pacific Legal Foundation)",
-   "sources": [
-    "https://www.housingwire.com/articles/golden-girls-bill-pennsylvania-2027/"
-   ],
-   "angle": "Housing policy explainer with a possible Illinois angle; strictly factual, no political commentary"
-  },
-  {
    "found": "2026-12-09",
    "title": "REcolorado exploring acquisition of elevateMLS (Real Estate News, Dec 8 2026; not fetched; verify)",
    "sources": [
@@ -412,6 +396,22 @@
     "https://housingwire.com/articles/real-estate-industry-roundup"
    ],
    "angle": "Indie brokerages folding into big brands, with a Chicago example"
+  },
+  {
+   "found": "2026-12-16",
+   "title": "NAHB/Wells Fargo HMI Dec 2026 (Dec 16): 24, down 1, lowest since April 2012; current sales 26 (-2), six-month outlook 30, buyer traffic 16; 42% of builders cut prices (46% in Nov), average cut 7% (largest since Dec 2022); 64% offered incentives; Midwest 33 (3-mo avg, -2)",
+   "sources": [
+    "https://www.nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches"
+   ],
+   "angle": "Fewer builders cutting, but cuts are deeper: new-construction negotiating room for buyers; same index as Nov 17 PM post"
+  },
+  {
+   "found": "2026-12-16",
+   "title": "Realtor.com top 10 markets for 2027 (100 largest metros, via Business Insider/AOL, Dec 14 2026): Syracuse, Rochester, Hartford, New Haven, Worcester, Albany, Buffalo, Milwaukee (sales +0.4%, prices +5.6%), Providence, Pittsburgh",
+   "sources": [
+    "https://www.aol.com/articles/10-hottest-housing-markets-2027-130201000.html"
+   ],
+   "angle": "Northeast dominates a different 2027 list; overlaps Dec 16 PM NAR hot spots, so use January"
   }
  ]
 }
