@@ -1,0 +1,50 @@
+{
+ "source": "NYC DCWP proposed rule, Dec. 2026; Inman; BBC; Reed Smith",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Listing photos",
+   "headline": ["AI-edited photos", "*face new rules*"],
+   "fig": "29%",
+   "fig_caption": "of 4,902 Manhattan rental listings checked by the BBC had a photo with an AI watermark",
+   "sub": "New York City wants those edits labeled, and two more state laws take effect by January 1."
+  },
+  {
+   "type": "points",
+   "kicker": "What New York City proposed",
+   "title": "Label *altered photos*",
+   "points": [
+    "*Who:* brokers, landlords and property managers advertising homes for rent.",
+    "*Label:* a clear disclosure on or next to any digitally altered photo or video.",
+    "*Original:* the unedited version, which can be a labeled link or QR code.",
+    "*Exempt:* minor fixes such as cropping, straightening, exposure and white balance."
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "Proposed NYC fines",
+   "title": "What a miss *could cost*",
+   "bars": [["1st violation", 525], ["2nd violation", 1050], ["3rd and later", 3500]],
+   "prefix": "$",
+   "highlight": ["3rd and later"],
+   "note": "Not final yet. The public hearing and comment deadline are both *January 8, 2027*."
+  },
+  {
+   "type": "points",
+   "kicker": "Beyond New York",
+   "title": "The rules are *spreading*",
+   "points": [
+    "*California:* in force since Jan. 1, 2026. Agents must disclose altered sale photos and offer the originals.",
+    "*Pennsylvania:* starts Dec. 21. Ads with misleading AI content need a disclosure, with fines up to $3,000.",
+    "*Wisconsin:* starts Jan. 1, 2027. Licensees must disclose edits that give a false impression."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Keep *every original*",
+   "body": "Save the unedited file for every listing photo, label virtual staging clearly, and ask your photographer what was changed. Then check your state, MLS and brokerage rules before you publish.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

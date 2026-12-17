@@ -294,30 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-09",
-   "title": "REcolorado exploring acquisition of elevateMLS (Real Estate News, Dec 8 2026; not fetched; verify)",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/08/recolorado-exploring-acquisition-of-elevatemls"
-   ],
-   "angle": "MLS consolidation continues; what bigger MLS footprints mean for agents' data access and fees"
-  },
-  {
-   "found": "2026-12-10",
-   "title": "LPT Aperture Holdings (20,000+ agents; LPT Realty + Aperture Global; No. 11 brokerage by 2025 volume) joins Zillow Preview pre-marketing program; listings show on Zillow, Trulia, Realtor.com and RealScout; rolls out 4-phase seller marketing plan: First Look (Preview), 24-Hour Listing Launch, MLS Syndication, Beyond the MLS (Zillow Showcase). Compass has its own 3-phase plan (Real Estate News, Dec 9 2026)",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/09/lpt-joins-zillow-preview-unveils-4-phase-marketing-plan"
-   ],
-   "angle": "Pre-marketing goes mainstream; overlaps Nov 14 Zillow Preview/RealScout post, so use after Dec 16 or pair with listing-wars update"
-  },
-  {
-   "found": "2026-12-12",
-   "title": "Harvard JCHS (Daniel McCue) via Real Estate News Dec 11 2026: 2.3M renter households priced out of buying; income needed for median-priced home up >$15,000 to $108,894 (Feb-Oct); FHA buyers need $134,308 (up >$19,000), more than double median renter income; median existing price $398,000 (Feb) to $416,700 (Oct); 20% down cash up >$3,700",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/11/over-2m-buyers-priced-out-by-high-mortgage-rates-home-prices"
-   ],
-   "angle": "Affordability math for first-time buyer conversations; rate cuts alone won't fix it"
-  },
-  {
    "found": "2026-12-12",
    "title": "Realtor.com November 2026 housing report (Dec 7): pending listings -13.5% YoY, steepest since Sept 2023; active listings 1,161,659 (+8.2%); new listings -8.0%; median list price $402,500 (-3.0%, 13th straight annual decline); 19.0% with price cuts; 67 days on market. Chicago: active -0.8%, list price $371,925 (+4.2%), price cuts 15.9%",
    "sources": [
@@ -412,6 +388,30 @@
     "https://www.aol.com/articles/10-hottest-housing-markets-2027-130201000.html"
    ],
    "angle": "Northeast dominates a different 2027 list; overlaps Dec 16 PM NAR hot spots, so use January"
+  },
+  {
+   "found": "2026-12-17",
+   "title": "Tuccori homebuyer commission settlements (Inman, Dec 15 2026): ~$360 average per claim on 229,216 claims (Nov 2 fairness hearing); $120.3M across 25 agreements incl. NAR $52.25M; ~$82.4M left after requested $37.9M fees; 6.3M-7.2M covered buyers; Judge Lindsay Jenkins has not ruled on final approval",
+   "sources": [
+    "https://www.inman.com/2026/12/15/tuccori-homebuyer-commission-settlements-claim-amount/"
+   ],
+   "angle": "What past buyers may ask agents about; re-check approval status, no legal advice"
+  },
+  {
+   "found": "2026-12-17",
+   "title": "Redfin weekly report, 4 weeks ending Dec 13 (Dec 17 2026): pending sales -16.2%, lowest in records back to 2021; median price $383,527 (-0.4%); payment $2,692; 4.8 months supply. Chicago: price +6.1% (2nd of top 50 metros), new listings +6.1%, pending -3.6% (2nd-smallest drop)",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/redfin-reports-home-prices-monthly-mortgage-payments-keep-ticking-down-302970224.html"
+   ],
+   "angle": "Chicago holds up while national demand hits a low; same series as Dec 3 AM post, so use a newer week after Dec 18"
+  },
+  {
+   "found": "2026-12-17",
+   "title": "Chicagoland 2026 by the numbers (Chicago Agent Magazine, Dec 7 2026): Jan-Sep median $389,000 (+5.2%), 71,538 sold (-0.5%; -20.6% vs 2019), 3.15 months supply (MRED)",
+   "sources": [
+    "https://chicagoagentmagazine.com/2026/12/07/by-the-numbers-chicagoland-real-estate-in-2026/"
+   ],
+   "angle": "Chicagoland year in review; good for the last week of December"
   }
  ]
 }
