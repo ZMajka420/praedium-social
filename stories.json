@@ -294,22 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-12",
-   "title": "Realtor.com November 2026 housing report (Dec 7): pending listings -13.5% YoY, steepest since Sept 2023; active listings 1,161,659 (+8.2%); new listings -8.0%; median list price $402,500 (-3.0%, 13th straight annual decline); 19.0% with price cuts; 67 days on market. Chicago: active -0.8%, list price $371,925 (+4.2%), price cuts 15.9%",
-   "sources": [
-    "https://finviz.com/news/430464/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report"
-   ],
-   "angle": "Chicago bucks national slowdown; overlaps Dec 3/10/11 price posts, so use after mid-Dec"
-  },
-  {
-   "found": "2026-12-12",
-   "title": "BatchData Q3 2026 Investor Pulse via HousingWire Dec 11 2026: investors made 32.6% of US home purchases (6th straight quarter above 30%) but bought ~326,000 homes, down from ~362,000 a year earlier (3rd straight YoY decline); share rises because traditional buyers pulled back; 1,000+ property investors bought 6,727 and sold 7,797 (5th straight quarter of net selling); small investors (1-5 props) ~90% of investor-owned SFR; investors own 18.3% of SF/townhome stock. No Illinois data.",
-   "sources": [
-    "https://housingwire.com/articles/investors-home-purchases-q3-2026"
-   ],
-   "angle": "Investor share is high because regular buyers vanished, and Wall Street landlords are net sellers"
-  },
-  {
    "found": "2026-12-13",
    "title": "ATTOM Q3 2026 Home Flipping Report (Dec 10 2026): 76,988 flips (Q2 86,013; Q3 2025 75,065); flip rate 6.5% of sales (6.7% Q2, 6.8% yr ago); typical gross ROI 15.8% (21.7% Q2, 25% yr ago); gross profit $44,589 (Q2 $60,371; yr ago $65,000); median purchase $282,500, resale $327,089; 151 days to flip (162); FHA buyers 9.2% of flips. Highest large-metro ROI Pittsburgh 72.8%, Buffalo 72.4%, Baltimore 66.6%; lowest Salt Lake City 1.8%, Boston 3.2%. No Illinois data.",
    "sources": [
@@ -412,6 +396,23 @@
     "https://chicagoagentmagazine.com/2026/12/07/by-the-numbers-chicagoland-real-estate-in-2026/"
    ],
    "angle": "Chicagoland year in review; good for the last week of December"
+  },
+  {
+   "found": "2026-12-17",
+   "title": "Single-family starts hit lowest since May 2020 (Census Nov 2026 data via NAHB and Reuters, Dec 17 2026): 786,000 annual rate, -6.5% MoM, -15.4% YoY; single-family permits 743,000 (-4.4% MoM, -18.2% YoY, lowest since Dec 2022); total starts 1.191M (-7.1%), total permits 1.191M (-8.2%). Midwest year-to-date: starts +0.1%, permits +1.8%",
+   "sources": [
+    "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist",
+    "https://finance.yahoo.com/real-estate/articles/us-single-family-housing-starts-143145307.html"
+   ],
+   "angle": "Fewer new homes in the pipeline while the Midwest holds flat; pairs with the Dec 16 NAHB builder sentiment entry"
+  },
+  {
+   "found": "2026-12-17",
+   "title": "twenty-two Intelligence MLS survey (Inman, Dec 17 2026): 85 MLS leaders in 33 states, fielded Nov 9-30; on single point of listing entry in next 12 months 48% wait-and-see, 46% favor moving toward it, 5% keep entry in own MLS; 84% want local rules enforced at entry; 18% of MLS executives expect Open RE to send live listings to an MLS by June 30 2027. Self-selected sample, not representative",
+   "sources": [
+    "https://www.inman.com/2026/12/17/mls-open-real-estate-survey-clint-skutchan-listing-data/"
+   ],
+   "angle": "Where agents may enter listings next; must disclose small self-selected sample"
   }
  ]
 }

@@ -1,0 +1,37 @@
+{
+ "source": "NAR, Freddie Mac and HousingWire, Dec. 17, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Pending home sales",
+   "headline": ["Contracts hit a new", "*low as rates ease*"],
+   "fig": "62.7",
+   "fig_caption": "NAR Pending Home Sales Index, Nov. 2026 (2001 level = 100)",
+   "sub": "A third straight record low: down 0.6% from October and 18.8% from a year ago."
+  },
+  {
+   "type": "bars",
+   "kicker": "The Midwest angle",
+   "title": "Six of the 10 *smallest drops* are Midwest metros",
+   "bars": [["Columbus", 1.4], ["Indianapolis", 2.9], ["Cleveland", 5.7], ["Cincinnati", 7.4], ["St. Louis", 7.8], ["Chicago", 9.1]],
+   "prefix": "-",
+   "unit": "%",
+   "highlight": ["Chicago"],
+   "note": "Pending sales vs. a year ago, among the 50 largest metros (Realtor.com data in NAR's report). *Chicago ranked 10th.*"
+  },
+  {
+   "type": "stat",
+   "kicker": "The same-day good news",
+   "big": "7. 15%",
+   "label": "average 30-year fixed rate, the *lowest in over a month*",
+   "body": "Freddie Mac's Dec. 17 reading is down from 7.23% a week earlier. A year ago, it averaged 6.21%."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Active buyers have *leverage*",
+   "body": "NAR's Lawrence Yun says buyers are in a strong position to negotiate on price this winter. Show buyers what that looks like locally, and prepare sellers for a smaller pool and tougher negotiations.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
