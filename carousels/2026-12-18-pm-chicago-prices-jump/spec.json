@@ -1,0 +1,66 @@
+{
+ "source": "Illinois REALTORS via Chicago Agent Magazine; NAR via NAHB",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Chicago market",
+   "headline": [
+    "Chicago prices jump",
+    "as *supply dries up*"
+   ],
+   "fig": "+11.1%",
+   "fig_caption": "City of Chicago median sale price, November 2026 vs. a year ago",
+   "sub": "The city median reached $400,000 in November, while the national median slipped 0.1%."
+  },
+  {
+   "type": "stat",
+   "kicker": "The supply squeeze",
+   "big": "-19.8%",
+   "label": "homes for sale in the city of Chicago *vs. a year ago*",
+   "body": "Chicago had 3,351 homes on the market in November, down from 4,177. Nationally, inventory moved the other way, up 4.2%."
+  },
+  {
+   "type": "bars",
+   "kicker": "Across Illinois",
+   "title": "Price growth by *market*",
+   "bars": [
+    [
+     "Chicago city",
+     11.1
+    ],
+    [
+     "Statewide",
+     7.0
+    ],
+    [
+     "Chicago metro",
+     6.1
+    ]
+   ],
+   "prefix": "+",
+   "unit": "%",
+   "highlight": [
+    "Chicago city"
+   ],
+   "note": "Median sale price, November 2026 vs. a year ago. Medians were *$400,000* in the city, *$381,950* across the nine-county metro and *$319,900* statewide."
+  },
+  {
+   "type": "points",
+   "kicker": "Closed sales, year over year",
+   "title": "City sales rose. *The rest fell.*",
+   "points": [
+    "City of Chicago: *1,397* closed sales, up 2.7%.",
+    "Nine-county metro: *5,856* closed sales, down 3.5%.",
+    "Illinois: *8,837* closed sales, down 5%.",
+    "U.S.: a *3.49 million* annual pace, down 14.7% and the slowest since July 2010."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "National headlines *don't tell Chicago's story*",
+   "body": "Clients are hearing about a slow market. Show them city, metro and state numbers side by side, so sellers price to local demand and buyers know how few homes they are choosing from.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
