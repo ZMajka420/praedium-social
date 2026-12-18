@@ -1,0 +1,10 @@
+{
+ "source": "Fannie Mae LL-2026-03; HousingWire; Scotsman Guide; NAMB",
+ "slides": [
+  {"type": "cover", "kicker": "Condo financing", "headline": ["Condo loans face a", "*new test on Jan. 4*"], "fig": "15%", "fig_caption": "Minimum share of a condo association's annual budgeted assessment income set aside for reserves, up from 10%", "sub": "Fannie Mae and Freddie Mac are raising the bar, and a building's budget can now decide a buyer's loan."},
+  {"type": "points", "kicker": "What changes", "title": "The building gets *underwritten too*", "points": ["*Reserves:* the minimum goes from 10% to 15% for Full Review loans with applications dated Jan. 4, 2027 or later.", "*Reserve studies:* an alternative path, if the budget funds the highest amount recommended.", "*Limited Review:* retired Aug. 3, so more condo loans now go through Full Review.", "*Small buildings:* many with 10 or fewer units can qualify for a project review waiver."]},
+  {"type": "stat", "kicker": "The cost to owners", "big": "$13-14", "label": "more per month for the average condo owner, *Fannie Mae estimates*", "body": "The impact will vary by building. Five trade groups asked on Nov. 19 for a one-year delay. We found no announced change as of Dec. 18."},
+  {"type": "points", "kicker": "Before the offer", "title": "Four things to *ask the HOA*", "points": ["What share of the current budget goes to reserves?", "When was the last reserve study, and which funding level does the budget follow?", "Are any dues increases or special assessments planned or pending?", "Is there pending litigation, or has the building ever been flagged as ineligible?"]},
+  {"type": "cta", "kicker": "What it means for agents", "title": "Vet the building, *not just the buyer*", "body": "A building that falls short could lose access to conventional loans, which shrinks the buyer pool. Ask for the budget and reserve study early, and bring the lender in before the offer is written.", "cta": "Follow for daily market intel"}
+ ]
+}

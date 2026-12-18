@@ -294,22 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-13",
-   "title": "ATTOM Q3 2026 Home Flipping Report (Dec 10 2026): 76,988 flips (Q2 86,013; Q3 2025 75,065); flip rate 6.5% of sales (6.7% Q2, 6.8% yr ago); typical gross ROI 15.8% (21.7% Q2, 25% yr ago); gross profit $44,589 (Q2 $60,371; yr ago $65,000); median purchase $282,500, resale $327,089; 151 days to flip (162); FHA buyers 9.2% of flips. Highest large-metro ROI Pittsburgh 72.8%, Buffalo 72.4%, Baltimore 66.6%; lowest Salt Lake City 1.8%, Boston 3.2%. No Illinois data.",
-   "sources": [
-    "https://www.attomdata.com/news/market-trends/flipping/q3-2026-home-flipping-report/"
-   ],
-   "angle": "Flipper profits squeezed: investor-client conversations, pricing flips realistically"
-  },
-  {
-   "found": "2026-12-14",
-   "title": "Homeowners insurance costs create hurdles for agents (Inman, Dec 14 2026; not fetched; verify figures)",
-   "sources": [
-    "https://www.inman.com/2026/12/14/homeowners-insurance-costs-real-estate-agents/"
-   ],
-   "angle": "Insurance costs as a deal-killer; pairs with Nov 22 insurance premiums post, so use after Dec 20"
-  },
-  {
    "found": "2026-12-14",
    "title": "Anthropic and OpenAI invest $200M in Bay Area housing (Real Estate News, Dec 11 2026; not fetched; verify)",
    "sources": [
@@ -413,6 +397,22 @@
     "https://www.inman.com/2026/12/17/mls-open-real-estate-survey-clint-skutchan-listing-data/"
    ],
    "angle": "Where agents may enter listings next; must disclose small self-selected sample"
+  },
+  {
+   "found": "2026-12-18",
+   "title": "Illinois Realtors November 2026 data via WTTW (Dec 17 2026): City of Chicago median $400,000 (+11% YoY); metro prices +6.1%; statewide +7%; Chicago homes for sale down nearly 20% YoY",
+   "sources": [
+    "https://news.wttw.com/2026/12/16/chicago-area-housing-affordability-key-concern-2026-larger-framework-play"
+   ],
+   "angle": "Chicago prices jump while national prices slip; strong next-up local story, confirm against the Illinois Realtors release"
+  },
+  {
+   "found": "2026-12-18",
+   "title": "Realtor.com luxury report, Nov 2026, via Inman (Dec 18 2026): national luxury entry price (top 10% of listings) $1,178,407, -1.8% YoY, lowest since Dec 2021; Los Angeles $3,894,935, Naples FL $3,874,500, New York $2,647,699",
+   "sources": [
+    "https://www.inman.com/2026/12/18/real-estate-data-this-week/"
+   ],
+   "angle": "Luxury threshold slips; fetch the original Realtor.com report and look for Chicago"
   }
  ]
 }
