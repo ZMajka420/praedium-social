@@ -294,22 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-14",
-   "title": "Anthropic and OpenAI invest $200M in Bay Area housing (Real Estate News, Dec 11 2026; not fetched; verify)",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/11/anthropic-openai-invest-200m-in-bay-area-housing"
-   ],
-   "angle": "Tech employers funding housing supply; note Anthropic is the maker of the AI that drafts these posts, so frame neutrally or skip"
-  },
-  {
-   "found": "2026-12-15",
-   "title": "Zillow rental report (Dec 14 2026): 40.9% of Zillow rentals offer concessions, a 20-month high (39.3% a year ago); typical US rent $1,893 (+3.1% YoY). Chicago: 25.4% offer concessions (+0.6 pts), typical rent $2,097 (+4.9%). Highest: Denver 69.4%, Charlotte 68.3%, Salt Lake City 67.1%",
-   "sources": [
-    "https://zillow.mediaroom.com/2026-12-14-Deck-the-halls-with-deals-Rental-concessions-hit-a-20-month-high"
-   ],
-   "angle": "Rental deals pile up nationally while Chicago landlords give less away; renter-to-buyer conversations"
-  },
-  {
    "found": "2026-12-15",
    "title": "Courted brokerage retention data via Real Estate News (Dec 14 2026): 16% of agents (~220,000) changed firms in 2025, ~$590B in sales volume; 15% joined and 15% left the industry; at 81 of top 100 brands, recruits produced less than departing agents (avg ~$1.44M vs. $2.11M)",
    "sources": [
@@ -413,6 +397,23 @@
     "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/"
    ],
    "angle": "Update to the Nov 8 and Nov 12 posts; best timed around the Jan 28 hearing. Neutral, no legal advice"
+  },
+  {
+   "found": "2026-12-19",
+   "title": "Illinois rental fee law takes effect Jan 1 2027 (Public Act 104-0479 / HB 3564; Clark Hill, Nov 13 2026): mandatory fees on first page of lease and disclosed in the listing or a linked page; listing or lease must say if utilities are included; application fees capped at $50 with a third-party cost exception; bans fees such as lease renewal, after-hours maintenance and in-person walkthroughs; exempts owner-occupied buildings of 6 units or fewer",
+   "sources": [
+    "https://www.clarkhill.com/news-events/news/illinois-landlord-fee-transparency-rules-take-effect-in-2027/",
+    "https://my.ilga.gov/legislation/PublicActs/View/104-0479"
+   ],
+   "angle": "What changes for Illinois rental listings Jan 1; run Dec 28-31, no legal advice. Act text shows both a July 1 2026 and Jan 1 2027 effective date, so re-verify"
+  },
+  {
+   "found": "2026-12-19",
+   "title": "Clever 2027 survey (Dec 15 2026): 77% of buyers/sellers and 69% of agents don't expect the market to improve in 2027; 65% of agents don't expect rates below 7%; 46% of agents cut commission in the past year to win a client; 40% of sellers would delist if offers fell short vs 35% who would cut price",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/77-of-home-buyers-and-sellers-dont-expect-the-housing-market-to-improve-in-2027-302967377.html"
+   ],
+   "angle": "Agents and clients share low 2027 expectations; get sample size from full report first; overlaps Dec 1 PM expectation-gap post"
   }
  ]
 }

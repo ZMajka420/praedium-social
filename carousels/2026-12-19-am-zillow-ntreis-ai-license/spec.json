@@ -1,0 +1,48 @@
+{
+ "source": "Zillow Group, Inman, Real Estate News and WRE News",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MLS data and AI",
+   "headline": ["Zillow's new MLS deal", "sets *AI guardrails*"],
+   "fig": "53,000+",
+   "fig_caption": "Subscribers at NTREIS, the North Texas MLS",
+   "sub": "A new license limits what outside AI companies can do with the MLS's listing data."
+  },
+  {
+   "type": "points",
+   "kicker": "Inside the license",
+   "title": "What the deal *locks down*",
+   "points": [
+    "*No passing data along.* Zillow can't sublicense it to outside AI providers for their own benefit without NTREIS's consent.",
+    "*No outside AI training* on NTREIS data without that same consent.",
+    "*Private fields stay private,* including agent remarks, showing instructions and lockbox codes.",
+    "*One agreement* covers Zillow's agent software and listings on Zillow, Trulia and StreetEasy."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Where the money goes",
+   "big": "100%",
+   "label": "of the license revenue goes *back to brokers*, NTREIS says",
+   "body": "It flows through NTREIS Rewards, a program launched in July 2026 for brokers who contribute listing data. The dollar amount was not disclosed."
+  },
+  {
+   "type": "points",
+   "kicker": "What to watch",
+   "title": "More MLSs *could follow*",
+   "points": [
+    "Nashville's Realtracs signed a similar agreement with Zillow *this past summer*.",
+    "Zillow says it *welcomes talks* with other MLSs about similar licenses.",
+    "Still unclear: how the deal treats *Zillow's ChatGPT app*. The announcement doesn't say."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Know where your *listing data goes*",
+   "body": "Sellers may start asking how AI tools use their photos and property details. Ask your broker or MLS two things: what its data licenses say about AI, and who shares in the revenue.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
