@@ -1,0 +1,45 @@
+{
+ "source": "Realtor.com luxury report, November 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Luxury market",
+   "headline": ["Luxury’s entry price", "hits a *5-year low*"],
+   "fig": "$1.18M",
+   "fig_caption": "List price where the top 10% begins, Nov. 2026",
+   "sub": "The national starting point for a luxury listing is the lowest since December 2021."
+  },
+  {
+   "type": "bars",
+   "kicker": "Every tier slipped",
+   "title": "The top 1% *fell most*",
+   "bars": [["Top 10%", 1.8], ["Top 5%", 4.0], ["Top 1%", 5.7]],
+   "prefix": "-",
+   "unit": "%",
+   "highlight": ["Top 1%"],
+   "note": "Year-over-year change in the list price where each tier begins. The cutoffs are now *$1,178,407* for the top 10%, *$1,854,114* for the top 5% and *$5,173,937* for the top 1%."
+  },
+  {
+   "type": "bars",
+   "kicker": "Space for the money",
+   "title": "What *$1M to $2M* buys in square feet",
+   "bars": [["Atlanta", 4671], ["Minneapolis", 4220], ["Denver", 4158], ["Chicago", 3811], ["U.S.", 3000], ["Honolulu", 1409]],
+   "highlight": ["Chicago"],
+   "note": "Median size of homes listed in that range, selected metros. Chicago ranks *8th* for space among the 43 metros studied."
+  },
+  {
+   "type": "stat",
+   "kicker": "Chicago moves faster",
+   "big": "52",
+   "label": "median days on market for *$1M to $2M* listings in metro Chicago",
+   "body": "The national median in that price range is 72 days. Luxury also starts lower here: the top 10% of metro listings begins at $865,022."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Luxury is a *local number*",
+   "body": "A national price cutoff won’t tell your seller much. Show them where the top 10% starts in your market, what buyers get for the money there, and how long similar homes take to sell. These are list prices, so pair them with recent closed sales.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

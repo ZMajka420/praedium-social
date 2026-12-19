@@ -295,14 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-15",
-   "title": "Courted brokerage retention data via Real Estate News (Dec 14 2026): 16% of agents (~220,000) changed firms in 2025, ~$590B in sales volume; 15% joined and 15% left the industry; at 81 of top 100 brands, recruits produced less than departing agents (avg ~$1.44M vs. $2.11M)",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/14/why-retention-beats-recruitment-in-a-down-market-new-data"
-   ],
-   "angle": "Agent movement; overlaps Nov 26 PM agents-staying-put post, so use late December"
-  },
-  {
-   "found": "2026-12-15",
    "title": "Wall Street splits on portals vs. brokerages (Inman opinion, Dec 15 2026): Morgan Stanley on Dec 1 cut Zillow to underweight (target $26 from $32) and raised Compass to overweight (target $13 from $12); Piper Sandler cut Zillow to neutral Dec 11 (target $33 from $39). Secondhand figures; verify",
    "sources": [
     "https://inman.com/2026/12/15/what-wall-streets-zillow-downgrade-compass-upgrade-means-for-you"
@@ -384,14 +376,6 @@
   },
   {
    "found": "2026-12-18",
-   "title": "Realtor.com luxury report, Nov 2026, via Inman (Dec 18 2026): national luxury entry price (top 10% of listings) $1,178,407, -1.8% YoY, lowest since Dec 2021; Los Angeles $3,894,935, Naples FL $3,874,500, New York $2,647,699",
-   "sources": [
-    "https://www.inman.com/2026/12/18/real-estate-data-this-week/"
-   ],
-   "angle": "Luxury threshold slips; fetch the original Realtor.com report and look for Chicago"
-  },
-  {
-   "found": "2026-12-18",
    "title": "Nine MLSs oppose Compass's motions to dismiss or split their suits (HousingWire, Dec 18 2026); Compass has filed 16 near-identical suits against local MLSs; judicial panel hears consolidation of all 18 cases Jan 28 2027; OneKey MLS case stayed",
    "sources": [
     "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/"
@@ -414,6 +398,22 @@
     "https://www.prnewswire.com/news-releases/77-of-home-buyers-and-sellers-dont-expect-the-housing-market-to-improve-in-2027-302967377.html"
    ],
    "angle": "Agents and clients share low 2027 expectations; get sample size from full report first; overlaps Dec 1 PM expectation-gap post"
+  },
+  {
+   "found": "2026-12-19",
+   "title": "Trends 2027: agents racing to adopt AI (Real Estate News, Dec 18 2026): nearly 4 in 5 agents use AI, mostly personal chatbot accounts their brokerage doesn't control; NAR: 54% plan to use AI for content creation in next 12 months, 51% interested in AI-backed CRM tools, 48% in AI lead follow-up; 55% of AI users report a positive business effect",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/18/trends-2027-agents-are-racing-to-adopt-ai-but-theres-a-catch"
+   ],
+   "angle": "Agents want AI in the CRM; get sample sizes from the NAR survey first; overlaps Dec 8 AI posts, so use after Dec 22"
+  },
+  {
+   "found": "2026-12-19",
+   "title": "NAR's Lawrence Yun on 2027 (Real Estate News, Dec 16 2026): sales could rise 5%, fall 3% or stay flat; Realtor.com's Danielle Hale forecasts sales -2.9%; NAHB's Robert Dietz sees single-family starts -2%",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/16/nar-chief-economist-on-2027-housing-market-i-really-dont-know"
+   ],
+   "angle": "Forecasters disagree on 2027; overlaps Nov 29 PM outlook post, good for New Year week"
   }
  ]
 }
