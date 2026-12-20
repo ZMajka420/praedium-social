@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-15",
-   "title": "Wall Street splits on portals vs. brokerages (Inman opinion, Dec 15 2026): Morgan Stanley on Dec 1 cut Zillow to underweight (target $26 from $32) and raised Compass to overweight (target $13 from $12); Piper Sandler cut Zillow to neutral Dec 11 (target $33 from $39). Secondhand figures; verify",
-   "sources": [
-    "https://inman.com/2026/12/15/what-wall-streets-zillow-downgrade-compass-upgrade-means-for-you"
-   ],
-   "angle": "Listing fragmentation and who controls distribution; no investment advice, overlaps Dec 14 Zillow post, so use late December"
-  },
-  {
    "found": "2026-12-16",
    "title": "Fathom Holdings (Fathom Realty parent) removed from Nasdaq; trading suspended Dec 7 2026 after Nov 17 equity notice (deficit $1.78M at end of Sept vs. $2.5M minimum) and Nov 30 notice (shares at $0.10 or below for 10 straight trading days). Agreed Dec 9 to sell its mortgage origination business, close expected by Dec 30; Bed Bath & Beyond earlier dropped a $53M bid (Real Estate News, Dec 15 2026)",
    "sources": [
@@ -414,6 +406,14 @@
     "https://www.realestatenews.com/2026/12/16/nar-chief-economist-on-2027-housing-market-i-really-dont-know"
    ],
    "angle": "Forecasters disagree on 2027; overlaps Nov 29 PM outlook post, good for New Year week"
+  },
+  {
+   "found": "2026-12-20",
+   "title": "Why retention beats recruitment (Courted data via Real Estate News, Dec 14 2026): 16% of US agents, about 220,000, changed firms in 2025 (~$590B in volume); 15% joined the industry and 15% left; new recruits averaged ~$1.44M in production vs $2.11M for departing agents; in 81 of the top 100 brands replacements produced less than those who left",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/14/why-retention-beats-recruitment-in-a-down-market-new-data"
+   ],
+   "angle": "One in six agents switched firms in 2025; overlaps Nov 26 PM agents-staying-put post, so run in January"
   }
  ]
 }

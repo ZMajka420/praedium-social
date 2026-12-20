@@ -1,0 +1,10 @@
+{
+ "source": "HousingWire; Illinois and Colorado REALTORS; FBI via NAR",
+ "slides": [
+  {"type": "cover", "kicker": "Agent safety", "headline": ["That hot buyer lead", "*may be a Zoom scam*"], "sub": "Fake buyers are sending agents video meeting links that can open the door to their devices, client files and bank accounts."},
+  {"type": "points", "kicker": "How it happened", "title": "Hot lead to *bank break-in*", "points": ["A Northern Virginia agent got an email from a buyer who was keen on one of their listings.", "The buyer sent a Zoom invite. The link did nothing, so they told the agent to update Zoom and download other apps.", "The next day, someone got into the agent's bank account and *tried to empty it*.", "A phone alert tipped off the agent, and the transfer was stopped in time."]},
+  {"type": "points", "kicker": "Red flags", "title": "Signs the buyer *isn't real*", "points": ["They push for a video meeting right away.", "They send a link instead of asking for yours.", "They avoid a phone call or meeting in person.", "They dodge questions about who they are.", "The link opens a surprise “update” prompt."]},
+  {"type": "stat", "kicker": "The bigger picture", "big": "$275.1M", "label": "in real estate fraud losses *reported to the FBI in 2025*", "body": "That's up from about $173M in 2024. The category covers investment, rental and timeshare fraud, so it doesn't measure Zoom scams specifically."},
+  {"type": "cta", "kicker": "What it means for agents", "title": "Always send *your own link*", "body": "Call new leads first, then host the meeting from your own verified account. Update apps only through the official provider. If you clicked a bad link, tell your broker, IT and bank right away, then file a report with the FBI at ic3.gov.", "cta": "Follow for daily market intel"}
+ ]
+}
