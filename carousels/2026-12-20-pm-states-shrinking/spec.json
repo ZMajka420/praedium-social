@@ -1,0 +1,61 @@
+{
+ "source": "Census Bureau via AP, Stateline, Inman and Illinois Policy",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Population shift",
+   "headline": [
+    "17 states shrank",
+    "*in a single year*"
+   ],
+   "fig": "0.15%",
+   "fig_caption": "U.S. population growth, July 2025 to July 2026, the slowest on record",
+   "sub": "Seventeen states plus D.C. lost residents, the most since 1945. Illinois had the third-largest drop."
+  },
+  {
+   "type": "bars",
+   "kicker": "Where people left",
+   "title": "Biggest *population losses*",
+   "bars": [
+    [
+     "California",
+     128853
+    ],
+    [
+     "New York",
+     47690
+    ],
+    [
+     "Illinois",
+     29374
+    ]
+   ],
+   "prefix": "-",
+   "highlight": [
+    "Illinois"
+   ],
+   "note": "Net change, July 2025 to July 2026. The biggest gains went to *Texas (+188,429)*, North Carolina (+95,398) and Florida (+78,530)."
+  },
+  {
+   "type": "stat",
+   "kicker": "Illinois, by the numbers",
+   "big": "-37,602",
+   "label": "net residents lost to *other states*",
+   "body": "Births outpaced deaths by 11,785, and net international migration was -3,741. Overall, the state ended the year down 29,374 after gaining the year before."
+  },
+  {
+   "type": "stat",
+   "kicker": "The national picture",
+   "big": "-28,344",
+   "label": "net international migration, the first net outflow *in 72 years*",
+   "body": "The U.S. still grew by 507,881 people, to about 342.3 million, because births outnumbered deaths. Net international migration was 2.7 million in 2024."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Follow the *movers*",
+   "body": "Slower population growth means fewer new households coming into many markets. Where residents are leaving, every outbound move is a listing and a referral. Build relationships with agents in the states gaining people, and keep your past clients close.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

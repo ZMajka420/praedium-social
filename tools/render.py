@@ -60,7 +60,7 @@ body{font-family:'Inter',sans-serif;color:#0B1B3F;background:#FFFFFF;overflow:hi
 
 .bars h2,.points h2,.cta h2{font-family:'Inter Display';font-weight:800;font-size:72px;line-height:1.05;letter-spacing:-2.2px;margin-top:26px}
 .bars .list{margin-top:64px;display:flex;flex-direction:column}
-.bar{display:grid;grid-template-columns:240px 1fr 130px;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid #E6EAF1}
+.bar{display:grid;grid-template-columns:240px 1fr 160px;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid #E6EAF1}
 .bar:first-child{border-top:1px solid #E6EAF1}
 .bar .n{font-size:30px;font-weight:500;color:#0B1B3F}
 .bar .track{height:22px;background:transparent}
