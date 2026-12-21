@@ -295,14 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-16",
-   "title": "Fathom Holdings (Fathom Realty parent) removed from Nasdaq; trading suspended Dec 7 2026 after Nov 17 equity notice (deficit $1.78M at end of Sept vs. $2.5M minimum) and Nov 30 notice (shares at $0.10 or below for 10 straight trading days). Agreed Dec 9 to sell its mortgage origination business, close expected by Dec 30; Bed Bath & Beyond earlier dropped a $53M bid (Real Estate News, Dec 15 2026)",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
-   ],
-   "angle": "What agents should ask about their brokerage's financial health; keep neutral and factual, no investment advice, re-verify hearing status"
-  },
-  {
-   "found": "2026-12-16",
    "title": "J.C. Gonzalez, founder of Chicago's Cloud Gate Realty (about 50 agents), joins eXp as APEX Group (Dec 9 2026); Churchill Properties (about 120 agents, $300M annual volume) joins Coldwell Banker Realty (HousingWire roundup, Dec 14 2026)",
    "sources": [
     "https://housingwire.com/articles/real-estate-industry-roundup"
@@ -414,6 +406,14 @@
     "https://www.realestatenews.com/2026/12/14/why-retention-beats-recruitment-in-a-down-market-new-data"
    ],
    "angle": "One in six agents switched firms in 2025; overlaps Nov 26 PM agents-staying-put post, so run in January"
+  },
+  {
+   "found": "2026-12-21",
+   "title": "Realtor.com weekly data, week ending Dec 12 2026 (released Dec 17; via GSM Global, Dec 19): active listings +10.1% YoY, fastest weekly growth since January and 8th straight week at 8%+; ~1.09M active listings; new listings -4.7% YoY (11th straight annual decline); median list price $399,000 (-0.2% YoY), lowest since March",
+   "sources": [
+    "https://gsmglobalnews.com/article/d20261219-bfrf19.html"
+   ],
+   "angle": "Supply builds while new listings keep shrinking: more stale inventory, not more sellers; find the original Realtor.com release and a newer week before using; overlaps Nov 29 AM inventory post"
   }
  ]
 }

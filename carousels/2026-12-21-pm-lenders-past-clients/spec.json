@@ -1,0 +1,61 @@
+{
+ "source": "HomeServices of America homeowner survey, Dec. 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "After the closing",
+   "headline": [
+    "Lenders are courting",
+    "*your past clients*"
+   ],
+   "fig": "32%",
+   "fig_caption": "of recent buyers already got an offer from their mortgage company to help them sell",
+   "sub": "92% can name who they pay their mortgage to, and 70% use the lender's app or online dashboard."
+  },
+  {
+   "type": "stat",
+   "kicker": "The discount pitch",
+   "big": "38%",
+   "label": "would probably use an agent *tied to their lender* if it came with a discount or rebate",
+   "body": "Nearly 9 in 10 would at least consider it. Even among happy clients whose agent kept in touch, 89% would probably or might use an agent their lender promoted."
+  },
+  {
+   "type": "bars",
+   "kicker": "Where the lender came from",
+   "title": "Most often, it was *the agent's referral*",
+   "bars": [
+    [
+     "Agent's referral",
+     36
+    ],
+    [
+     "Friends, family",
+     28
+    ],
+    [
+     "Online search",
+     21
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Agent's referral"
+   ],
+   "note": "Buyers who picked a lender on their agent's advice were more likely to get a sell offer from that lender later: *41% vs. 30%*."
+  },
+  {
+   "type": "stat",
+   "kicker": "The quiet gap",
+   "big": "1 in 4",
+   "label": "never heard from their agent after closing, and *never reached out*",
+   "body": "That's the survey's rough estimate. When post-close messages featured both the lender and the agent, 65% contacted that agent, vs. 36% when they didn't."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Own the *after-close*",
+   "body": "Your past clients are a lender's next listing leads. Keep a steady follow-up rhythm after closing, team up on check-ins with lenders you trust, and be the first call when it's time to sell.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
