@@ -1,0 +1,83 @@
+{
+ "source": "Matic 2026 year-end report via Insurance Business and Scotsman Guide",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Home insurance",
+   "headline": [
+    "Insurance hikes",
+    "*finally cool off*"
+   ],
+   "fig": "4.8%",
+   "fig_caption": "average premium increase on new home policies, Jan. through Nov. 2026",
+   "sub": "That's the slowest growth in six years, down from 8.1% in 2025 and 18.7% in 2024."
+  },
+  {
+   "type": "bars",
+   "kicker": "New-policy premium growth",
+   "title": "From 18.7% to *4.8%*",
+   "bars": [
+    [
+     "2024",
+     18.7
+    ],
+    [
+     "2025",
+     8.1
+    ],
+    [
+     "2026",
+     4.8
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "2026"
+   ],
+   "note": "2026 is year to date through November. The average newly written policy cost *$2,035* this year."
+  },
+  {
+   "type": "bars",
+   "kicker": "Where hikes are still steep",
+   "title": "Still in *double digits*",
+   "bars": [
+    [
+     "Nevada",
+     13.6
+    ],
+    [
+     "Connecticut",
+     13.2
+    ],
+    [
+     "New Jersey",
+     12.6
+    ],
+    [
+     "California",
+     12.1
+    ],
+    [
+     "Florida",
+     11.1
+    ]
+   ],
+   "unit": "%",
+   "note": "The full 2026 list is just five states, down from *17 in 2025*."
+  },
+  {
+   "type": "stat",
+   "kicker": "Shoppers gain leverage",
+   "big": "12.9%",
+   "label": "of renewing policies got *cheaper*",
+   "body": "That's up from 4.4% in 2023. Quotes available per shopper rose 42% from a year earlier, and homes with 11- to 15-year-old roofs paid about 12% more than homes with roofs 1 to 5 years old."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Make buyers *shop around*",
+   "body": "Insurance is still a real part of every monthly payment, but carriers are competing again. Nudge buyers to compare quotes early in the deal, and ask sellers about roof age up front, because it now moves the premium.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
