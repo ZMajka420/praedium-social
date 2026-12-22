@@ -1,0 +1,41 @@
+{
+ "source": "HousingWire, Dec. 21, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Mortgage costs",
+   "headline": [
+    "Credit reports get",
+    "*pricier in 2027*"
+   ],
+   "fig": "+15%",
+   "fig_caption": "Expected rise in tri-merge credit report prices next year",
+   "sub": "A smaller jump than 2026, but another yearly increase for lenders."
+  },
+  {
+   "type": "stat",
+   "kicker": "The running tab",
+   "big": "$300+",
+   "label": "average credit reporting cost per *closed loan* at one lender",
+   "body": "That's per Highland Mortgage's CEO. Some lenders saw credit report prices jump about 50% in 2026."
+  },
+  {
+   "type": "points",
+   "kicker": "The details",
+   "title": "What changes *in 2027*",
+   "points": [
+    "*The bureaus:* Experian, Equifax and TransUnion raise data charges about $4 per borrower.",
+    "*FICO:* keeps its $10 royalty fee for lenders in its preferred program.",
+    "*VantageScore 4.0:* $0.99 per score, or no added charge when bought with a FICO score.",
+    "*FHA:* starts accepting FICO 10T and VantageScore 4.0 in January, alongside Classic FICO."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Talk fees with *your lenders*",
+   "body": "Credit pulls keep getting more expensive. Check with your lender partners on how 2027 pricing shows up in buyer fees, so nobody is surprised at the closing table.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

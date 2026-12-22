@@ -295,22 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-16",
-   "title": "J.C. Gonzalez, founder of Chicago's Cloud Gate Realty (about 50 agents), joins eXp as APEX Group (Dec 9 2026); Churchill Properties (about 120 agents, $300M annual volume) joins Coldwell Banker Realty (HousingWire roundup, Dec 14 2026)",
-   "sources": [
-    "https://housingwire.com/articles/real-estate-industry-roundup"
-   ],
-   "angle": "Indie brokerages folding into big brands, with a Chicago example"
-  },
-  {
-   "found": "2026-12-16",
-   "title": "NAHB/Wells Fargo HMI Dec 2026 (Dec 16): 24, down 1, lowest since April 2012; current sales 26 (-2), six-month outlook 30, buyer traffic 16; 42% of builders cut prices (46% in Nov), average cut 7% (largest since Dec 2022); 64% offered incentives; Midwest 33 (3-mo avg, -2)",
-   "sources": [
-    "https://www.nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches"
-   ],
-   "angle": "Fewer builders cutting, but cuts are deeper: new-construction negotiating room for buyers; same index as Nov 17 PM post"
-  },
-  {
-   "found": "2026-12-16",
    "title": "Realtor.com top 10 markets for 2027 (100 largest metros, via Business Insider/AOL, Dec 14 2026): Syracuse, Rochester, Hartford, New Haven, Worcester, Albany, Buffalo, Milwaukee (sales +0.4%, prices +5.6%), Providence, Pittsburgh",
    "sources": [
     "https://www.aol.com/articles/10-hottest-housing-markets-2027-130201000.html"
@@ -414,6 +398,22 @@
     "https://gsmglobalnews.com/article/d20261219-bfrf19.html"
    ],
    "angle": "Supply builds while new listings keep shrinking: more stale inventory, not more sellers; find the original Realtor.com release and a newer week before using; overlaps Nov 29 AM inventory post"
+  },
+  {
+   "found": "2026-12-22",
+   "title": "MBA Builder Application Survey, Nov 2026 (HousingWire, Dec 21 2026): new-home purchase applications -16.6% YoY (fifth straight annual decline), -11% vs October (NSA); est. new single-family sales 606,000 SAAR (+2.4% from 592,000); unadjusted 41,000 (-6.8%); loan mix conventional 48.5%, FHA 36.8%, VA 13.7%, USDA 0.9%; average loan $367,843",
+   "sources": [
+    "https://www.housingwire.com/articles/mba-new-home-applications-drop/"
+   ],
+   "angle": "New-construction demand cools; FHA share over a third of builder loans. Overlaps Dec 18-ish starts/HMI items, so pair with Census new-home sales release"
+  },
+  {
+   "found": "2026-12-22",
+   "title": "JPAR Real Estate closes its company-owned Texas brokerage operations Dec 31 2026 (HousingWire, Dec 21 2026); agents told to clear offices by Dec 23; independently owned affiliates outside Texas unaffected; JPAR grew to 22 states, 4,000+ agents, $5B+ volume under former leadership",
+   "sources": [
+    "https://www.housingwire.com/articles/jpar-exits-texas-operations/"
+   ],
+   "angle": "Brokerage consolidation/retrenchment; thin on Texas figures, pair with other year-end brokerage moves"
   }
  ]
 }
