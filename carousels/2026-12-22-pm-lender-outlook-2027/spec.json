@@ -1,0 +1,61 @@
+{
+ "source": "HomeLight lender survey via Real Estate News and NMP",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Lender outlook",
+   "headline": [
+    "Lenders brace for",
+    "*a tough 2027*"
+   ],
+   "fig": "80%",
+   "fig_caption": "of loan officers expect 2027 to be as hard for buyers, or harder",
+   "sub": "HomeLight surveyed 143 loan officers at 69 lenders nationwide."
+  },
+  {
+   "type": "bars",
+   "kicker": "Expect more originations next year",
+   "title": "Optimism *more than halved*",
+   "bars": [
+    [
+     "For 2026",
+     85
+    ],
+    [
+     "For 2027",
+     38
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "For 2027"
+   ],
+   "note": "Only *20%* expect buying to get easier in 2027, down from 37% a year earlier."
+  },
+  {
+   "type": "stat",
+   "kicker": "The hidden squeeze",
+   "big": "59%",
+   "label": "say rising *taxes and insurance* push buyers to cheaper homes",
+   "body": "Bigger escrow bills raise debt-to-income ratios. Another 7% say these costs have derailed preapprovals or paused searches."
+  },
+  {
+   "type": "points",
+   "kicker": "Where the business is shifting",
+   "title": "Four numbers *to know*",
+   "points": [
+    "*71%* say first-time buyers are hit the hardest.",
+    "*76%* say builder incentives were the top draw to new homes over resale.",
+    "*61%* expect tapping equity, not cutting the rate, to drive refinances.",
+    "*37%* expect refi business to grow in 2027; 36% expect little change."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Lead with the *full payment*",
+   "body": "Rising taxes and insurance are squeezing budgets too. Walk buyers through the full monthly cost early, and keep new construction with builder incentives on the list.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

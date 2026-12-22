@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-16",
-   "title": "Realtor.com top 10 markets for 2027 (100 largest metros, via Business Insider/AOL, Dec 14 2026): Syracuse, Rochester, Hartford, New Haven, Worcester, Albany, Buffalo, Milwaukee (sales +0.4%, prices +5.6%), Providence, Pittsburgh",
-   "sources": [
-    "https://www.aol.com/articles/10-hottest-housing-markets-2027-130201000.html"
-   ],
-   "angle": "Northeast dominates a different 2027 list; overlaps Dec 16 PM NAR hot spots, so use January"
-  },
-  {
    "found": "2026-12-17",
    "title": "Tuccori homebuyer commission settlements (Inman, Dec 15 2026): ~$360 average per claim on 229,216 claims (Nov 2 fairness hearing); $120.3M across 25 agreements incl. NAR $52.25M; ~$82.4M left after requested $37.9M fees; 6.3M-7.2M covered buyers; Judge Lindsay Jenkins has not ruled on final approval",
    "sources": [
@@ -414,6 +406,13 @@
     "https://www.housingwire.com/articles/jpar-exits-texas-operations/"
    ],
    "angle": "Brokerage consolidation/retrenchment; thin on Texas figures, pair with other year-end brokerage moves"
+  },
+  {
+   "found": "2026-12-22",
+   "title": "Consumers tired of AI content (Sprout Social 2027 social media trends via BAM, Dec 21 2026): 61% often see ads they believe are AI-generated, ~40% of them view the brand more negatively; 66% more selective about content; 8 in 10 would join a smaller brand space like a Facebook group; 50% want brands authentic, 41% relatable",
+   "sources": [
+    "https://nowbam.com/consumers-are-tired-of-ai-content-heres-what-they-want-from-agents-instead/"
+   ]
   }
  ]
 }
