@@ -295,14 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-17",
-   "title": "Redfin weekly report, 4 weeks ending Dec 13 (Dec 17 2026): pending sales -16.2%, lowest in records back to 2021; median price $383,527 (-0.4%); payment $2,692; 4.8 months supply. Chicago: price +6.1% (2nd of top 50 metros), new listings +6.1%, pending -3.6% (2nd-smallest drop)",
-   "sources": [
-    "https://www.prnewswire.com/news-releases/redfin-reports-home-prices-monthly-mortgage-payments-keep-ticking-down-302970224.html"
-   ],
-   "angle": "Chicago holds up while national demand hits a low; same series as Dec 3 AM post, so use a newer week after Dec 18"
-  },
-  {
-   "found": "2026-12-17",
    "title": "Chicagoland 2026 by the numbers (Chicago Agent Magazine, Dec 7 2026): Jan-Sep median $389,000 (+5.2%), 71,538 sold (-0.5%; -20.6% vs 2019), 3.15 months supply (MRED)",
    "sources": [
     "https://chicagoagentmagazine.com/2026/12/07/by-the-numbers-chicagoland-real-estate-in-2026/"
@@ -413,6 +405,13 @@
     "https://finance.yahoo.com/real-estate/articles/us-home-prices-just-took-190155815.html"
    ],
    "angle": "Find the original Redfin HPI release and Chicago figure first; overlaps several December price-dip posts"
+  },
+  {
+   "found": "2026-12-23",
+   "title": "Judge lets renewed RESPA claims against Zillow proceed (HousingWire, Dec 23 2026); details unverified, fetch before use",
+   "sources": [
+    "https://www.housingwire.com/articles/zillow-respa-claims-proceed/"
+   ]
   }
  ]
 }

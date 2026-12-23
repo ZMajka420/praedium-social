@@ -1,0 +1,65 @@
+{
+ "source": "U.S. Census Bureau Nov. 2026 data via HousingWire and Reuters",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "New construction",
+   "headline": [
+    "New home sales",
+    "*hit a 4-year low*"
+   ],
+   "fig": "562,000",
+   "fig_caption": "annual pace, the slowest since Sept. 2022",
+   "sub": "Down 11.1% in a month, 25.8% in a year."
+  },
+  {
+   "type": "stat",
+   "kicker": "Supply is piling up",
+   "big": "10.1",
+   "label": "months of *new-home supply*",
+   "body": "Up from 7.7 a year earlier. Builders have 471,000 new homes for sale, and 119,000 are already finished."
+  },
+  {
+   "type": "points",
+   "kicker": "Behind the drop",
+   "title": "The Midwest *held up*",
+   "points": [
+    "The *Midwest* was the only region with more sales than a year ago, up 4.8%.",
+    "Sales fell *25.9%* in the South, 34.2% in the West and 47.3% in the Northeast.",
+    "Economists polled by Reuters expected *650,000*. October was revised down to 632,000.",
+    "The median new-home price rose 2.3% from a year ago to *$411,800*."
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "November sales by price",
+   "title": "Most sold under *$500K*",
+   "bars": [
+    [
+     "Under $300K",
+     18
+    ],
+    [
+     "$300K-$499K",
+     49
+    ],
+    [
+     "$500K+",
+     33
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "$300K-$499K"
+   ],
+   "note": "Only *7,000* of November's 38,000 actual new-home sales were priced under $300,000."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Builders need *buyers*",
+   "body": "With 10+ months of supply and 119,000 finished homes waiting, builders want closings. Keep new construction on your buyers' list and compare it side by side with resale.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
