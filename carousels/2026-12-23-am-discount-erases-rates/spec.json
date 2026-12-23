@@ -1,0 +1,77 @@
+{
+ "source": "Zillow analysis, Dec. 21, 2026 (Nov. data)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Buyer leverage",
+   "headline": [
+    "A 10% discount",
+    "*erases a year*"
+   ],
+   "fig": "$36,297",
+   "fig_caption": "off the typical U.S. home cancels a year of rate increases",
+   "sub": "Rates climbed from 6.24% to 7.2% in a year, per Zillow's November analysis."
+  },
+  {
+   "type": "stat",
+   "kicker": "The cost of waiting a year",
+   "big": "+$197",
+   "label": "more a month on a *typical payment*",
+   "body": "$1,959 in November vs. $1,762 a year earlier, with 20% down and before taxes and insurance. Home values rose just 0.8%."
+  },
+  {
+   "type": "bars",
+   "kicker": "Discount needed to match last year's payment",
+   "title": "Chicago tops *the list*",
+   "bars": [
+    [
+     "Chicago",
+     13.6
+    ],
+    [
+     "Hartford",
+     13.5
+    ],
+    [
+     "Milwaukee",
+     13.2
+    ],
+    [
+     "New York",
+     13.0
+    ],
+    [
+     "U.S.",
+     10.1
+    ],
+    [
+     "Austin",
+     5.6
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Chicago"
+   ],
+   "note": "In Chicago that's *$47,816* off a typical $352,617 home. Payment: $1,914 now vs. $1,654 a year ago."
+  },
+  {
+   "type": "points",
+   "kicker": "Leverage is showing up",
+   "title": "Buyers have *room to push*",
+   "points": [
+    "*7.4%* of November sales closed 10%+ below list, a November high for at least 10 years.",
+    "The median listing sat *81 days*, up from 56 in November 2023.",
+    "About *5% more* homes are for sale than a year ago.",
+    "Zillow flags *Denver, Seattle, Salt Lake City and Memphis* as top negotiating markets."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Negotiate *the payment*",
+   "body": "Talk in monthly cost, not just price. Show buyers how a price cut offsets higher rates, and prep sellers with fresh below-list data from their own market.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
