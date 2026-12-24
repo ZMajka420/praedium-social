@@ -1,0 +1,48 @@
+{
+ "source": "Realtor.com 2027 housing trends forecast, Dec. 21, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "2027 outlook",
+   "headline": [
+    "Buyers' best market",
+    "*since 2014*"
+   ],
+   "fig": "+5%",
+   "fig_caption": "more inventory Realtor.com expects in 2027",
+   "sub": "More homes, fewer sales and a slow thaw in rate lock-in."
+  },
+  {
+   "type": "stat",
+   "kicker": "Sales stay slow",
+   "big": "<4M",
+   "label": "home sales forecast for *2027*",
+   "body": "Chief economist Danielle Hale says most sellers next year will be moving because they need to, not because they want to."
+  },
+  {
+   "type": "stat",
+   "kicker": "Lock-in starts to fade",
+   "big": "27%+",
+   "label": "of mortgages expected to carry a rate of *6% or more*",
+   "body": "Hale forecasts 27% to 29% by mid-2027. In the year through mid-2026, the share below 6% slipped only from 79.8% to 77.5%."
+  },
+  {
+   "type": "points",
+   "kicker": "More 2027 signals",
+   "title": "What else to *watch*",
+   "points": [
+    "Prices are expected to rise in the Northeast and *Midwest*, but likely fall in the South and West.",
+    "A record *10%* of first-time buyers paid all cash from July 2025 to July 2026.",
+    "The luxury price threshold has fallen year over year for *32 straight months*.",
+    "Syracuse, N.Y., is Realtor.com's top market to watch, tied to Micron's chip plant."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "A need-based *market*",
+   "body": "With more listings and fewer move-up sellers, 2027 business will come from life changes: jobs, family and downsizing. Stay close to your sphere so you hear about those moves first.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
