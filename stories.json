@@ -303,15 +303,6 @@
   },
   {
    "found": "2026-12-17",
-   "title": "Single-family starts hit lowest since May 2020 (Census Nov 2026 data via NAHB and Reuters, Dec 17 2026): 786,000 annual rate, -6.5% MoM, -15.4% YoY; single-family permits 743,000 (-4.4% MoM, -18.2% YoY, lowest since Dec 2022); total starts 1.191M (-7.1%), total permits 1.191M (-8.2%). Midwest year-to-date: starts +0.1%, permits +1.8%",
-   "sources": [
-    "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist",
-    "https://finance.yahoo.com/real-estate/articles/us-single-family-housing-starts-143145307.html"
-   ],
-   "angle": "Fewer new homes in the pipeline while the Midwest holds flat; pairs with the Dec 16 NAHB builder sentiment entry"
-  },
-  {
-   "found": "2026-12-17",
    "title": "twenty-two Intelligence MLS survey (Inman, Dec 17 2026): 85 MLS leaders in 33 states, fielded Nov 9-30; on single point of listing entry in next 12 months 48% wait-and-see, 46% favor moving toward it, 5% keep entry in own MLS; 84% want local rules enforced at entry; 18% of MLS executives expect Open RE to send live listings to an MLS by June 30 2027. Self-selected sample, not representative",
    "sources": [
     "https://www.inman.com/2026/12/17/mls-open-real-estate-survey-clint-skutchan-listing-data/"
@@ -408,10 +399,20 @@
   },
   {
    "found": "2026-12-23",
-   "title": "Judge lets renewed RESPA claims against Zillow proceed (HousingWire, Dec 23 2026); details unverified, fetch before use",
+   "title": "Taylor v. Zillow: Washington judge lets RESPA steering claim proceed (Real Estate News, Dec 22 2026): Dec 21 order granted Zillow's motion to dismiss in part; claim that Zillow gave Preferred agents leads in exchange for steering buyers to Zillow Home Loans survives, as does an independently pleaded Washington Consumer Protection Act claim; claims against Zillow Listing Services and Zillow Homes dismissed with prejudice; Zillow says claims are without merit",
    "sources": [
+    "https://www.realestatenews.com/2026/12/22/zillow-still-on-the-hook-for-respa-claims-in-taylor-case",
     "https://www.housingwire.com/articles/zillow-respa-claims-proceed/"
-   ]
+   ],
+   "angle": "Neutral legal update, no legal advice; overlaps Dec 14 PM Zillow class action post, so wait a week"
+  },
+  {
+   "found": "2026-12-24",
+   "title": "Freddie Mac PMMS Dec 24 2026: 30-year fixed 7.21% (7.15% prior week, 6.18% a year ago); 15-year 6.59% (6.55%, 5.50% a year ago); Khater: rate in a narrow range heading into the holiday",
+   "sources": [
+    "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
+   ],
+   "angle": "Year-end rate recap: about a point higher than a year ago; pair with first PMMS of 2027"
   }
  ]
 }
