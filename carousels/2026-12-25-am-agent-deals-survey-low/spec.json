@@ -1,0 +1,64 @@
+{
+ "source": "Real REMAX Group agent survey, Dec. 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Agent pulse",
+   "headline": [
+    "Agent deal flow",
+    "hits a *survey low*"
+   ],
+   "fig": "64%",
+   "fig_caption": "of surveyed agents closed fewer deals in November than a year earlier",
+   "sub": "The weakest reading since the survey began in January 2024. Real REMAX Group polled 138 US and Canadian agents."
+  },
+  {
+   "type": "bars",
+   "kicker": "The slide in 2026",
+   "title": "Transaction Growth Index, *above 50 = growth*",
+   "bars": [
+    [
+     "Jan. 2026",
+     54.1
+    ],
+    [
+     "Oct. 2026",
+     40.3
+    ],
+    [
+     "Nov. 2026",
+     36.1
+    ]
+   ],
+   "highlight": [
+    "Nov. 2026"
+   ],
+   "note": "In November, 64% of agents reported fewer transactions than a year earlier, 22% about the same and *just 14% more*."
+  },
+  {
+   "type": "points",
+   "kicker": "What buyers are up against",
+   "title": "The biggest *buyer hurdles*",
+   "points": [
+    "58% of agents name mortgage rates and affordability, down from 61% in October.",
+    "30% name economic uncertainty, a *survey high*.",
+    "Only 7% point to tight inventory.",
+    "64% call their market buyer-favorable, a *record*. Just 11% say it favors sellers."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Where business comes from",
+   "big": "60%",
+   "label": "of agents say repeat clients and referrals are their *best lead source*",
+   "body": "Only 17% picked social media and online marketing, according to Real REMAX Group's 2026 surveys."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Lean on your *database*",
+   "body": "With fewer deals and buyers holding the leverage, the steadiest business is coming from past clients and referrals. Stay in regular touch now so you're top of mind when activity picks up.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
