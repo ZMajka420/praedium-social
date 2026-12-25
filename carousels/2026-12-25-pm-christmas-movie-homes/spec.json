@@ -1,0 +1,73 @@
+{
+ "source": "True North Home Buyers study via Inman, Dec. 24, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Holiday edition",
+   "headline": [
+    "Movie homes, real",
+    "*price tags*"
+   ],
+   "fig": "$12.89M",
+   "fig_caption": "estimated value of the house from The Holiday, No. 1 of 10",
+   "sub": "A new study priced 10 homes from Christmas films. Two of them are in Illinois."
+  },
+  {
+   "type": "bars",
+   "kicker": "The top five",
+   "title": "The *priciest* movie homes",
+   "bars": [
+    [
+     "The Holiday",
+     12.89
+    ],
+    [
+     "Trading Places",
+     6.36
+    ],
+    [
+     "Home Alone",
+     5.76
+    ],
+    [
+     "Preacher's Wife",
+     5.37
+    ],
+    [
+     "Family Stone",
+     5.29
+    ]
+   ],
+   "prefix": "$",
+   "unit": "M",
+   "highlight": [
+    "Home Alone"
+   ],
+   "note": "Estimated values from True North Home Buyers. Estimates for the same house *vary by source*."
+  },
+  {
+   "type": "points",
+   "kicker": "The Illinois angle",
+   "title": "Illinois *stars twice*",
+   "points": [
+    "Home Alone (1990), Winnetka: estimated at *$5.76M*, No. 3 of 10.",
+    "That house sold for $5.5M in January 2025, according to MLS records.",
+    "Miracle on 34th Street (1994), Lake Forest: *$3.21M* estimated, 2.4x the local median."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The monthly bill",
+   "big": "$70,627",
+   "label": "estimated monthly mortgage on the house from *The Holiday*",
+   "body": "The Home Alone house comes in at $31,536 a month. Even the cheapest of the 10, the $2.27M Bad Santa home, runs about $12,435."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Every home has *a story*",
+   "body": "Buyers remember a house with a story. Most listings won't have a film credit, but a home's history, its updates and the details the owners loved give buyers something to connect with. Lead with the story, and let the comps set the price.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

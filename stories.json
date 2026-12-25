@@ -295,14 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-17",
-   "title": "Chicagoland 2026 by the numbers (Chicago Agent Magazine, Dec 7 2026): Jan-Sep median $389,000 (+5.2%), 71,538 sold (-0.5%; -20.6% vs 2019), 3.15 months supply (MRED)",
-   "sources": [
-    "https://chicagoagentmagazine.com/2026/12/07/by-the-numbers-chicagoland-real-estate-in-2026/"
-   ],
-   "angle": "Chicagoland year in review; good for the last week of December"
-  },
-  {
-   "found": "2026-12-17",
    "title": "twenty-two Intelligence MLS survey (Inman, Dec 17 2026): 85 MLS leaders in 33 states, fielded Nov 9-30; on single point of listing entry in next 12 months 48% wait-and-see, 46% favor moving toward it, 5% keep entry in own MLS; 84% want local rules enforced at entry; 18% of MLS executives expect Open RE to send live listings to an MLS by June 30 2027. Self-selected sample, not representative",
    "sources": [
     "https://www.inman.com/2026/12/17/mls-open-real-estate-survey-clint-skutchan-listing-data/"
@@ -413,6 +405,14 @@
     "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
    ],
    "angle": "Year-end rate recap: about a point higher than a year ago; pair with first PMMS of 2027"
+  },
+  {
+   "found": "2026-12-25",
+   "title": "ALTA: title insurance premiums rose 8% in Q3 2026 (HousingWire, Dec 23 2026); figures not yet fetched, get the ALTA release for totals and state data incl. Illinois",
+   "sources": [
+    "https://www.housingwire.com/articles/alta-title-premiums-q3-2026/"
+   ],
+   "angle": "Closing-cost pressure for buyers; verify all numbers from the ALTA release first"
   }
  ]
 }
