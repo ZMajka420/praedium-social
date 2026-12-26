@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-17",
-   "title": "twenty-two Intelligence MLS survey (Inman, Dec 17 2026): 85 MLS leaders in 33 states, fielded Nov 9-30; on single point of listing entry in next 12 months 48% wait-and-see, 46% favor moving toward it, 5% keep entry in own MLS; 84% want local rules enforced at entry; 18% of MLS executives expect Open RE to send live listings to an MLS by June 30 2027. Self-selected sample, not representative",
-   "sources": [
-    "https://www.inman.com/2026/12/17/mls-open-real-estate-survey-clint-skutchan-listing-data/"
-   ],
-   "angle": "Where agents may enter listings next; must disclose small self-selected sample"
-  },
-  {
    "found": "2026-12-18",
    "title": "Nine MLSs oppose Compass's motions to dismiss or split their suits (HousingWire, Dec 18 2026); Compass has filed 16 near-identical suits against local MLSs; judicial panel hears consolidation of all 18 cases Jan 28 2027; OneKey MLS case stayed",
    "sources": [
@@ -407,12 +399,20 @@
    "angle": "Year-end rate recap: about a point higher than a year ago; pair with first PMMS of 2027"
   },
   {
-   "found": "2026-12-25",
-   "title": "ALTA: title insurance premiums rose 8% in Q3 2026 (HousingWire, Dec 23 2026); figures not yet fetched, get the ALTA release for totals and state data incl. Illinois",
+   "found": "2026-12-26",
+   "title": "ALTA Q3 2026 title premiums (Scotsman Guide, Dec 23 2026; ALTA report Dec 22): $5.3B, +8% YoY; first nine months $15.1B, +13% from $13.4B; net operating income $297M, -10.9% from $333.3M; claims paid first three quarters $506.5M vs $494.1M; Texas $721M (-2.5%), Florida $595M (+10%), California $450M (+10.6%), New York $327M (+4.5%), Ohio $201M (+23.3%, biggest gain in top 10); ALTA CEO credits commercial activity. Illinois not mentioned",
    "sources": [
-    "https://www.housingwire.com/articles/alta-title-premiums-q3-2026/"
+    "https://www.scotsmanguide.com/news/title-insurance-premium-volumes-jump-8-in-the-third-quarter/"
    ],
-   "angle": "Closing-cost pressure for buyers; verify all numbers from the ALTA release first"
+   "angle": "Growth driven by commercial, not residential; weak agent angle unless paired with closing-cost data"
+  },
+  {
+   "found": "2026-12-26",
+   "title": "Trends 2027: mortgage's land grab (Real Estate News/T3 Sixty, Dec 24 2026): Rocket's Redfin ($1.75B) and Mr. Cooper ($14.2B at close) deals, ~$16B combined; servicing book ~$2.1T, about one mortgage in six, nearly 10M customer relationships; Rocket attach rate ~45% (Q1 2026), 47% in June 2026, target 50%; Redfin attach 28-29% before; brokerage in-house lender attach rates typically low single digits to mid-teens; 57% of Rocket's Q2 2026 refi volume from existing servicing clients; RESPA class action pending",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/24/trends-2027-what-the-mortgage-land-grab-means-for-brokerages"
+   ],
+   "angle": "Who owns the client relationship after closing; overlaps Dec 21 PM lenders-past-clients post, so run after Jan 4"
   }
  ]
 }

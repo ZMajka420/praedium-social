@@ -1,0 +1,61 @@
+{
+ "source": "Real Estate News, Dec. 22, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MLS rules",
+   "headline": [
+    "Compass takes its",
+    "fight to *MARIS*"
+   ],
+   "fig": "17",
+   "fig_caption": "MLS lawsuits Compass has now filed, after a Dec. 21 suit against the St. Louis-based MLS",
+   "sub": "MARIS serves more than 15,000 subscribers across Missouri and Illinois."
+  },
+  {
+   "type": "stat",
+   "kicker": "The rule at issue",
+   "big": "1 day",
+   "label": "to submit a listing to MARIS once *public marketing* begins",
+   "body": "Compass and Coldwell Banker Realty Gundaker argue MARIS's Clear Cooperation rules are an illegal group boycott under the Sherman Act. The complaint cites three violations by their agents."
+  },
+  {
+   "type": "bars",
+   "kicker": "The penalties",
+   "title": "MARIS fines for breaking *Clear Cooperation*",
+   "bars": [
+    [
+     "1st violation",
+     1000
+    ],
+    [
+     "2nd violation",
+     2000
+    ]
+   ],
+   "prefix": "$",
+   "highlight": [
+    "2nd violation"
+   ],
+   "note": "A third violation brings mandatory suspension or termination. Compass says a first offense comes with *no chance to correct* it."
+  },
+  {
+   "type": "points",
+   "kicker": "Both sides",
+   "title": "Where the fight *stands*",
+   "points": [
+    "Compass says 7 of the 25 largest MLSs allow office exclusives without fines.",
+    "MARIS's CEO says picking an agent shouldn't limit which homes a buyer gets to see.",
+    "MARIS adds two listing options, *Seller Approved Marketing* and *Confidential*, on Jan. 5, 2027.",
+    "Compass says both still share the listing with every MARIS participant first."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "The rules still apply *today*",
+   "body": "A lawsuit doesn't change MLS rules overnight. Agents in MARIS territory should learn the new listing options before Jan. 5 and confirm timelines with their broker before marketing a listing.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
