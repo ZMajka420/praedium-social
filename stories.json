@@ -294,23 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-18",
-   "title": "Nine MLSs oppose Compass's motions to dismiss or split their suits (HousingWire, Dec 18 2026); Compass has filed 16 near-identical suits against local MLSs; judicial panel hears consolidation of all 18 cases Jan 28 2027; OneKey MLS case stayed",
-   "sources": [
-    "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/"
-   ],
-   "angle": "Update to the Nov 8 and Nov 12 posts; best timed around the Jan 28 hearing. Neutral, no legal advice"
-  },
-  {
-   "found": "2026-12-19",
-   "title": "Illinois rental fee law takes effect Jan 1 2027 (Public Act 104-0479 / HB 3564; Clark Hill, Nov 13 2026): mandatory fees on first page of lease and disclosed in the listing or a linked page; listing or lease must say if utilities are included; application fees capped at $50 with a third-party cost exception; bans fees such as lease renewal, after-hours maintenance and in-person walkthroughs; exempts owner-occupied buildings of 6 units or fewer",
-   "sources": [
-    "https://www.clarkhill.com/news-events/news/illinois-landlord-fee-transparency-rules-take-effect-in-2027/",
-    "https://my.ilga.gov/legislation/PublicActs/View/104-0479"
-   ],
-   "angle": "What changes for Illinois rental listings Jan 1; run Dec 28-31, no legal advice. Act text shows both a July 1 2026 and Jan 1 2027 effective date, so re-verify"
-  },
-  {
    "found": "2026-12-19",
    "title": "Clever 2027 survey (Dec 15 2026): 77% of buyers/sellers and 69% of agents don't expect the market to improve in 2027; 65% of agents don't expect rates below 7%; 46% of agents cut commission in the past year to win a client; 40% of sellers would delist if offers fell short vs 35% who would cut price",
    "sources": [
@@ -413,6 +396,22 @@
     "https://www.realestatenews.com/2026/12/24/trends-2027-what-the-mortgage-land-grab-means-for-brokerages"
    ],
    "angle": "Who owns the client relationship after closing; overlaps Dec 21 PM lenders-past-clients post, so run after Jan 4"
+  },
+  {
+   "found": "2026-12-26",
+   "title": "Local markets vs. bleak national forecasts (Real Estate News, Dec 24 2026; NAR Forecast Summit): Florida Nov sales down YoY for 4th straight month after 11 months of gains; DC region lost 100,000+ jobs May 2025-May 2026, over half federal; Minnesota prices ~$360K vs family income ~$120K (~3:1, parts of California near 10:1), inventory at 7-year highs",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/24/local-housing-markets-offer-hope-amid-bleak-national-forecasts"
+   ],
+   "angle": "Four state economists, four different 2027 markets; local data beats national headlines"
+  },
+  {
+   "found": "2026-12-26",
+   "title": "FirstTeam 360 Listing Strategy (Real Estate News, Dec 22 2026): 2,200+ agent SoCal brokerage in 7 states; three phases: internal SneakPreview database, Zillow Preview pre-marketing (with Realtor.com and RealScout exposure), then MLS launch; CEO criticizes private listing networks",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/22/firstteam-debuts-new-listing-strategy-not-here-to-gatekeep"
+   ],
+   "angle": "Phased pre-marketing is spreading; what agents should know about Zillow Preview"
   }
  ]
 }
