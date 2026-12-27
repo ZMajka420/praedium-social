@@ -295,22 +295,6 @@
  "backlog": [
   {
    "found": "2026-12-19",
-   "title": "Clever 2027 survey (Dec 15 2026): 77% of buyers/sellers and 69% of agents don't expect the market to improve in 2027; 65% of agents don't expect rates below 7%; 46% of agents cut commission in the past year to win a client; 40% of sellers would delist if offers fell short vs 35% who would cut price",
-   "sources": [
-    "https://www.prnewswire.com/news-releases/77-of-home-buyers-and-sellers-dont-expect-the-housing-market-to-improve-in-2027-302967377.html"
-   ],
-   "angle": "Agents and clients share low 2027 expectations; get sample size from full report first; overlaps Dec 1 PM expectation-gap post"
-  },
-  {
-   "found": "2026-12-19",
-   "title": "Trends 2027: agents racing to adopt AI (Real Estate News, Dec 18 2026): nearly 4 in 5 agents use AI, mostly personal chatbot accounts their brokerage doesn't control; NAR: 54% plan to use AI for content creation in next 12 months, 51% interested in AI-backed CRM tools, 48% in AI lead follow-up; 55% of AI users report a positive business effect",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/18/trends-2027-agents-are-racing-to-adopt-ai-but-theres-a-catch"
-   ],
-   "angle": "Agents want AI in the CRM; get sample sizes from the NAR survey first; overlaps Dec 8 AI posts, so use after Dec 22"
-  },
-  {
-   "found": "2026-12-19",
    "title": "NAR's Lawrence Yun on 2027 (Real Estate News, Dec 16 2026): sales could rise 5%, fall 3% or stay flat; Realtor.com's Danielle Hale forecasts sales -2.9%; NAHB's Robert Dietz sees single-family starts -2%",
    "sources": [
     "https://www.realestatenews.com/2026/12/16/nar-chief-economist-on-2027-housing-market-i-really-dont-know"
@@ -412,6 +396,20 @@
     "https://www.realestatenews.com/2026/12/22/firstteam-debuts-new-listing-strategy-not-here-to-gatekeep"
    ],
    "angle": "Phased pre-marketing is spreading; what agents should know about Zillow Preview"
+  },
+  {
+   "found": "2026-12-27",
+   "title": "Redfin buyers vs. sellers, Nov 2026 (released ~Dec 15 2026): sellers outnumber buyers by 72.6% (~651,000), widest since 2013 records, 7th straight monthly record (69.5% prior month, 46.4% a year ago); buyers ~897,000, first time under 900K; sellers ~1.55M, most since Feb 2020; 42 buyer's markets vs 3 seller's; prices -0.8% YoY in buyer's markets, +4.4% in seller's markets. Check Redfin page for Chicago figure.",
+   "sources": [
+    "https://unusualwhales.com/news/home-sellers-outnumber-buyers-record-72-6-percent-redfin"
+   ]
+  },
+  {
+   "found": "2026-12-27",
+   "title": "Brokerages raise minimum production standards (HousingWire, Dec 11 2026): Compass raised its minimum production requirement for new agents 30% in October; Howard Hanna sets first-year minimums for new agents; Pemberton Real Estate requires 12 sales a year; economists project under 3.7M existing-home sales in 2027",
+   "sources": [
+    "https://www.housingwire.com/articles/minimum-agent-production-standards/"
+   ]
   }
  ]
 }
