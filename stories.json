@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-19",
-   "title": "NAR's Lawrence Yun on 2027 (Real Estate News, Dec 16 2026): sales could rise 5%, fall 3% or stay flat; Realtor.com's Danielle Hale forecasts sales -2.9%; NAHB's Robert Dietz sees single-family starts -2%",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/16/nar-chief-economist-on-2027-housing-market-i-really-dont-know"
-   ],
-   "angle": "Forecasters disagree on 2027; overlaps Nov 29 PM outlook post, good for New Year week"
-  },
-  {
    "found": "2026-12-20",
    "title": "Why retention beats recruitment (Courted data via Real Estate News, Dec 14 2026): 16% of US agents, about 220,000, changed firms in 2025 (~$590B in volume); 15% joined the industry and 15% left; new recruits averaged ~$1.44M in production vs $2.11M for departing agents; in 81 of the top 100 brands replacements produced less than those who left",
    "sources": [
@@ -403,6 +395,22 @@
    "sources": [
     "https://www.housingwire.com/articles/minimum-agent-production-standards/"
    ]
+  },
+  {
+   "found": "2026-12-28",
+   "title": "MBA Q3 2026 via HousingWire column (Tim and Julie Harris, Dec 28 2026): foreclosure starts 0.21% of loans vs 1.42% in Q3 2009; foreclosure inventory 0.71% (0.50% a year earlier; 4.47% in Q3 2009); delinquency 4.42% vs 3.99%; 90+ days/foreclosure up five straight quarters, +1.97 pts FHA, +0.60 VA, +0.13 conventional; ATTOM: 41.1% of properties have 50%+ equity vs 47.4%; Fed: household real estate equity $35.8T (Q2 2026)",
+   "sources": [
+    "https://www.housingwire.com/articles/foreclosure-starts-2027/"
+   ],
+   "angle": "Distress is rising, but it's not 2009: what to watch in 2027 and why net sheets matter"
+  },
+  {
+   "found": "2026-12-28",
+   "title": "Louisiana agents seek TRO for MLS access (HousingWire, Dec 28 2026): Tigerland Properties agents and another agent sue GBRAR, other Louisiana Realtor associations, ROAMS MLS and NAR in federal court in Baton Rouge; non-member brokerage says it can't enter MLS listings and faces lockbox limits; motion referred to magistrate; motion to dismiss amended complaint pending",
+   "sources": [
+    "https://www.housingwire.com/articles/louisiana-mls-access-tro/"
+   ],
+   "angle": "Can you get MLS access without joining the association? Watch for a ruling"
   }
  ]
 }

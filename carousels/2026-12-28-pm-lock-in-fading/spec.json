@@ -1,0 +1,66 @@
+{
+ "source": "FHFA Q3 2026 data via Wolf Street; HousingWire",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Mortgage data · Q3 2026",
+   "headline": [
+    "The rate lock-in",
+    "is *finally fading*"
+   ],
+   "fig": "23.6%",
+   "fig_caption": "of US mortgages now carry a rate of 6% or higher, the most since 2014",
+   "sub": "New FHFA figures show high-rate loans now outnumber sub-3% loans."
+  },
+  {
+   "type": "bars",
+   "kicker": "The rate mix",
+   "title": "How US mortgage rates *break down*",
+   "bars": [
+    [
+     "Under 3%",
+     18.9
+    ],
+    [
+     "3% to 3.99%",
+     29.1
+    ],
+    [
+     "4% to 4.99%",
+     16.3
+    ],
+    [
+     "5% to 5.99%",
+     12.3
+    ],
+    [
+     "6% or more",
+     23.6
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "6% or more"
+   ],
+   "note": "Share of outstanding US mortgages, Q3 2026. More than a third, *35.9%*, now sit above 5%."
+  },
+  {
+   "type": "points",
+   "kicker": "The other side",
+   "title": "Half are *still locked low*",
+   "points": [
+    "*48%* of mortgages remain below 4%, down from a 65% peak in late 2022.",
+    "Sub-3% loans have slipped to *18.9%*, from 24.6% in early 2022.",
+    "Loans at 4% to 4.99% fell to *16.3%*, the lowest in FHFA data back to 2013.",
+    "HousingWire's Logan Mohtashami calls the lockdown idea *overstated*: inventory has grown most years since 2022."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Work the *6%+ owners*",
+   "body": "About 1 in 4 owners already has a 6%+ loan, so moving costs them little on rate. Sort your past clients by when they bought and start move-up conversations with the recent ones.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
