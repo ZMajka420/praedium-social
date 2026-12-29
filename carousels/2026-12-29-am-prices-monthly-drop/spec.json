@@ -1,0 +1,66 @@
+{
+ "source": "FHFA HPI and S&P Cotality Case-Shiller, Oct. 2026 data",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Home prices · October 2026",
+   "headline": [
+    "Home prices post",
+    "a *rare monthly drop*"
+   ],
+   "fig": "-0.6%",
+   "fig_caption": "FHFA's US house price index from September to October, the steepest one-month decline since 2011",
+   "sub": "Case-Shiller shows annual gains cooling to 1.9%, with Chicago still on top."
+  },
+  {
+   "type": "bars",
+   "kicker": "Case-Shiller · Annual change",
+   "title": "Chicago keeps *the top spot*",
+   "bars": [
+    [
+     "Chicago",
+     6.5
+    ],
+    [
+     "New York",
+     5.3
+    ],
+    [
+     "Miami",
+     4.7
+    ],
+    [
+     "20-City index",
+     2.4
+    ],
+    [
+     "National index",
+     1.9
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Chicago"
+   ],
+   "note": "October 2026 vs. a year earlier. At the other end, Seattle fell *2.8%*, and six metros are now down from a year ago."
+  },
+  {
+   "type": "points",
+   "kicker": "The bigger picture",
+   "title": "Gains now trail *inflation*",
+   "points": [
+    "National prices rose *1.9%* in a year vs. 3.7% inflation: a 17th straight month of real declines.",
+    "FHFA's annual gain slowed to *1.5%*, the smallest since early 2012.",
+    "Texas, Oklahoma, Arkansas and Louisiana fell *2.2%* in one month in FHFA's data.",
+    "Before seasonal adjustment, *17 of 19* Case-Shiller metros slipped in October, a typical fall pattern."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Price for *your* market",
+   "body": "National averages now hide a spread of more than nine points between metros. Bring local trend data to every listing talk, and help sellers separate a normal seasonal dip from a real shift.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}

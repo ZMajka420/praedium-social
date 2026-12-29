@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-20",
-   "title": "Why retention beats recruitment (Courted data via Real Estate News, Dec 14 2026): 16% of US agents, about 220,000, changed firms in 2025 (~$590B in volume); 15% joined the industry and 15% left; new recruits averaged ~$1.44M in production vs $2.11M for departing agents; in 81 of the top 100 brands replacements produced less than those who left",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/14/why-retention-beats-recruitment-in-a-down-market-new-data"
-   ],
-   "angle": "One in six agents switched firms in 2025; overlaps Nov 26 PM agents-staying-put post, so run in January"
-  },
-  {
    "found": "2026-12-21",
    "title": "Realtor.com weekly data, week ending Dec 12 2026 (released Dec 17; via GSM Global, Dec 19): active listings +10.1% YoY, fastest weekly growth since January and 8th straight week at 8%+; ~1.09M active listings; new listings -4.7% YoY (11th straight annual decline); median list price $399,000 (-0.2% YoY), lowest since March",
    "sources": [
@@ -411,6 +403,13 @@
     "https://www.housingwire.com/articles/louisiana-mls-access-tro/"
    ],
    "angle": "Can you get MLS access without joining the association? Watch for a ruling"
+  },
+  {
+   "found": "2026-12-29",
+   "title": "Insurify: 8 more states at risk of a home insurance crisis (Real Estate News, Dec 28 2026): Alabama, Arkansas, Colorado, Kentucky, Minnesota, Missouri, Nebraska, South Carolina join crisis states CA, FL, LA, OK, TX; national avg premium +$587 since end of 2023 vs +$1,175 in crisis states; at-risk states' premiums rose ~2x national pace; Colorado severe hail 261/yr (2020-22) to 559/yr (2023-25); Missouri hail +130%, tornadoes +167%; Kentucky hail +134%; agent angle: raise insurance costs early, get address-specific quotes",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/28/8-more-states-now-at-risk-of-a-home-insurance-crisis"
+   ]
   }
  ]
 }
