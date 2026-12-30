@@ -294,22 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-21",
-   "title": "Realtor.com weekly data, week ending Dec 12 2026 (released Dec 17; via GSM Global, Dec 19): active listings +10.1% YoY, fastest weekly growth since January and 8th straight week at 8%+; ~1.09M active listings; new listings -4.7% YoY (11th straight annual decline); median list price $399,000 (-0.2% YoY), lowest since March",
-   "sources": [
-    "https://gsmglobalnews.com/article/d20261219-bfrf19.html"
-   ],
-   "angle": "Supply builds while new listings keep shrinking: more stale inventory, not more sellers; find the original Realtor.com release and a newer week before using; overlaps Nov 29 AM inventory post"
-  },
-  {
-   "found": "2026-12-22",
-   "title": "MBA Builder Application Survey, Nov 2026 (HousingWire, Dec 21 2026): new-home purchase applications -16.6% YoY (fifth straight annual decline), -11% vs October (NSA); est. new single-family sales 606,000 SAAR (+2.4% from 592,000); unadjusted 41,000 (-6.8%); loan mix conventional 48.5%, FHA 36.8%, VA 13.7%, USDA 0.9%; average loan $367,843",
-   "sources": [
-    "https://www.housingwire.com/articles/mba-new-home-applications-drop/"
-   ],
-   "angle": "New-construction demand cools; FHA share over a third of builder loans. Overlaps Dec 18-ish starts/HMI items, so pair with Census new-home sales release"
-  },
-  {
    "found": "2026-12-22",
    "title": "JPAR Real Estate closes its company-owned Texas brokerage operations Dec 31 2026 (HousingWire, Dec 21 2026); agents told to clear offices by Dec 23; independently owned affiliates outside Texas unaffected; JPAR grew to 22 states, 4,000+ agents, $5B+ volume under former leadership",
    "sources": [
@@ -409,6 +393,20 @@
    "title": "Insurify: 8 more states at risk of a home insurance crisis (Real Estate News, Dec 28 2026): Alabama, Arkansas, Colorado, Kentucky, Minnesota, Missouri, Nebraska, South Carolina join crisis states CA, FL, LA, OK, TX; national avg premium +$587 since end of 2023 vs +$1,175 in crisis states; at-risk states' premiums rose ~2x national pace; Colorado severe hail 261/yr (2020-22) to 559/yr (2023-25); Missouri hail +130%, tornadoes +167%; Kentucky hail +134%; agent angle: raise insurance costs early, get address-specific quotes",
    "sources": [
     "https://www.realestatenews.com/2026/12/28/8-more-states-now-at-risk-of-a-home-insurance-crisis"
+   ]
+  },
+  {
+   "found": "2026-12-30",
+   "title": "Real Estate News year-in-review 'The Ten: the housing market recovery that never materialized' (Dec 29 2026): Q4 2026 existing-sales pace ~3.8M (Compass's Mike Simonsen); 2025 sales 4.06M; Nov 2026 new single-family sales 562,000 (-~26% YoY); NAHB HMI 24 in Dec, tying 2011 record low; inventory +9.5% YoY in Dec (Simonsen); Nov prices -0.1% YoY ending 39-month streak",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/29/the-ten-the-housing-market-recovery-that-never-materialized"
+   ]
+  },
+  {
+   "found": "2026-12-30",
+   "title": "KW CEO Chris Czarnecki: franchise model 'alive, strong and growing' (Real Estate News, Dec 29 2026): 2027 priorities agent productivity, recruitment, franchisee profitability; new franchisee M&A financing program; OpenRE on track for early 2027 launch; cites Real-REMAX and eXp-NextHome deals",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/29/franchise-model-alive-strong-and-growing-kw-ceo-says"
    ]
   }
  ]

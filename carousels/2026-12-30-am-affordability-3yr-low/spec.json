@@ -1,0 +1,44 @@
+{
+ "source": "First American and MBA data via HousingWire, Dec. 29, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Affordability · Year-end",
+   "headline": [
+    "Affordability sinks",
+    "to a *3-year low*"
+   ],
+   "fig": "7.46%",
+   "fig_caption": "HousingWire's 30-year conforming rate heading into the final week of 2026",
+   "sub": "Incomes beat prices this year, but rates wiped out the gain."
+  },
+  {
+   "type": "stat",
+   "kicker": "Paychecks vs. prices",
+   "big": "3.4%",
+   "label": "median household income growth, against *1.2%* for home prices",
+   "body": "First American says affordability still fell to its lowest point in nearly three years in October, as higher mortgage rates outweighed income gains."
+  },
+  {
+   "type": "stat",
+   "kicker": "Leverage shifts",
+   "big": "4.6",
+   "label": "months of supply in October, up from *4.1* a year earlier",
+   "body": "Annual price growth was cut in half, to 1.2% from 2.4%, and prices fell over the past year in 32 major metros, including Dallas-Fort Worth, Houston and Seattle."
+  },
+  {
+   "type": "stat",
+   "kicker": "Loan demand",
+   "big": "-56%",
+   "label": "refinance applications vs. a year ago, per the *MBA*",
+   "body": "Purchase applications were down 18% year over year in the week ending Dec. 18. The 10-year Treasury yield sat at 5.04% on Dec. 24, up from 4.15% a year earlier."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Lead with the *payment*",
+   "body": "With rates doing the damage, buyers need monthly payment math, not list price alone. In markets where supply is building, they may also have more room to negotiate on price, credits and terms.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
