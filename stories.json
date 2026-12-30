@@ -389,13 +389,6 @@
    "angle": "Can you get MLS access without joining the association? Watch for a ruling"
   },
   {
-   "found": "2026-12-29",
-   "title": "Insurify: 8 more states at risk of a home insurance crisis (Real Estate News, Dec 28 2026): Alabama, Arkansas, Colorado, Kentucky, Minnesota, Missouri, Nebraska, South Carolina join crisis states CA, FL, LA, OK, TX; national avg premium +$587 since end of 2023 vs +$1,175 in crisis states; at-risk states' premiums rose ~2x national pace; Colorado severe hail 261/yr (2020-22) to 559/yr (2023-25); Missouri hail +130%, tornadoes +167%; Kentucky hail +134%; agent angle: raise insurance costs early, get address-specific quotes",
-   "sources": [
-    "https://www.realestatenews.com/2026/12/28/8-more-states-now-at-risk-of-a-home-insurance-crisis"
-   ]
-  },
-  {
    "found": "2026-12-30",
    "title": "Real Estate News year-in-review 'The Ten: the housing market recovery that never materialized' (Dec 29 2026): Q4 2026 existing-sales pace ~3.8M (Compass's Mike Simonsen); 2025 sales 4.06M; Nov 2026 new single-family sales 562,000 (-~26% YoY); NAHB HMI 24 in Dec, tying 2011 record low; inventory +9.5% YoY in Dec (Simonsen); Nov prices -0.1% YoY ending 39-month streak",
    "sources": [
@@ -408,6 +401,14 @@
    "sources": [
     "https://www.realestatenews.com/2026/12/29/franchise-model-alive-strong-and-growing-kw-ceo-says"
    ]
+  },
+  {
+   "found": "2026-12-30",
+   "title": "DePaul Institute for Housing Studies Illinois Housing Market Forecast, Dec 2026 (Illinois REALTORS): Dec-Feb single-family sales forecast -9.6% YoY statewide, -7.2% Chicago metro; prices Nov to Feb -2.6% statewide, -1.2% Chicago metro; Feb 2027 prices +7.5% YoY statewide, almost +4% Chicago metro; Nov 2026 actuals Illinois 6,521 sales (-5.3%), median $320,000 (+6.7%), inventory 17,352 (-0.6%); Chicago metro 3,672 sales (-3%), median $415,000, inventory 8,578 (-7%)",
+   "sources": [
+    "https://www.illinoisrealtors.org/wp-content/uploads/2026/12/Forecast_December2026.pdf"
+   ],
+   "angle": "Illinois winter outlook: fewer sales, prices still up; same release family as Dec 18 PM post, so run after Jan 1 or pair with January data"
   }
  ]
 }

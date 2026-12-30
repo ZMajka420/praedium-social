@@ -1,0 +1,85 @@
+{
+ "source": "Insurify home insurance study, Dec. 2026, via Real Estate News",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Home insurance",
+   "headline": [
+    "Insurance trouble",
+    "is *moving inland*"
+   ],
+   "fig": "8",
+   "fig_caption": "states Insurify now flags as at risk of the next home insurance crisis",
+   "sub": "They'd join California, Florida, Louisiana, Oklahoma and Texas, where the crisis has already hit."
+  },
+  {
+   "type": "bars",
+   "kicker": "The new watch list",
+   "title": "Average premium, *2026*",
+   "bars": [
+    [
+     "Colorado",
+     4137
+    ],
+    [
+     "Minnesota",
+     3987
+    ],
+    [
+     "Nebraska",
+     3987
+    ],
+    [
+     "Alabama",
+     3939
+    ],
+    [
+     "South Carolina",
+     3264
+    ],
+    [
+     "Arkansas",
+     3142
+    ],
+    [
+     "Missouri",
+     2840
+    ],
+    [
+     "Kentucky",
+     2820
+    ]
+   ],
+   "prefix": "$",
+   "highlight": [
+    "Colorado"
+   ],
+   "note": "Insurify estimates, standard HO-3 policy. Minnesota is up *85%* since the end of 2023."
+  },
+  {
+   "type": "stat",
+   "kicker": "The gap",
+   "big": "2x",
+   "label": "faster premium growth in the at-risk states *than nationally*",
+   "body": "Since the end of 2023, the national average premium is up $587 a year. In the five crisis states, it's up $1,175."
+  },
+  {
+   "type": "points",
+   "kicker": "What's driving it",
+   "title": "More hail, *more tornadoes*",
+   "points": [
+    "Colorado: severe hail events rose from *261* to *559* a year (2020–22 vs. 2023–25).",
+    "Missouri: tornadoes up *167%*, severe hail up *130%*.",
+    "Kentucky: severe hail up *134%*.",
+    "Nebraska: tornadoes up *123%* since 2020."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Talk insurance *early*",
+   "body": "Bring up insurance at the first buyer meeting and be upfront about what's typical for the area. Have buyers pull quotes for specific addresses, especially new construction on the edge of town, so a surprise premium doesn't wreck the budget late in the deal.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
