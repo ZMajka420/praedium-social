@@ -294,14 +294,6 @@
  ],
  "backlog": [
   {
-   "found": "2026-12-22",
-   "title": "JPAR Real Estate closes its company-owned Texas brokerage operations Dec 31 2026 (HousingWire, Dec 21 2026); agents told to clear offices by Dec 23; independently owned affiliates outside Texas unaffected; JPAR grew to 22 states, 4,000+ agents, $5B+ volume under former leadership",
-   "sources": [
-    "https://www.housingwire.com/articles/jpar-exits-texas-operations/"
-   ],
-   "angle": "Brokerage consolidation/retrenchment; thin on Texas figures, pair with other year-end brokerage moves"
-  },
-  {
    "found": "2026-12-23",
    "title": "Redfin Home Price Index, Nov 2026 (via Yahoo Finance, Dec 22 2026): prices -0.1% MoM, first monthly dip since July 2025; prices fell in 22 of the 50 biggest metros (Seattle -3.8%, Providence -1.3%, Nashville -1.2%) and rose in 22 (Philadelphia +1.9%, San Francisco +1.6%, Pittsburgh +1.2%)",
    "sources": [
@@ -409,6 +401,14 @@
     "https://www.illinoisrealtors.org/wp-content/uploads/2026/12/Forecast_December2026.pdf"
    ],
    "angle": "Illinois winter outlook: fewer sales, prices still up; same release family as Dec 18 PM post, so run after Jan 1 or pair with January data"
+  },
+  {
+   "found": "2026-12-31",
+   "title": "Trends 2027 survival guide (Real Estate News, Dec 30 2026; Swanepoel/T3 Sixty report excerpt): AccountTECH 2024 data: mid-producing agent's company dollar to brokerage about $8,600, top-decile agent about $68,700; brokerages told to cut office/tech/training/marketing costs and review agent-level P&L; agents told to price realistically and know buydowns, builder incentives, assumable FHA/VA loans; smaller MLSs face consolidation pressure; ADUs 26% of California permits in 2024",
+   "sources": [
+    "https://www.realestatenews.com/2026/12/30/trends-2027-a-survival-guide-for-a-long-housing-market-chill"
+   ],
+   "angle": "What a long market chill means for brokers, agents and MLSs"
   }
  ]
 }

@@ -1,0 +1,71 @@
+{
+ "source": "Redfin starter-home report, Dec. 30, 2026 (Sept.-Nov. data)",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Entry-level market",
+   "headline": [
+    "Starter-home sales",
+    "*lose momentum*"
+   ],
+   "fig": "+0.3%",
+   "fig_caption": "Median starter-home price vs. a year earlier, the smallest gain in Redfin's records back to 2014",
+   "sub": "Sales fell 6.9% as this fall's mortgage-rate spike pushed first-time buyers to the sidelines."
+  },
+  {
+   "type": "stat",
+   "kicker": "Demand pulls back",
+   "big": "-10.2%",
+   "label": "pending starter-home sales, the *steepest drop in three years*",
+   "body": "The 30-year rate climbed from about 6.6% in July and August to a 7.4% high in October. Closed sales hit their lowest November level since 2023."
+  },
+  {
+   "type": "points",
+   "kicker": "Buyers get breathing room",
+   "title": "More choice, *less rush*",
+   "points": [
+    "Starter-home inventory rose *4.4%*, the highest November level since 2015.",
+    "The typical starter home took *50 days* to go under contract, the longest for this period since 2016.",
+    "Only *26.6%* went under contract within two weeks, down 2.5 points.",
+    "The median starter home sold for *$260,908*."
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "Where prices still climb",
+   "title": "The Midwest *leads gains*",
+   "bars": [
+    [
+     "Cleveland",
+     11.6
+    ],
+    [
+     "Nassau County",
+     7
+    ],
+    [
+     "Detroit",
+     6.9
+    ],
+    [
+     "U.S. median",
+     0.3
+    ]
+   ],
+   "prefix": "+",
+   "unit": "%",
+   "highlight": [
+    "Cleveland",
+    "Detroit"
+   ],
+   "note": "Starter-home prices, 3 months ending Nov. 30 vs. a year earlier. They fell in *20 of 50* metros, led by Fort Lauderdale (-6.1%) and Austin (-5.8%)."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Buyers now *have leverage*",
+   "body": "Flat prices, more listings and slower sales mean starter-home buyers can negotiate again. Show monthly payments early, and help sellers at this price point list at today's market value from day one.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
