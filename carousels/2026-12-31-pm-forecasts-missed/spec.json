@@ -1,0 +1,69 @@
+{
+ "source": "Inman 2026 forecast scorecard, Dec. 30; Freddie Mac via MarketWatch, Dec. 31",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "2026 in review",
+   "headline": [
+    "2026's forecasts",
+    "*missed the mark*"
+   ],
+   "fig": "7.25%",
+   "fig_caption": "Average 30-year fixed rate to close out 2026, vs. 6.15% a year earlier",
+   "sub": "Nearly every forecaster expected cheaper money and more sales. Rates rose and sales fell instead."
+  },
+  {
+   "type": "bars",
+   "kicker": "Mortgage rates",
+   "title": "Forecast vs. *reality*",
+   "bars": [
+    [
+     "NAR",
+     6
+    ],
+    [
+     "Redfin",
+     6.3
+    ],
+    [
+     "MBA (high end)",
+     6.5
+    ],
+    [
+     "Actual, Dec. 31",
+     7.25
+    ]
+   ],
+   "unit": "%",
+   "highlight": [
+    "Actual, Dec. 31"
+   ],
+   "note": "2026 forecasts for the 30-year rate (Realtor.com also said 6.3%) vs. Freddie Mac's last weekly average of the year."
+  },
+  {
+   "type": "points",
+   "kicker": "What else missed",
+   "title": "Sales, prices and *the Fed*",
+   "points": [
+    "NAR called for a *14% jump* in sales. October sales were *down 8.8%* year over year.",
+    "Redfin and Zillow expected prices to rise about 1%. October's NAR median was *$416,700*, up just 0.4%.",
+    "Redfin expected Fed cuts. Instead, the Fed *raised rates* on Sept. 16, its first hike in three years.",
+    "Most forecasts assumed rates would ease. Higher oil and gas prices pushed them up."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The 2027 outlook",
+   "big": "-5.4%",
+   "label": "Zillow's 2027 sales forecast, the *lowest since 2011*",
+   "body": "Zillow sees rates above 7% until at least September. Redfin is less gloomy: rates near 7.1%, sales up 1.5%, flat prices."
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Plan for 7%, *not 6%*",
+   "body": "Build your 2027 plan around today's rates. Run buyer payments at current rates, and treat any dip as upside rather than the strategy.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
