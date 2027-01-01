@@ -1,0 +1,52 @@
+{
+ "source": "Real Estate News, Dec. 31, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "2027 outlook",
+   "headline": [
+    "What changes for",
+    "*agents in 2027*"
+   ],
+   "fig": "0%",
+   "fig_caption": "NAR's forecast for the change in new and existing home sales in 2027 vs. 2026",
+   "sub": "Sticky rates, lawsuits, mergers and AI set the tone for the year ahead."
+  },
+  {
+   "type": "stat",
+   "kicker": "The listing data fight",
+   "big": "17",
+   "label": "MLS lawsuits *involving Compass*",
+   "body": "The battle over who controls listing data rolls into 2027. Two RESPA cases against Zillow may be combined, and a RESPA case against Rocket Mortgage is still pending."
+  },
+  {
+   "type": "points",
+   "kicker": "Beyond the courtroom",
+   "title": "Four trends *to watch*",
+   "points": [
+    "*Rates above 7%*, in place since mid-September, are widely expected to stick around.",
+    "*More mergers*, mostly among mid-tier brokerages, and talk of smaller MLSs combining.",
+    "*AI on both sides*: buyers using it to search and compare loans, agents using it for busywork.",
+    "*Co-buying* could grow, with some homes marketed to friends buying together."
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "Commission cases",
+   "title": "The suits *aren't over*",
+   "points": [
+    "Courts have upheld both the *Sitzer/Burnett* and Gibson settlements.",
+    "The *Supreme Court* was asked in December to review Sitzer/Burnett.",
+    "It's unclear whether the court will take the case.",
+    "More consumer suits over *fixed brokerage fees* are expected in 2027."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Plan for a *flat year*",
+   "body": "If sales stay flat and rates stay sticky, growth comes from winning share, not from the market. Tighten your follow-up, let AI take the busywork, and keep compensation conversations clear and in writing.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
