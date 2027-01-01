@@ -1,0 +1,69 @@
+{
+ "source": "ResiClub analysis of Zillow Home Value Index via Fast Company, Dec. 26, 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Home prices",
+   "headline": [
+    "Prices now falling",
+    "in *104 of 300 metros*"
+   ],
+   "fig": "35%",
+   "fig_caption": "Share of the 300 largest U.S. housing markets with home values below a year ago, November 2026",
+   "sub": "Up from 54 markets in August, with the 30-year mortgage rate back above 7%."
+  },
+  {
+   "type": "bars",
+   "kicker": "The count keeps climbing",
+   "title": "Markets with *falling prices*",
+   "bars": [
+    [
+     "August",
+     54
+    ],
+    [
+     "September",
+     66
+    ],
+    [
+     "October",
+     76
+    ],
+    [
+     "November",
+     104
+    ]
+   ],
+   "unit": "",
+   "highlight": [
+    "November"
+   ],
+   "note": "Year-over-year declines among the 300 largest markets, 2026. The count nearly *doubled* in three months."
+  },
+  {
+   "type": "stat",
+   "kicker": "Big metros feel it most",
+   "big": "24 of 50",
+   "label": "top metros are *now falling*",
+   "body": "That's 48% of the biggest metros. Nationally, home values are up just 0.3% from a year ago, down from 1.0% in September."
+  },
+  {
+   "type": "points",
+   "kicker": "Adjusted for 3.7% inflation",
+   "title": "Most *lose ground*",
+   "points": [
+    "*35%* of the top 200 markets show price declines.",
+    "*56.5%* are up on paper but down after inflation.",
+    "Only *8.5%* are beating inflation.",
+    "Gains hold mostly in parts of the Northeast and Midwest, where inventory is still below 2019 levels."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Comps *may run high*",
+   "body": "With declines spreading month after month, older sales can overstate today's value. Pull your metro's year-over-year trend before every listing appointment and price to current buyers.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
