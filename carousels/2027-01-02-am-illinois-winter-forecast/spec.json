@@ -1,0 +1,52 @@
+{
+ "source": "Illinois REALTORS / DePaul IHS forecast, Dec. 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Illinois forecast",
+   "headline": [
+    "Illinois sales cool,",
+    "*prices hold up*"
+   ],
+   "fig": "+7.5%",
+   "fig_caption": "Forecast for Illinois single-family prices, Feb. 2027 vs. Feb. 2026",
+   "sub": "A new three-month outlook sees a slower winter, with prices still well above last year."
+  },
+  {
+   "type": "stat",
+   "kicker": "Winter sales outlook",
+   "big": "-9.6%",
+   "label": "forecast drop in Illinois winter sales *vs. last year*",
+   "body": "Single-family closings, December through February. The Chicago metro is forecast to fall 7.2%, and statewide volume bottoms out in January."
+  },
+  {
+   "type": "points",
+   "kicker": "Single-family prices",
+   "title": "Prices bend, *but don't break*",
+   "points": [
+    "Statewide prices dip about *2.6%* from Nov. to Feb.",
+    "Chicago metro prices ease about *1.2%* in that span.",
+    "By February, Illinois prices run about *7.5% above* last year.",
+    "Chicago metro prices come in *almost 4% higher* than last February."
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "The supply picture",
+   "title": "Why supply *stays tight*",
+   "points": [
+    "Illinois has the *second-lowest* new construction per person of any state.",
+    "November inventory: *17,352* single-family homes statewide, down 0.6%.",
+    "Chicago metro: *8,578* homes for sale, down 7% from a year ago.",
+    "Rates sit near *7.2%*, a full point above last year."
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "What it means for agents",
+   "title": "Slow season, *firm prices*",
+   "body": "Expect a quiet January, but don't tell sellers to brace for big price cuts. In Illinois, tight supply is still holding values up. Use the slow weeks to prep spring listings and get buyers pre-approved early.",
+   "cta": "Follow for daily market intel"
+  }
+ ]
+}
